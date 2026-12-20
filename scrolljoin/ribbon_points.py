@@ -51,13 +51,14 @@ def _ambiguous(tree, tangents, point, heading):
 def candidates(field, path):
     """Return supported, unambiguous observed center-plane points in path order.
 
-    The input is the 257 x 2 YX path emitted by the ribbon walk. Samples are
-    taken at path indices 0, 8, ..., 256. Unsupported or ambiguous samples are
+    Use a YX path of 65, 129 or 257 samples. Samples are
+    taken at path indices 0, 8, ... through the last point. Unsupported or ambiguous samples are
     omitted, leaving index gaps for the caller to split into review groups.
     """
     path = np.asarray(path, dtype=float)
-    if path.shape != (PATH_LENGTH, 2) or not np.isfinite(path).all():
-        raise ValueError('Expected a finite 257 x 2 YX path')
+    if (path.ndim != 2 or len(path) not in (65, 129, PATH_LENGTH) or path.shape[1] != 2
+            or not np.isfinite(path).all()):
+        raise ValueError('Expected a finite YX path with 65, 129 or 257 samples')
 
     try:
         tree = field.trees[2]
@@ -76,10 +77,10 @@ def candidates(field, path):
             pass
 
     result = []
-    for index in range(0, PATH_LENGTH, PATH_STRIDE):
+    for index in range(0, len(path), PATH_STRIDE):
         point = path[index]
         before = path[max(0, index - 1)]
-        after = path[min(PATH_LENGTH - 1, index + 1)]
+        after = path[min(len(path) - 1, index + 1)]
         heading = _unit(after - before)
         if heading is None:
             continue

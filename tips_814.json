@@ -1,0 +1,50 @@
+{
+  "centers": 3,
+  "centers_with_eligible": 3,
+  "total": {
+    "natural_endpoints": 15864,
+    "eight_sample_seed": 15864,
+    "nearest_line_within4": 161,
+    "tangent_cos_at_least_0.9": 150,
+    "reference_has_1024_forward": 30,
+    "incoming_8_match_same_line": 17,
+    "eligible": 17,
+    "unique_reference_lines": 124,
+    "slots": 0,
+    "original_all": {
+      "n": 17,
+      "strict": 2,
+      "arc6": 3,
+      "arc4": 0
+    },
+    "original_gate": {
+      "n": 0,
+      "strict": 0,
+      "arc6": 0,
+      "arc4": 0
+    },
+    "flow_all": {
+      "n": 17,
+      "strict": 2,
+      "arc6": 2,
+      "arc4": 1
+    },
+    "flow_reverse": {
+      "n": 0,
+      "strict": 0,
+      "arc6": 0,
+      "arc4": 0
+    },
+    "flow_learned": {
+      "n": 0,
+      "strict": 0,
+      "arc6": 0,
+      "arc4": 0
+    }
+  },
+  "by_depth": {
+    "4556":{"natural_endpoints":4896,"eight_sample_seed":4896,"nearest_line_within4":56,"tangent_cos_at_least_0.9":51,"reference_has_1024_forward":16,"incoming_8_match_same_line":11,"eligible":11,"unique_reference_lines":48,"slots":0,"original_all":{"n":11,"strict":1,"arc6":2,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_all":{"n":11,"strict":2,"arc6":2,"arc4":1},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0}},
+    "4676":{"natural_endpoints":6222,"eight_sample_seed":6222,"nearest_line_within4":41,"tangent_cos_at_least_0.9":40,"reference_has_1024_forward":8,"incoming_8_match_same_line":4,"eligible":4,"unique_reference_lines":41,"slots":0,"original_all":{"n":4,"strict":1,"arc6":1,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_all":{"n":4,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0}},
+    "4860":{"natural_endpoints":4746,"eight_sample_seed":4746,"nearest_line_within4":64,"tangent_cos_at_least_0.9":59,"reference_has_1024_forward":6,"incoming_8_match_same_line":2,"eligible":2,"unique_reference_lines":35,"slots":0,"original_all":{"n":2,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_all":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0}}
+  }
+}

@@ -17,13 +17,15 @@ code{display:block;overflow-wrap:anywhere;color:var(--mint);margin:14px 0}small{
 @media(max-width:560px){.controls,.line{gap:9px}select,button{padding:7px;font-size:14px}#progress{width:100%;flex-basis:100%}#pos{font-size:12px}svg{height:260px}}
 </style></head>
 <body><main>
-<header><b>SCROLLJOIN &nbsp; / &nbsp; 03</b><span class="tag" id="mode"></span></header>
+<header><b>SCROLLJOIN &nbsp; / &nbsp; 04</b><span class="tag" id="mode"></span></header>
 <!-- intro -->
 <div class="line" id="chooser" hidden><select id="pages" aria-label="Case"></select></div>
 <h1 id="headline"></h1><p id="explain"></p>
 <div class="controls">
 <label style="color:var(--sky)"><input type="checkbox" id="track" checked>Supplied track</label>
-<label style="color:var(--gold)"><input type="checkbox" id="ribbon" checked>Ribbon</label>
+<label style="color:var(--gold)"><input type="checkbox" id="ribbon" checked><span id="walkName">Flow</span></label>
+<label id="prevToggle" style="color:#f595ad"><input type="checkbox" id="before">0.3 walk</label>
+<label id="scanToggle"><input type="checkbox" id="scan" checked>Center CT</label>
 <label id="reference" style="color:var(--mint)"><input type="checkbox" id="mesh" checked>Reference</label>
 <label><input type="checkbox" id="measure" checked>Samples</label>
 <label>Traces <select id="plane"><option value="-1">Off</option><option value="0">Z − 16</option><option value="1">Z − 8</option><option value="2" selected>Center</option><option value="3">Z + 8</option><option value="4">Z + 16</option></select></label></div>
@@ -38,6 +40,12 @@ code{display:block;overflow-wrap:anywhere;color:var(--mint);margin:14px 0}small{
 const data=__REVIEW_PAYLOAD__;
 const el=id=>document.getElementById(id),v=el('map');
 const stories={
+ branch:['Branch disagreement','The original walk fails the arc check. Flow reaches the reference endpoint and covers the path.'],
+ progress:['Distance along the sheet','The original walk stays on the right arc but misses the target. The corrected path passes.'],
+ regression:['A regression','The previous method succeeded here. Flow misses the strict target.'],
+ miss:['Two failed continuations','Both methods fail. A small reverse error can still hide a wrong turn.'],
+ both:['Both walks succeed','Both methods pass the strict check at the same measured start.'],
+
  added:['Across a broken trace','The supplied line stops early. The proposed continuation passes the filter and the strict mesh check.'],
  false:['A convincing mistake','The proposal passes the review filter but fails the arc check. Hide the reference, inspect the prediction, then bring the reference back.'],
  rejected:['An unstable path','The proposal fails both the filter and the arc check. It is excluded from export.'],
@@ -60,30 +68,49 @@ function dot(y,x,r,fill){elsvg('circle',{cy:y,cx:x,r,fill,stroke:'#091115','stro
 function draw(){
  v.replaceChildren();
  const i=Number(el('progress').value),[y,x]=c.path[i],plane=Number(el('plane').value),g=c.groups[Number(el('group').value)];
- const sides=c.path.concat(c.target||[],c.ribbon);
+ const sides=c.path.concat(c.target||[],c.ribbon,c.before||[]);
  const ys=sides.map(p=>p[0]),xs=sides.map(p=>p[1]);
  const y0=Math.min(...ys)-18,x0=Math.min(...xs)-18,h=Math.max(...ys)-y0+18,w=Math.max(...xs)-x0+18;
  v.setAttribute('viewBox',(detail?[x-72,y-49,144,98]:[x0,y0,w,h]).join(' '));
+ if(c.ct&&el('scan').checked){
+   const a=c.ct;
+   elsvg('image',{x:a.x,y:a.y,width:a.w,height:a.h,href:a.uri,preserveAspectRatio:'none',opacity:0.85})
+ }
  if(plane>=0)for(const l of c.planes[plane])line(l,'#46535e',1.15);
  if(el('mesh').checked)line(c.target,'#78e0bf',6);
  if(el('track').checked)line(c.raw,'#81b7ff',3.8);
- if(el('ribbon').checked)line(c.ribbon,'#ffbb63',2.2,'7 3');
+ if(el('before').checked)line(c.before,'#f595ad',3);
+ if(el('ribbon').checked){
+   if(c.source==='track'&&!c.category)line(c.path,'#ffbb63',2.2,'7 3');
+   else line(c.ribbon,'#ffbb63',2.2,'7 3')
+ }
  if(g&&el('measure').checked)for(const p of g)dot(p.y,p.x,detail?1.55:3.2,'#fff');
  dot(...c.path[0],detail?2:5,'#81b7ff');dot(y,x,detail?1.95:5.2,'#ffbb63');
- el('pos').textContent='X '+x.toFixed(1)+'  Y '+y.toFixed(1)+'  Z '+c.z+'  ·  '+i*4+' / 1024';
+ el('pos').textContent='X '+x.toFixed(1)+'  Y '+y.toFixed(1)+'  Z '+c.z+'  ·  '+i*4+' / '+c.length;
  el('zoom').textContent=detail?'Overview':'Inspect';
  el('size').textContent=g?g.length+' samples · '+(g[g.length-1].index-g[0].index)*4+' voxels':'';
  el('cmd').textContent='';
  if(data.kind==='review'&&g&&(c.source==='track'||c.passes)){
-   el('cmd').textContent='--row '+c.row+' --index '+c.index+' --sign '+c.sign+' --group '+g[0].index+' '+g[g.length-1].index+' --match '+c.stamp;
+   el('cmd').textContent='--method '+(c.method||'ribbon')+' --length '+c.length+' --row '+c.row+' --index '+c.index+' --sign '+c.sign+' --group '+g[0].index+' '+g[g.length-1].index+' --match '+c.stamp;
  }
 }
 function choose(k){
- c=data.cases[k];detail=false;el('progress').value='128';
- const story=stories[c.category]||(data.kind==='demo'?['Following a curved sheet','The synthetic center line breaks near the bend. Move the slider and switch Z to inspect the neighboring planes. White dots mark a group of measured samples.']:[c.source==='track'?'Keep the supplied track':c.passes?'Review this continuation':'Extension withheld','The blue line follows the input from the seed. The dashed path estimates the next 1,024 voxels. Use the slider to inspect the selected path.']);
+ c=data.cases[k];detail=false;el('progress').max=String(c.path.length-1);el('progress').value=String((c.path.length-1)/2);
+ const story=stories[c.category]||(data.kind==='demo'?['Following a curved sheet','The synthetic center line breaks near the bend. Move the slider and switch Z to inspect the neighboring planes. White dots mark a group of measured samples.']:[c.source==='track'?'Keep the supplied track':c.passes?'Review this continuation':'Extension withheld','The blue line follows available input from the seed. At a natural end it has no length. The dashed path covers '+c.length+' voxels. Select Inspect to zoom in.']);
  el('headline').textContent=story[0];el('explain').textContent=story[1];
+ if(c.source==='track'&&c.category==='preserved')el('explain').textContent='The supplied track passes the strict check. The 0.3 walk misses it. Keep the supplied track.';
+ if(c.errors){
+   el('explain').textContent+=' Endpoint errors in voxels were '+c.errors[0].toFixed(1)+' for 0.3 and '+c.errors[1].toFixed(1)+' for Flow.';
+   el('before').checked=true;el('measure').checked=false;
+   el('plane').value=c.ct?'-1':'2'
+ }
  el('reference').hidden=!c.target;
- el('status').textContent=(c.source==='track'?'Supplied path':'Ribbon path')+'  ·  Ribbon filter '+(c.passes?'passed':'failed')+'  ·  Reverse error '+c.reverse.toFixed(2)+' vx  ·  Minimum support '+c.support.toFixed(2);
+ const method=c.method==='flow'?'Flow':'Ribbon';
+ el('walkName').textContent=c.source==='track'&&!c.category?(method==='Flow'?'Smoothed track':'Sampled track'):method;
+ el('prevToggle').hidden=!c.before;
+ el('scanToggle').hidden=!c.ct;
+ el('note').textContent='Gray lines show traces from the selected depth. All other layers stay at the center. '+(c.ct?'CT is windowed locally at the 1st and 99th percentiles. Verify the scan and coordinates before export.':'No CT included. Check the source volume separately before export.');
+ el('status').textContent='Row '+c.row+'  ·  Sample '+c.index+'  ·  '+(c.source==='track'?'Alternative ':'')+method+' filter '+(c.passes?'passed':'failed')+'  ·  Reverse error '+c.reverse.toFixed(2)+' vx  ·  Minimum support '+c.support.toFixed(2);
  const box=el('group');box.replaceChildren();
  c.groups.forEach((g,i)=>option(box,i,(i+1)+'  /  '+g[0].index*4+' – '+g[g.length-1].index*4+' vx'));
  if(!c.groups.length)option(box,0,'None');
@@ -91,18 +118,19 @@ function choose(k){
  if(c.preferred!=null){
    const g=c.groups[c.preferred];el('progress').value=String(Math.round((g[0].index+g[g.length-1].index)/2))
  }
+ if(c.errors){detail=true;el('progress').value=String(c.path.length-1)}
  el('rule').textContent=data.kind!=='review'?'Inspection only. Sample groups cannot establish winding identity.':c.groups.length&&(c.source==='track'||c.passes)?'White dots are observed center samples. Check the entire interval, depth and coordinate scale on the original CT. Use these arguments only for a group you verified.':'No group available for export. Check the source CT directly.';
  draw()
 }
 el('mode').textContent=({demo:'SYNTHETIC EXAMPLE',comparison:'PRIVATE  /  PARIS 4',review:'PRIVATE REVIEW'})[data.kind];
 el('chooser').hidden=data.cases.length<2;
-data.cases.forEach((a,i)=>option(el('pages'),i,(i+1)+'  /  '+(stories[a.category]||['XY'])[0]+'   ·   Z '+a.z));
+data.cases.forEach((a,i)=>option(el('pages'),i,(i+1)+'  /  '+(stories[a.category]||['Row '+a.row+' / sample '+a.index])[0]+'   ·   Z '+a.z+'   ·   '+a.length+' vx'));
 el('pages').onchange=()=>choose(Number(el('pages').value));
 el('zoom').onclick=()=>{detail=!detail;draw()};
 el('group').onchange=()=>{
  const g=c.groups[Number(el('group').value)];
  if(g)el('progress').value=String(Math.round((g[0].index+g[g.length-1].index)/2)); draw()
 };
-for(const id of ['plane','ribbon','track','mesh','measure','progress'])el(id).oninput=draw;
+for(const id of ['plane','ribbon','track','mesh','measure','progress','before','scan'])el(id).oninput=draw;
 choose(0)
 </script></body></html>

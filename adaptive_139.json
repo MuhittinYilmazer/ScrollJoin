@@ -1,0 +1,95 @@
+{
+  "lengths": [
+    256,
+    512,
+    1024
+  ],
+  "step": 4,
+  "gate": {
+    "reverse_max": 2.0,
+    "weakest_32_voxel_support_min_exclusive": 0.5
+  },
+  "selection": "longest horizon passing support and reverse checks",
+  "centers": 14,
+  "total": {
+    "coverage": {
+      "natural_endpoints": 30772,
+      "eight_sample_seed": 30772,
+      "nearest_line_within4": 593,
+      "tangent_cos_at_least_0.9": 570,
+      "reference_has_1024_forward": 457,
+      "incoming_8_match_same_line": 297,
+      "eligible": 297,
+      "unique_reference_lines": 57
+    },
+    "eligible": 297,
+    "flow_corrected": {
+      "gate_accepts_by_length": {
+        "256": 142,
+        "512": 120,
+        "1024": 71
+      },
+      "selected_horizons": {
+        "256": 26,
+        "512": 49,
+        "1024": 71
+      },
+      "adaptive_target_span": {
+        "accepted": 146,
+        "strict_hits": 120,
+        "strict_span_voxels": 87808,
+        "strict_target_samples": 22072
+      },
+      "fixed_1024": {
+        "gate_accepted": 71,
+        "strict_hits": 62,
+        "strict_span_voxels": 63488,
+        "strict_target_samples": 15934
+      },
+      "adaptive_full_1024_strict_hits": 62,
+      "none_accepted": 151
+    },
+    "ribbon_raw": {
+      "gate_accepts_by_length": {
+        "256": 120,
+        "512": 103,
+        "1024": 62
+      },
+      "selected_horizons": {
+        "256": 20,
+        "512": 41,
+        "1024": 62
+      },
+      "adaptive_target_span": {
+        "accepted": 123,
+        "strict_hits": 105,
+        "strict_span_voxels": 76544,
+        "strict_target_samples": 19241
+      },
+      "fixed_1024": {
+        "gate_accepted": 62,
+        "strict_hits": 54,
+        "strict_span_voxels": 55296,
+        "strict_target_samples": 13878
+      },
+      "adaptive_full_1024_strict_hits": 54,
+      "none_accepted": 174
+    }
+  },
+  "by_depth": {
+    "4668":{"coverage":{"natural_endpoints":1586,"eight_sample_seed":1586,"nearest_line_within4":82,"tangent_cos_at_least_0.9":81,"reference_has_1024_forward":78,"incoming_8_match_same_line":62,"eligible":62,"unique_reference_lines":4},"eligible":62,"flow_corrected":{"gate_accepts_by_length":{"256":45,"512":37,"1024":9},"selected_horizons":{"256":11,"512":28,"1024":9},"adaptive_target_span":{"accepted":48,"strict_hits":43,"strict_span_voxels":23296,"strict_target_samples":5867},"fixed_1024":{"gate_accepted":9,"strict_hits":8,"strict_span_voxels":8192,"strict_target_samples":2056},"adaptive_full_1024_strict_hits":8,"none_accepted":14},"ribbon_raw":{"gate_accepts_by_length":{"256":36,"512":25,"1024":4},"selected_horizons":{"256":11,"512":21,"1024":4},"adaptive_target_span":{"accepted":36,"strict_hits":30,"strict_span_voxels":13568,"strict_target_samples":3422},"fixed_1024":{"gate_accepted":4,"strict_hits":2,"strict_span_voxels":2048,"strict_target_samples":514},"adaptive_full_1024_strict_hits":2,"none_accepted":26}},
+    "4820":{"coverage":{"natural_endpoints":1540,"eight_sample_seed":1540,"nearest_line_within4":23,"tangent_cos_at_least_0.9":23,"reference_has_1024_forward":20,"incoming_8_match_same_line":16,"eligible":16,"unique_reference_lines":4},"eligible":16,"flow_corrected":{"gate_accepts_by_length":{"256":2,"512":2,"1024":1},"selected_horizons":{"256":0,"512":1,"1024":1},"adaptive_target_span":{"accepted":2,"strict_hits":1,"strict_span_voxels":512,"strict_target_samples":129},"fixed_1024":{"gate_accepted":1,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":14},"ribbon_raw":{"gate_accepts_by_length":{"256":1,"512":2,"1024":0},"selected_horizons":{"256":0,"512":2,"1024":0},"adaptive_target_span":{"accepted":2,"strict_hits":1,"strict_span_voxels":512,"strict_target_samples":129},"fixed_1024":{"gate_accepted":0,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":14}},
+    "5204":{"coverage":{"natural_endpoints":1764,"eight_sample_seed":1764,"nearest_line_within4":19,"tangent_cos_at_least_0.9":19,"reference_has_1024_forward":19,"incoming_8_match_same_line":16,"eligible":16,"unique_reference_lines":4},"eligible":16,"flow_corrected":{"gate_accepts_by_length":{"256":7,"512":6,"1024":3},"selected_horizons":{"256":1,"512":3,"1024":3},"adaptive_target_span":{"accepted":7,"strict_hits":6,"strict_span_voxels":4352,"strict_target_samples":1094},"fixed_1024":{"gate_accepted":3,"strict_hits":3,"strict_span_voxels":3072,"strict_target_samples":771},"adaptive_full_1024_strict_hits":3,"none_accepted":9},"ribbon_raw":{"gate_accepts_by_length":{"256":6,"512":6,"1024":3},"selected_horizons":{"256":1,"512":3,"1024":3},"adaptive_target_span":{"accepted":7,"strict_hits":6,"strict_span_voxels":4352,"strict_target_samples":1094},"fixed_1024":{"gate_accepted":3,"strict_hits":3,"strict_span_voxels":3072,"strict_target_samples":771},"adaptive_full_1024_strict_hits":3,"none_accepted":9}},
+    "5348":{"coverage":{"natural_endpoints":1538,"eight_sample_seed":1538,"nearest_line_within4":23,"tangent_cos_at_least_0.9":23,"reference_has_1024_forward":20,"incoming_8_match_same_line":15,"eligible":15,"unique_reference_lines":4},"eligible":15,"flow_corrected":{"gate_accepts_by_length":{"256":4,"512":4,"1024":4},"selected_horizons":{"256":0,"512":0,"1024":4},"adaptive_target_span":{"accepted":4,"strict_hits":4,"strict_span_voxels":4096,"strict_target_samples":1028},"fixed_1024":{"gate_accepted":4,"strict_hits":4,"strict_span_voxels":4096,"strict_target_samples":1028},"adaptive_full_1024_strict_hits":4,"none_accepted":11},"ribbon_raw":{"gate_accepts_by_length":{"256":3,"512":3,"1024":3},"selected_horizons":{"256":0,"512":0,"1024":3},"adaptive_target_span":{"accepted":3,"strict_hits":3,"strict_span_voxels":3072,"strict_target_samples":771},"fixed_1024":{"gate_accepted":3,"strict_hits":3,"strict_span_voxels":3072,"strict_target_samples":771},"adaptive_full_1024_strict_hits":3,"none_accepted":12}},
+    "5732":{"coverage":{"natural_endpoints":1594,"eight_sample_seed":1594,"nearest_line_within4":12,"tangent_cos_at_least_0.9":12,"reference_has_1024_forward":11,"incoming_8_match_same_line":10,"eligible":10,"unique_reference_lines":4},"eligible":10,"flow_corrected":{"gate_accepts_by_length":{"256":1,"512":1,"1024":1},"selected_horizons":{"256":0,"512":0,"1024":1},"adaptive_target_span":{"accepted":1,"strict_hits":1,"strict_span_voxels":1024,"strict_target_samples":257},"fixed_1024":{"gate_accepted":1,"strict_hits":1,"strict_span_voxels":1024,"strict_target_samples":257},"adaptive_full_1024_strict_hits":1,"none_accepted":9},"ribbon_raw":{"gate_accepts_by_length":{"256":1,"512":1,"1024":1},"selected_horizons":{"256":0,"512":0,"1024":1},"adaptive_target_span":{"accepted":1,"strict_hits":1,"strict_span_voxels":1024,"strict_target_samples":257},"fixed_1024":{"gate_accepted":1,"strict_hits":1,"strict_span_voxels":1024,"strict_target_samples":257},"adaptive_full_1024_strict_hits":1,"none_accepted":9}},
+    "5876":{"coverage":{"natural_endpoints":1764,"eight_sample_seed":1764,"nearest_line_within4":32,"tangent_cos_at_least_0.9":32,"reference_has_1024_forward":22,"incoming_8_match_same_line":16,"eligible":16,"unique_reference_lines":4},"eligible":16,"flow_corrected":{"gate_accepts_by_length":{"256":7,"512":5,"1024":4},"selected_horizons":{"256":2,"512":1,"1024":4},"adaptive_target_span":{"accepted":7,"strict_hits":4,"strict_span_voxels":3584,"strict_target_samples":900},"fixed_1024":{"gate_accepted":4,"strict_hits":3,"strict_span_voxels":3072,"strict_target_samples":771},"adaptive_full_1024_strict_hits":3,"none_accepted":9},"ribbon_raw":{"gate_accepts_by_length":{"256":6,"512":5,"1024":4},"selected_horizons":{"256":1,"512":1,"1024":4},"adaptive_target_span":{"accepted":6,"strict_hits":4,"strict_span_voxels":3584,"strict_target_samples":900},"fixed_1024":{"gate_accepted":4,"strict_hits":3,"strict_span_voxels":3072,"strict_target_samples":771},"adaptive_full_1024_strict_hits":3,"none_accepted":10}},
+    "6252":{"coverage":{"natural_endpoints":1948,"eight_sample_seed":1948,"nearest_line_within4":48,"tangent_cos_at_least_0.9":48,"reference_has_1024_forward":34,"incoming_8_match_same_line":18,"eligible":18,"unique_reference_lines":4},"eligible":18,"flow_corrected":{"gate_accepts_by_length":{"256":7,"512":6,"1024":3},"selected_horizons":{"256":2,"512":3,"1024":3},"adaptive_target_span":{"accepted":8,"strict_hits":6,"strict_span_voxels":3584,"strict_target_samples":902},"fixed_1024":{"gate_accepted":3,"strict_hits":2,"strict_span_voxels":2048,"strict_target_samples":514},"adaptive_full_1024_strict_hits":2,"none_accepted":10},"ribbon_raw":{"gate_accepts_by_length":{"256":6,"512":5,"1024":3},"selected_horizons":{"256":2,"512":2,"1024":3},"adaptive_target_span":{"accepted":7,"strict_hits":6,"strict_span_voxels":3584,"strict_target_samples":902},"fixed_1024":{"gate_accepted":3,"strict_hits":2,"strict_span_voxels":2048,"strict_target_samples":514},"adaptive_full_1024_strict_hits":2,"none_accepted":11}},
+    "6412":{"coverage":{"natural_endpoints":2376,"eight_sample_seed":2376,"nearest_line_within4":40,"tangent_cos_at_least_0.9":40,"reference_has_1024_forward":28,"incoming_8_match_same_line":18,"eligible":18,"unique_reference_lines":4},"eligible":18,"flow_corrected":{"gate_accepts_by_length":{"256":10,"512":8,"1024":8},"selected_horizons":{"256":2,"512":0,"1024":8},"adaptive_target_span":{"accepted":10,"strict_hits":10,"strict_span_voxels":8704,"strict_target_samples":2186},"fixed_1024":{"gate_accepted":8,"strict_hits":8,"strict_span_voxels":8192,"strict_target_samples":2056},"adaptive_full_1024_strict_hits":8,"none_accepted":8},"ribbon_raw":{"gate_accepts_by_length":{"256":9,"512":8,"1024":8},"selected_horizons":{"256":1,"512":0,"1024":8},"adaptive_target_span":{"accepted":9,"strict_hits":9,"strict_span_voxels":8448,"strict_target_samples":2121},"fixed_1024":{"gate_accepted":8,"strict_hits":8,"strict_span_voxels":8192,"strict_target_samples":2056},"adaptive_full_1024_strict_hits":8,"none_accepted":9}},
+    "6788":{"coverage":{"natural_endpoints":2168,"eight_sample_seed":2168,"nearest_line_within4":121,"tangent_cos_at_least_0.9":120,"reference_has_1024_forward":95,"incoming_8_match_same_line":54,"eligible":54,"unique_reference_lines":4},"eligible":54,"flow_corrected":{"gate_accepts_by_length":{"256":44,"512":40,"1024":33},"selected_horizons":{"256":4,"512":7,"1024":33},"adaptive_target_span":{"accepted":44,"strict_hits":43,"strict_span_voxels":37376,"strict_target_samples":9387},"fixed_1024":{"gate_accepted":33,"strict_hits":32,"strict_span_voxels":32768,"strict_target_samples":8224},"adaptive_full_1024_strict_hits":32,"none_accepted":10},"ribbon_raw":{"gate_accepts_by_length":{"256":42,"512":39,"1024":31},"selected_horizons":{"256":3,"512":8,"1024":31},"adaptive_target_span":{"accepted":42,"strict_hits":42,"strict_span_voxels":36608,"strict_target_samples":9194},"fixed_1024":{"gate_accepted":31,"strict_hits":31,"strict_span_voxels":31744,"strict_target_samples":7967},"adaptive_full_1024_strict_hits":31,"none_accepted":12}},
+    "6956":{"coverage":{"natural_endpoints":2172,"eight_sample_seed":2172,"nearest_line_within4":14,"tangent_cos_at_least_0.9":14,"reference_has_1024_forward":9,"incoming_8_match_same_line":2,"eligible":2,"unique_reference_lines":4},"eligible":2,"flow_corrected":{"gate_accepts_by_length":{"256":0,"512":0,"1024":0},"selected_horizons":{"256":0,"512":0,"1024":0},"adaptive_target_span":{"accepted":0,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"fixed_1024":{"gate_accepted":0,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":2},"ribbon_raw":{"gate_accepts_by_length":{"256":0,"512":0,"1024":0},"selected_horizons":{"256":0,"512":0,"1024":0},"adaptive_target_span":{"accepted":0,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"fixed_1024":{"gate_accepted":0,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":2}},
+    "7308":{"coverage":{"natural_endpoints":2258,"eight_sample_seed":2258,"nearest_line_within4":29,"tangent_cos_at_least_0.9":26,"reference_has_1024_forward":24,"incoming_8_match_same_line":12,"eligible":12,"unique_reference_lines":4},"eligible":12,"flow_corrected":{"gate_accepts_by_length":{"256":3,"512":3,"1024":2},"selected_horizons":{"256":0,"512":1,"1024":2},"adaptive_target_span":{"accepted":3,"strict_hits":1,"strict_span_voxels":1024,"strict_target_samples":257},"fixed_1024":{"gate_accepted":2,"strict_hits":1,"strict_span_voxels":1024,"strict_target_samples":257},"adaptive_full_1024_strict_hits":1,"none_accepted":9},"ribbon_raw":{"gate_accepts_by_length":{"256":3,"512":3,"1024":2},"selected_horizons":{"256":0,"512":1,"1024":2},"adaptive_target_span":{"accepted":3,"strict_hits":1,"strict_span_voxels":1024,"strict_target_samples":257},"fixed_1024":{"gate_accepted":2,"strict_hits":1,"strict_span_voxels":1024,"strict_target_samples":257},"adaptive_full_1024_strict_hits":1,"none_accepted":9}},
+    "7508":{"coverage":{"natural_endpoints":2592,"eight_sample_seed":2592,"nearest_line_within4":27,"tangent_cos_at_least_0.9":27,"reference_has_1024_forward":18,"incoming_8_match_same_line":11,"eligible":11,"unique_reference_lines":4},"eligible":11,"flow_corrected":{"gate_accepts_by_length":{"256":1,"512":1,"1024":1},"selected_horizons":{"256":0,"512":0,"1024":1},"adaptive_target_span":{"accepted":1,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"fixed_1024":{"gate_accepted":1,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":10},"ribbon_raw":{"gate_accepts_by_length":{"256":1,"512":1,"1024":1},"selected_horizons":{"256":0,"512":0,"1024":1},"adaptive_target_span":{"accepted":1,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"fixed_1024":{"gate_accepted":1,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":10}},
+    "7836":{"coverage":{"natural_endpoints":2974,"eight_sample_seed":2974,"nearest_line_within4":55,"tangent_cos_at_least_0.9":43,"reference_has_1024_forward":30,"incoming_8_match_same_line":20,"eligible":20,"unique_reference_lines":4},"eligible":20,"flow_corrected":{"gate_accepts_by_length":{"256":4,"512":3,"1024":0},"selected_horizons":{"256":1,"512":3,"1024":0},"adaptive_target_span":{"accepted":4,"strict_hits":1,"strict_span_voxels":256,"strict_target_samples":65},"fixed_1024":{"gate_accepted":0,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":16},"ribbon_raw":{"gate_accepts_by_length":{"256":4,"512":3,"1024":1},"selected_horizons":{"256":1,"512":2,"1024":1},"adaptive_target_span":{"accepted":4,"strict_hits":2,"strict_span_voxels":768,"strict_target_samples":194},"fixed_1024":{"gate_accepted":1,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":16}},
+    "8052":{"coverage":{"natural_endpoints":4498,"eight_sample_seed":4498,"nearest_line_within4":68,"tangent_cos_at_least_0.9":62,"reference_has_1024_forward":49,"incoming_8_match_same_line":27,"eligible":27,"unique_reference_lines":5},"eligible":27,"flow_corrected":{"gate_accepts_by_length":{"256":7,"512":4,"1024":2},"selected_horizons":{"256":3,"512":2,"1024":2},"adaptive_target_span":{"accepted":7,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"fixed_1024":{"gate_accepted":2,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":20},"ribbon_raw":{"gate_accepts_by_length":{"256":2,"512":2,"1024":1},"selected_horizons":{"256":0,"512":1,"1024":1},"adaptive_target_span":{"accepted":2,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"fixed_1024":{"gate_accepted":1,"strict_hits":0,"strict_span_voxels":0,"strict_target_samples":0},"adaptive_full_1024_strict_hits":0,"none_accepted":25}}
+  }
+}

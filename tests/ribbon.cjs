@@ -16,12 +16,14 @@ const cases = vm.runInContext('data.cases',ctx);
 for (const [j,c] of cases.entries()) {
   get('pages').value=String(j); get('pages').onchange();
   assert.ok(get('headline').textContent);
+  if(c.ct)assert.ok(get('map').children.some(n=>n.attrs.href===c.ct.uri));
+  if(c.before)assert.equal(get('prevToggle').hidden,false);
   const before=get('map').attrs.viewBox;
   get('zoom').onclick();
   assert.notEqual(get('map').attrs.viewBox,before);
   for(const p of ['-1','0','1','2','3','4']){
     get('plane').value=p;get('plane').oninput();
-    for(const x of ['0','256']){
+    for(const x of ['0',String(c.path.length-1)]){
       get('progress').value=x;get('progress').oninput();
       assert.ok(!/NaN|undefined/.test(get('map').attrs.viewBox+get('pos').textContent));
     }
@@ -33,7 +35,7 @@ for (const [j,c] of cases.entries()) {
       assert.ok(get('cmd').textContent.includes('--match '+c.stamp));
     } else assert.equal(get('cmd').textContent,'');
   }
-  for(const layer of ['track','mesh','ribbon','measure']){
+  for(const layer of ['track','mesh','ribbon','measure','before','scan']){
     get(layer).checked=false; get(layer).oninput();get(layer).checked=true;
   }
 }

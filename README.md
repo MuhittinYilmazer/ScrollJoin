@@ -1,35 +1,22 @@
 # ScrollJoin
 
-**How far can we follow one papyrus sheet after a machine trace stops?** ScrollJoin works on cross-sections of carbonized scrolls. Pick a point and a direction on an existing trace. If the trace is long enough, the viewer keeps it. Otherwise it estimates the next 1,024 voxels from five adjacent slices and shows the reviewer where to check the scan.
+**Can you follow the same papyrus sheet after a machine trace ends?** ScrollJoin 0.4 proposes a continuation, shows it over a local CT slice and lets a reviewer export groups of measured points. Its CPU tracker estimates how the sheet changes across five XY slices. It can also flag a bad continuation that looks plausible in one slice.
 
-[Download the offline demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) · [Review a real trace](docs/review.md) · [Reproduce the measurements](docs/ribbon.md) · [Earlier gap experiments](docs/gaps.md)
+[Download the offline demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) · [Inspect a scan](docs/review.md) · [Regenerate five real cases](docs/flow.md#see-five-contrasting-cases) · [Experiments and limits](docs/flow.md) · [Fixed protocol](docs/protocol.md)
 
-![A synthetic gap above a separate chart of strict mesh agreement on 24 PHercParis4 depths](docs/ribbon.svg)
+On **31 additional PHercParis4 sections** we asked how often a 1,024-voxel continuation follows the right reference branch and reaches its intended end. At **132 review slots**, the new method raised strict matches from **57 to 92**. Reusing exactly the old starting locations gave 97. The primary count is 92 because we [specified the ranking before scoring](https://github.com/MuhittinYilmazer/ScrollJoin/commit/1788f586319463806d82ede9df798bfa791fac4c).
 
-Save the HTML and open it in a browser. **Inspect** magnifies the part of the path under the slider. Switch the gray traces between depths to see what evidence remains at the gap. The demo contains only synthetic geometry.
+![Fixed-count selection and geometry on the new PHercParis4 depths](docs/flow.svg)
 
-## Results on PHercParis4
+The region and direction for this test come from six reference surfaces. At **actual machine-trace ends**, we could check 3,810 of 302,044 tips on these sections. At equal review counts the methods scored 238 and 371 out of 465 on that subset. On PHerc0139, the same endpoint comparison **fell from 54 to 53 of 62**. See the [transfer checks and eligibility counts](docs/flow.md). These are measures of local geometry. Human review speed and downstream spiral-fit improvement remain untested.
 
-**Can the method follow a known surface?** Given a short starting chord from a verified mesh, the walk estimates how the sheet shifts sideways across depth. On 24 new sections it reached the intended endpoint and followed the reference in both directions of the distance check **293 times in 1,198 trials**. Using the same five slices without estimating that shift gave 228. The single-plane walk gave 154. The moving fit beat the flat fit on 14 depths and tied on ten. The full [test and per-depth results](docs/ribbon.md) include stricter distance thresholds and failures.
+### Why it works
 
-**Is it better than keeping the original line?** This requires a separate test. We could place an oriented start on a machine trace for 878 of the 1,198 locations. The reference supplied the neighborhood and direction. The table uses the [calibrated length of the supplied trace](docs/raw_track.md).
-
-| Available forward trace | Approach | Complete proposals | Strict matches |
-| --- | --- | ---: | ---: |
-| Long enough, 288 starts | Follow the supplied trace | 288 | **166** |
-| Same 288 starts | Five-plane walk | 288 | 145 |
-| Too short, 590 starts | Five-plane walk | 590 | 94 |
-| Same 590 starts | Walk with review filter | 125 | **49** |
-
-The reviewer can examine 125 extra paths beyond what the original lines can supply. **76 of those 125 missed the strict target.** We keep this a review tool. There is no evidence yet of faster annotation or better global flattening. The 24 sections share six surfaces on one scroll. No official fiber or winding-inference baseline was run.
-
-[Regenerate four real overlays privately](docs/review.md#recreate-four-real-overlays-locally), including a case where the filter accepts a wrong path. An exploratory [observed-point check](docs/review.md#which-measured-points-reach-past-a-short-trace) found 102 eligible groups beyond the original track length. Both the measured group and its predicted approach agreed with the reference in 69 cases.
-
-A path can follow a mistaken trace perfectly. In a [deliberately difficult control](docs/discrepancy.md), five restorations scored as exact even though their two sides appeared far apart along the verified surface. This is why we report agreement with the reference separately from artificial gap recovery.
+A path can stay on a sheet but arrive late. Summing small zigzags overestimates how far the tracker has advanced. Smoothing the path before measuring distance lifted the original walk from 111 to 208 strict matches across 728 short starts. The new **Flow** update takes direction cues from nearby layers while allowing only very close observations to pull the path sideways. With both changes we got 258 matches. The 470 misses include eight cases the old walk solved.
 
 ## Try it locally
 
-Python 3.10+, NumPy and SciPy. The optional mesh extra adds Pillow.
+Python 3.10+, NumPy and SciPy. The mesh extra adds Pillow. A matching local Zarr volume also needs the `ct` extra.
 
 ```bash
 git clone https://github.com/MuhittinYilmazer/ScrollJoin.git
@@ -38,9 +25,22 @@ python -m pip install '.[mesh]'
 python -m scrolljoin.ribbon_review demo -o local-demo.html
 ```
 
+Open the local HTML, choose **Inspect**, and toggle the old walk and known reference. This demo is synthetic. For private data you can ask for a ranked queue at natural endpoints. Replace the example paths with your five-plane archive and a ZYX array in matching coordinates.
+
+```bash
+python -m pip install '.[ct]'
+python -m scrolljoin.ribbon_review queue slab.npz --ct scan.zarr/2 --limit 512 --count 6 -o review.html
+```
+
+Leave off `--ct` to view extracted traces alone. The optional `--adaptive` mode keeps shorter continuations when the full path fails its checks. The experimental `--rank learned` orders full paths using a [small fitted model](docs/confidence.md). A passing score cannot rule out a jump between layers.
+
 [Review instructions](docs/review.md) cover local `.vctracks` input, choosing a start, comparing the five planes and exporting a checked group of observed points in VC point-collection JSON. The tool never changes a source trace. Check the corresponding CT and coordinate frame before using any group. Unobserved positions are excluded from export. A live VC3D import and a spiral-fit comparison are still outstanding.
 
-## Earlier gap review
+## Earlier experiments
+
+The [0.3 study](docs/ribbon.md) used a different start protocol on 24 depths. Those depths now count as development data. The [private overlay generator](docs/review.md#recreate-four-real-overlays-locally) retains its original 0.3 selection so its examples remain reproducible.
+
+### Earlier gap review
 
 The [0.2 tool](docs/gaps.md) ranks pairs of broken traces. Its [trained ranker](docs/transfer.md) lost to a two-neighbor rule on the main artificial-cut comparison. The 0.3 five-plane walk uses geometry and requires no training.
 

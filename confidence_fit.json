@@ -1,0 +1,100 @@
+{
+  "weights": {
+    "raw": [
+      -11.373554802,
+      -0.68954034,
+      -2.116210833,
+      -2.855878757
+    ],
+    "corrected": [
+      -8.333891238,
+      -0.753356846,
+      -2.984853251
+    ]
+  },
+  "in_sample": {
+    "short": 760,
+    "budget": 131,
+    "raw": {
+      "all": {
+        "within6": 180,
+        "within4": 86,
+        "landed": 124
+      },
+      "gate": {
+        "within6": 87,
+        "within4": 48,
+        "landed": 64
+      },
+      "reverse": {
+        "within6": 87,
+        "within4": 48,
+        "landed": 64
+      },
+      "tangent": {
+        "within6": 87,
+        "within4": 49,
+        "landed": 66
+      },
+      "ranked": {
+        "within6": 87,
+        "within4": 51,
+        "landed": 74
+      }
+    },
+    "ribbon": {
+      "all": {
+        "within6": 252,
+        "within4": 172,
+        "landed": 242
+      },
+      "gate": {
+        "within6": 103,
+        "within4": 79,
+        "landed": 99
+      },
+      "reverse": {
+        "within6": 103,
+        "within4": 79,
+        "landed": 99
+      },
+      "tangent": {
+        "within6": 92,
+        "within4": 75,
+        "landed": 90
+      },
+      "ranked": {
+        "within6": 108,
+        "within4": 87,
+        "landed": 104
+      }
+    },
+    "flow": {
+      "all": {
+        "within6": 302,
+        "within4": 207,
+        "landed": 289
+      },
+      "gate": {
+        "within6": 102,
+        "within4": 79,
+        "landed": 98
+      },
+      "reverse": {
+        "within6": 107,
+        "within4": 82,
+        "landed": 102
+      },
+      "tangent": {
+        "within6": 98,
+        "within4": 82,
+        "landed": 95
+      },
+      "ranked": {
+        "within6": 109,
+        "within4": 90,
+        "landed": 105
+      }
+    }
+  }
+}

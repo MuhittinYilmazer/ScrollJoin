@@ -1,0 +1,191 @@
+{
+  "total": {
+    "seeds": 54,
+    "eligible": 45,
+    "short": 21,
+    "track": {
+      "n": 24,
+      "strict": 19,
+      "arc6": 20,
+      "arc4": 9
+    },
+    "track_smooth": {
+      "n": 24,
+      "strict": 18,
+      "arc6": 18,
+      "arc4": 9
+    },
+    "center_smooth": {
+      "n": 21,
+      "strict": 2,
+      "arc6": 2,
+      "arc4": 0
+    },
+    "flat_smooth": {
+      "n": 21,
+      "strict": 2,
+      "arc6": 2,
+      "arc4": 0
+    },
+    "original": {
+      "n": 21,
+      "strict": 2,
+      "arc6": 2,
+      "arc4": 0
+    },
+    "original_gate": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "original_reverse": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "ribbon": {
+      "n": 21,
+      "strict": 2,
+      "arc6": 2,
+      "arc4": 0
+    },
+    "ribbon_long": {
+      "n": 24,
+      "strict": 18,
+      "arc6": 18,
+      "arc4": 10
+    },
+    "ribbon_same": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "ribbon_reverse": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "ribbon_filter": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "ribbon_learned": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "original_learned": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "flow_raw": {
+      "n": 21,
+      "strict": 2,
+      "arc6": 2,
+      "arc4": 0
+    },
+    "flow": {
+      "n": 21,
+      "strict": 2,
+      "arc6": 2,
+      "arc4": 0
+    },
+    "flow_long": {
+      "n": 24,
+      "strict": 18,
+      "arc6": 18,
+      "arc4": 10
+    },
+    "flow_same": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "flow_reverse": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "flow_filter": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "flow_double": {
+      "n": 2,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "flow_learned": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "graph": {
+      "n": 9,
+      "strict": 2,
+      "arc6": 2,
+      "arc4": 0
+    },
+    "graph_ranked": {
+      "n": 1,
+      "strict": 1,
+      "arc6": 1,
+      "arc4": 0
+    },
+    "flow_vs_graph": {
+      "gained": 0,
+      "lost": 0,
+      "shared": 2
+    },
+    "flow_vs_ribbon": {
+      "gained": 0,
+      "lost": 0,
+      "shared": 2
+    },
+    "ribbon_pairs_all": {
+      "gained": 0,
+      "lost": 0
+    },
+    "flow_pairs_all": {
+      "gained": 0,
+      "lost": 0
+    },
+    "ribbon_pairs_same": {
+      "gained": 0,
+      "lost": 0
+    },
+    "flow_pairs_same": {
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "by_depth": {
+    "7772":{"seeds":3,"eligible":2,"short":1,"track":{"n":1,"strict":1,"arc6":1,"arc4":0},"track_smooth":{"n":1,"strict":1,"arc6":1,"arc4":0},"center_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"original":{"n":1,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":1,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":1,"strict":1,"arc6":1,"arc4":0},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":1,"strict":1,"arc6":1,"arc4":0},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":1,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "7892":{"seeds":4,"eligible":2,"short":1,"track":{"n":1,"strict":1,"arc6":1,"arc4":1},"track_smooth":{"n":1,"strict":1,"arc6":1,"arc4":1},"center_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"original":{"n":1,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":1,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":1,"strict":1,"arc6":1,"arc4":1},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":1,"strict":1,"arc6":1,"arc4":1},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":1,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8020":{"seeds":5,"eligible":3,"short":1,"track":{"n":2,"strict":2,"arc6":2,"arc4":1},"track_smooth":{"n":2,"strict":2,"arc6":2,"arc4":1},"center_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"original":{"n":1,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":1,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":2,"strict":2,"arc6":2,"arc4":1},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":2,"strict":2,"arc6":2,"arc4":1},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8140":{"seeds":5,"eligible":4,"short":3,"track":{"n":1,"strict":1,"arc6":1,"arc4":1},"track_smooth":{"n":1,"strict":1,"arc6":1,"arc4":1},"center_smooth":{"n":3,"strict":1,"arc6":1,"arc4":0},"flat_smooth":{"n":3,"strict":1,"arc6":1,"arc4":0},"original":{"n":3,"strict":1,"arc6":1,"arc4":0},"original_gate":{"n":1,"strict":1,"arc6":1,"arc4":0},"original_reverse":{"n":1,"strict":1,"arc6":1,"arc4":0},"ribbon":{"n":3,"strict":1,"arc6":1,"arc4":0},"ribbon_long":{"n":1,"strict":1,"arc6":1,"arc4":1},"ribbon_same":{"n":1,"strict":1,"arc6":1,"arc4":0},"ribbon_reverse":{"n":1,"strict":1,"arc6":1,"arc4":0},"ribbon_filter":{"n":1,"strict":1,"arc6":1,"arc4":0},"ribbon_learned":{"n":1,"strict":1,"arc6":1,"arc4":0},"original_learned":{"n":1,"strict":1,"arc6":1,"arc4":0},"flow_raw":{"n":3,"strict":1,"arc6":1,"arc4":0},"flow":{"n":3,"strict":1,"arc6":1,"arc4":0},"flow_long":{"n":1,"strict":1,"arc6":1,"arc4":1},"flow_same":{"n":1,"strict":1,"arc6":1,"arc4":0},"flow_reverse":{"n":1,"strict":1,"arc6":1,"arc4":0},"flow_filter":{"n":1,"strict":1,"arc6":1,"arc4":0},"flow_double":{"n":2,"strict":1,"arc6":1,"arc4":0},"flow_learned":{"n":1,"strict":1,"arc6":1,"arc4":0},"graph":{"n":1,"strict":1,"arc6":1,"arc4":0},"graph_ranked":{"n":1,"strict":1,"arc6":1,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":1},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":1},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8260":{"seeds":5,"eligible":4,"short":2,"track":{"n":2,"strict":2,"arc6":2,"arc4":1},"track_smooth":{"n":2,"strict":2,"arc6":2,"arc4":2},"center_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"original":{"n":2,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":2,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":2,"strict":2,"arc6":2,"arc4":2},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":2,"strict":2,"arc6":2,"arc4":2},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8380":{"seeds":5,"eligible":5,"short":3,"track":{"n":2,"strict":2,"arc6":2,"arc4":2},"track_smooth":{"n":2,"strict":2,"arc6":2,"arc4":2},"center_smooth":{"n":3,"strict":1,"arc6":1,"arc4":0},"flat_smooth":{"n":3,"strict":1,"arc6":1,"arc4":0},"original":{"n":3,"strict":1,"arc6":1,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":3,"strict":1,"arc6":1,"arc4":0},"ribbon_long":{"n":2,"strict":2,"arc6":2,"arc4":2},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":3,"strict":1,"arc6":1,"arc4":0},"flow":{"n":3,"strict":1,"arc6":1,"arc4":0},"flow_long":{"n":2,"strict":2,"arc6":2,"arc4":2},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":1,"strict":1,"arc6":1,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":1},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":1},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8500":{"seeds":5,"eligible":5,"short":2,"track":{"n":3,"strict":2,"arc6":2,"arc4":0},"track_smooth":{"n":3,"strict":2,"arc6":2,"arc4":0},"center_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"original":{"n":2,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":2,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":3,"strict":2,"arc6":2,"arc4":1},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":3,"strict":2,"arc6":2,"arc4":1},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":1,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8628":{"seeds":5,"eligible":5,"short":2,"track":{"n":3,"strict":1,"arc6":1,"arc4":1},"track_smooth":{"n":3,"strict":1,"arc6":1,"arc4":1},"center_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"original":{"n":2,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":2,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":3,"strict":1,"arc6":1,"arc4":1},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":3,"strict":1,"arc6":1,"arc4":1},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":1,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8748":{"seeds":5,"eligible":5,"short":2,"track":{"n":3,"strict":3,"arc6":3,"arc4":1},"track_smooth":{"n":3,"strict":3,"arc6":3,"arc4":1},"center_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"original":{"n":2,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":2,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":3,"strict":3,"arc6":3,"arc4":1},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":3,"strict":3,"arc6":3,"arc4":1},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":1,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8868":{"seeds":5,"eligible":5,"short":2,"track":{"n":3,"strict":3,"arc6":3,"arc4":1},"track_smooth":{"n":3,"strict":2,"arc6":2,"arc4":0},"center_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":2,"strict":0,"arc6":0,"arc4":0},"original":{"n":2,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":2,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":3,"strict":2,"arc6":2,"arc4":0},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow":{"n":2,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":3,"strict":2,"arc6":2,"arc4":0},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":1,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "8988":{"seeds":5,"eligible":3,"short":1,"track":{"n":2,"strict":1,"arc6":2,"arc4":0},"track_smooth":{"n":2,"strict":1,"arc6":1,"arc4":0},"center_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"original":{"n":1,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":1,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":2,"strict":1,"arc6":1,"arc4":0},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":2,"strict":1,"arc6":1,"arc4":0},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":1,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}},
+    "9108":{"seeds":2,"eligible":2,"short":1,"track":{"n":1,"strict":0,"arc6":0,"arc4":0},"track_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"center_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"flat_smooth":{"n":1,"strict":0,"arc6":0,"arc4":0},"original":{"n":1,"strict":0,"arc6":0,"arc4":0},"original_gate":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon":{"n":1,"strict":0,"arc6":0,"arc4":0},"ribbon_long":{"n":1,"strict":0,"arc6":0,"arc4":0},"ribbon_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"ribbon_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"original_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_raw":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow_long":{"n":1,"strict":0,"arc6":0,"arc4":0},"flow_same":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_reverse":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_filter":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_double":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_learned":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph":{"n":0,"strict":0,"arc6":0,"arc4":0},"graph_ranked":{"n":0,"strict":0,"arc6":0,"arc4":0},"flow_vs_graph":{"gained":0,"lost":0,"shared":0},"flow_vs_ribbon":{"gained":0,"lost":0,"shared":0},"ribbon_pairs_all":{"gained":0,"lost":0},"flow_pairs_all":{"gained":0,"lost":0},"ribbon_pairs_same":{"gained":0,"lost":0},"flow_pairs_same":{"gained":0,"lost":0}}
+  }
+}

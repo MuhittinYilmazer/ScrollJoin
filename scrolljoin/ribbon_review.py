@@ -1,4 +1,4 @@
-"""Offline review of a measured XY track, with a ribbon fallback for short tracks."""
+"""Offline review of a measured XY track, with Flow extensions for short tracks."""
 import argparse
 import json
 import hashlib
@@ -8,7 +8,10 @@ from itertools import groupby
 import numpy as np
 from scipy.spatial import cKDTree
 
+from .confidence import score
 from .core import arc
+from .flow import review_walk
+from .progress import smooth_track
 from .raw_track import chord_length, follow
 from .ribbon import STEP, TraceField, _read, review_gate
 from .ribbon_points import PATH_STRIDE, candidates, collection
@@ -45,7 +48,7 @@ def continuation_group(groups, end):
     return max(usable, key=lambda k: len(groups[k]), default=None)
 
 
-def proposal(slab, row, index, sign, field=None):
+def proposal(slab, row, index, sign, field=None, *, method="ribbon", length=1024):
     """Start at an actual center-track sample with eight preceding samples."""
     lines = slab[2][1]
     if row < 0 or row >= len(lines) or sign not in (-1, 1):
@@ -55,21 +58,88 @@ def proposal(slab, row, index, sign, field=None):
         raise ValueError('The start needs eight preceding samples in the chosen direction')
     field = field or TraceField(slab)
     tip, tail = line[index], line[index-8*sign]
-    p, rev, support = field.grow([tail], [tip])
-    raw = follow(line, index, sign, calibrated=True)
+    if length != 1024 and (method != 'flow' or len(line[index::sign]) != 1):
+        raise ValueError('Shorter proposals require Flow at a natural end')
+    if method == 'flow':
+        p, rev, support = review_walk(field, [tail], [tip], length)
+        raw = smooth_track(line, index, sign, length)
+    elif method == 'ribbon':
+        p, rev, support = field.grow([tail], [tip])
+        raw = follow(line, index, sign, calibrated=True)
+    else:
+        raise ValueError('Unknown walk')
+    return _assemble(slab, field, row, index, sign, method, raw, p[0], rev[0], support[0])
+
+
+def _assemble(slab, field, row, index, sign, method, raw, prediction, reverse, support):
+    line = slab[2][1][row]
+    tail = line[index-8*sign]
     use_raw = raw is not None
-    path = raw if use_raw else p[0]
+    path = raw if use_raw else prediction
     groups = sample_groups(field, path)
     forward = line[index::sign]
     end = chord_length(forward, arc(forward))[-1] if len(forward) > 1 else 0.
     preferred = continuation_group(groups, end) if not use_raw else None
-    stamp = hashlib.sha256(json.dumps([field.z, row, index, sign, groups],
+    stamp = hashlib.sha256(json.dumps([method, len(path), field.z, row, index, sign, groups],
                                       separators=(',', ':')).encode()).hexdigest()[:16]
-    return dict(z=field.z, row=row, index=index, sign=sign, stamp=stamp,
-                preferred=preferred, source='track' if use_raw else 'ribbon',
-                passes=bool(review_gate(rev, support)[0]), reverse=float(rev[0]),
-                support=float(support[0]), groups=groups,
-                tail=tail.tolist(), path=path.tolist(), ribbon=p[0].tolist())
+    return dict(z=field.z, row=row, index=index, sign=sign, stamp=stamp, length=STEP*(len(path)-1),
+                preferred=preferred, source='track' if use_raw else method, method=method,
+                passes=bool(review_gate(reverse, support)), reverse=float(reverse),
+                support=float(support), groups=groups,
+                tail=tail.tolist(), path=path.tolist(), ribbon=prediction.tolist())
+
+
+def endpoints(lines, limit):
+    """Sample without replacement, preserving track order. Each direction must point out of its row."""
+    if limit < 1:
+        raise ValueError('Limit must be positive')
+    seeds = [(r, i, s) for r, line in enumerate(lines) if len(line) >= 9
+             for i, s in ((0, -1), (len(line)-1, 1))
+             if np.linalg.norm(line[i]-line[i-8*s]) >= 1.e-6]
+    # Uniform sampling avoids always picking one direction with an even stride.
+    if len(seeds) > limit:
+        rng = np.random.default_rng(0)
+        seeds = [seeds[j] for j in sorted(rng.choice(len(seeds), limit, replace=False))]
+    return seeds
+
+
+def queue(slab, field, count=6, limit=256, rank='reverse', *, adaptive=False):
+    """Batch-screen real endpoints without mesh input. No gaps are exported."""
+    if count < 1 or rank not in ('reverse', 'learned'):
+        raise ValueError('Choose a positive count and a known ranking')
+    lines = slab[2][1]
+    seeds = endpoints(lines, limit)
+    if not seeds:
+        return []
+    tail = np.array([lines[r][i-8*s] for r, i, s in seeds])
+    tip = np.array([lines[r][i] for r, i, s in seeds])
+    # Keep lengths separate. The fitted score only supports a full 1,024 voxels.
+    if adaptive and rank != 'reverse':
+        raise ValueError('Adaptive mode requires reverse ranking')
+    chosen, cases = [], []
+    pending = np.arange(len(seeds))
+    for length in ((1024, 512, 256) if adaptive else (1024,)):
+        if not len(pending):
+            break
+        path, rev, support = review_walk(field, tail[pending], tip[pending], length)
+        eligible = review_gate(rev, support)
+        priority = -rev
+        if rank == 'learned':
+            priority = score(field, path, rev, corrected=True, mode='flow')
+            eligible &= priority > 0
+        for j in np.argsort(-priority, kind='stable'):
+            k = pending[j]
+            if not eligible[j] or any(np.linalg.norm(tip[k]-q) < 32 for q in chosen):
+                continue
+            case = _assemble(slab, field, *seeds[k], 'flow', None, path[j], rev[j], support[j])
+            if case['preferred'] is None:
+                continue
+            chosen.append(tip[k])
+            cases.append(case)
+            if len(cases) == count:
+                return cases
+        pending = pending[~eligible]
+    return cases
 
 
 def _clip(lines, path):
@@ -90,10 +160,13 @@ def _clip(lines, path):
     return result
 
 
-def view(slab, case, target=None):
+def view(slab, case, target=None, *, ct=None):
     lines = slab[2][1]
     original = lines[case['row']][case['index']::case['sign']][:1025]
     path = np.array(case['path'])
+    if ct is not None:
+        from .backdrop import backdrop
+        case = dict(case, ct=backdrop(case, ct))
     return dict(case, raw=original.tolist(), target=None if target is None else target.tolist(),
                 planes=[_clip(lines, path) for _, lines, _ in slab])
 
@@ -119,7 +192,8 @@ def example():
         others = [line+[k, 0] for k in (-27, 24)]
         lines = ([line[:198], line[230:]] if i == 0 else [line]) + others
         planes.append((160+i*8, lines, np.arange(len(lines))))
-    case = view(planes, proposal(planes, 0, 16, 1), sheet[16:507])
+    case = view(planes, proposal(planes, 0, 16, 1, method='flow'), sheet[16:507])
+    case['before'] = np.round(proposal(planes, 0, 16, 1)['path'], 3).tolist()
     # Retain the full-resolution walker. Downsample synthetic display lines only.
     for name in ('raw', 'target'):
         case[name] = np.round(case[name][::3], 2).tolist()
@@ -132,7 +206,7 @@ def example():
 
 def export(slab, case, start, end, checked, stamp):
     """Recompute the requested contiguous samples, excluding rejected hypotheses."""
-    if case['source'] == 'ribbon' and not case['passes']:
+    if case['source'] != 'track' and not case['passes']:
         raise ValueError('Unsupported extension. Inspect the scan and trace by hand')
     if case['z'] != slab[2][0] or stamp != case['stamp']:
         raise ValueError('Different review or group data. Review this slab again')
@@ -148,10 +222,21 @@ def main():
     demo = sub.add_parser('demo')
     review = sub.add_parser('review')
     save = sub.add_parser('export')
-    for cmd in (demo, review, save):
+    batch = sub.add_parser('queue', help='Find supported continuations at real track ends')
+    batch.add_argument('slab', type=Path)
+    batch.add_argument('--count', type=int, default=6)
+    batch.add_argument('--limit', type=int, default=256, help='Upper bound on endpoints tested')
+    batch.add_argument('--adaptive', action='store_true',
+                       help='For failed full walks, try 512 and then 256 voxels')
+    batch.add_argument('--rank', choices=['reverse', 'learned'], default='reverse')
+    for cmd in (review, batch):
+        cmd.add_argument('--ct', type=Path, help='Matching local ZYX .npy or Zarr array')
+    for cmd in (demo, review, save, batch):
         cmd.add_argument('-o', '--output', type=Path, required=True)
     for cmd in (review, save):
         cmd.add_argument('slab', type=Path)
+        cmd.add_argument('--length', type=int, choices=[256, 512, 1024], default=1024)
+        cmd.add_argument('--method', choices=['flow', 'ribbon'], default='flow')
         cmd.add_argument('--row', type=int, help='Zero-based center track row')
         cmd.add_argument('--index', type=int, help='Zero-based sample on that row')
         cmd.add_argument('--sign', type=int, choices=[-1, 1], default=1)
@@ -169,15 +254,29 @@ def main():
         return
     slab = _read(args.slab)
     field = TraceField(slab)
-    if args.command == 'review' and args.near is not None:
+    if args.command == 'queue':
+        if args.adaptive and args.rank != 'reverse':
+            parser.error('Use --adaptive with --rank reverse')
+        cases = queue(slab, field, args.count, args.limit, args.rank, adaptive=args.adaptive)
+        if not cases:
+            parser.error('No supported groups at sampled tips. Try a larger limit or another slab.')
+    elif args.command == 'review' and args.near is not None:
         if args.row is not None or args.index is not None:
             parser.error('Use either --near or --row and --index')
         args.row, args.index, args.sign = near(slab, field, args.near[:2], args.near[2:])
     elif args.row is None or args.index is None:
         parser.error('Specify a row and index')
-    case = proposal(slab, args.row, args.index, args.sign, field)
-    if args.command == 'review':
-        write_html(args.output, [view(slab, case)], 'review')
+    if args.command != 'queue':
+        case = proposal(slab, args.row, args.index, args.sign, field, method=args.method, length=args.length)
+        cases = [case]
+    if args.command in ('queue', 'review'):
+        if cases[0]['method'] == 'flow':
+            tail = [item['tail'] for item in cases]
+            tip = [item['path'][0] for item in cases]
+            before = field.grow(tail, tip)[0]
+            for item, old in zip(cases, before):
+                item['before'] = old[:len(item['path'])].tolist()
+        write_html(args.output, [view(slab, item, ct=args.ct) for item in cases], 'review')
         return
     doc = export(slab, case, *args.group, args.checked_ct, args.match)
     with args.output.open('x', encoding='utf8') as out:

@@ -17,22 +17,39 @@ The cache uses the actual closest center depth. Replace the name in the second c
 
 If you already know the center row, use `--row 0 --index 16 --sign 1` instead of `--near`. The row and sample indices are zero-based in the unpacked center plane. Sign −1 follows decreasing indices. The working chord runs from eight samples behind the chosen index to the index itself.
 
+## Queue at machine-trace ends
+
+```bash
+python -m scrolljoin.ribbon_review queue cache-local/myscan-8500.npz --limit 512 --count 6 -o tips.html
+python -m scrolljoin.ribbon_review queue cache-local/myscan-8500.npz --adaptive --limit 512 --count 12 -o more-tips.html
+```
+
+The queue considers both ends of each row with eight preceding edges and a nonzero chord. It samples at most `--limit` ends without replacement with a fixed seed and restores input order. It batches the walk, retains proposals passing both checks, orders by increasing reverse error and skips starts within 32 voxels of a retained tip. A displayed case needs at least four consecutive measured samples in a group reaching beyond the start. The command returns fewer than `--count` if necessary and reports an empty queue without creating a file.
+
+With `--adaptive`, failed walks get another chance at 512 and then 256 voxels. Full-length walks are shown first. A repeated failure at every length leaves the start out. The optional `--rank learned` replaces reverse ranking on full-length proposals only. Review filtering, spacing and group requirements make this operational queue distinct from the fixed-count study, which preselects starts using references and keeps a fixed number without these extra checks.
+
+## Add the center CT
+
+Install `python -m pip install '.[ct]'`. Add `--ct /path/to/volume.zarr/2` to `review` or `queue` for a local array, or pass a memory-mapped `.npy` file. Supply the matching ZYX array level. The tool assumes zero-based indices, matching voxel centers and no offset or rotation. An in-bounds result cannot prove registration. For the published Paris 4 tracks, use level 2 of the [specified 2.4 µm scan](https://scrollprize.org/data/datasets/spiral-input-PHercParis4-README.md). Each local image includes up to 100 voxels of context and uses the 1st and 99th percentiles for contrast. The HTML embeds the pixels. Keep it private.
+
 ## Review
 
+The command-line default is Flow. Use `--method ribbon` on `review` for the previous geometry. The **0.3 walk** toggle compares the old predicted walk from the same seed. A long supplied track takes precedence and is shown with denoising in Flow. At a natural endpoint the blue forward segment has zero length.
+
 1. **Check the start.** Confirm the blue trace and direction on the original CT. Gray lines show nearby extracted traces. Change Z to see the surrounding evidence. Colored overlays stay at the original center depth.
-2. **Inspect disagreements.** Use the slider and **Inspect** to check sharp turns, gaps, close parallel traces and the endpoint. The cursor follows the selected path. A long measured track takes precedence. When the input is short, ribbon predicts from the original start, so the paths can separate even before the measured trace ends.
+2. **Inspect disagreements.** Use the slider and **Inspect** to check sharp turns, gaps, close parallel traces and the endpoint. The cursor follows the selected path. A long measured track takes precedence. When the input is short, the walk predicts from the original start, so the paths can separate even before the measured trace ends.
 3. **Select one group.** White points are observations on the center plane. We search at nominal 32-voxel intervals and drop positions without an observation within two voxels. A local check also rejects some competing parallel strands. Every missing position breaks the group. Groups containing a single observation are discarded. The check is heuristic and can miss a jump.
-4. **Verify the whole selected interval on CT.** The viewer contains machine traces only. On a short track, a reverse discrepancy over two voxels or a minimum window support of 0.5 or less disables export. Passing that filter still leaves many incorrect proposals. If the interval is ambiguous, leave it unexported.
+4. **Verify the whole selected interval on CT.** The viewer includes a CT crop only when one was supplied. On a short track, a reverse discrepancy over two voxels or a minimum window support of 0.5 or less disables export. Passing that filter still leaves many incorrect proposals. If the interval is ambiguous, leave it unexported.
 
 ## Save one checked group
 
-For an eligible group the review shows arguments beginning with `--row` and ending with `--match` and a code. Substitute that entire line for `GROUP_ARGUMENTS` below. The acknowledgment is for the person who checked the CT and verified that the working frame matches the intended frame.
+For an eligible group the review shows arguments beginning with `--method` and ending with `--match` and a code. Substitute that entire line for `GROUP_ARGUMENTS` below. The acknowledgment is for the person who checked the CT and verified that the working frame matches the intended frame.
 
 ```bash
 python -m scrolljoin.ribbon_review export cache-local/myscan-8500.npz GROUP_ARGUMENTS --checked-ct -o checked.json
 ```
 
-The command reads the slab again, recomputes the proposal, compares the review code and looks up the exact group boundaries. The file contains a single VC point collection in version 1 JSON, ordered points in **XYZ** in the slab's native units, a new UUID and no winding number. Every saved coordinate comes from a center-plane measurement. There is no rescaling. In particular, Paris 4 spiral-input coordinates and level-0 CT coordinates differ by a factor of four. Never import these numbers directly into a different frame.
+For 0.3 reviews, regenerate the HTML first because the code now binds the method and length. The command reads the slab again, recomputes the proposal, compares the review code and looks up the exact group boundaries. The file contains a single VC point collection in version 1 JSON, ordered points in **XYZ** in the slab's native units, a new UUID and no winding number. Every saved coordinate comes from a center-plane measurement. There is no rescaling. In particular, Paris 4 spiral-input coordinates and level-0 CT coordinates differ by a factor of four. Never import these numbers directly into a different frame.
 
 Test in an isolated copy of the target volume. Confirm that the points coincide with the reviewed sheet. Live VC3D ingestion, winding accuracy and an improvement to the global spiral fit have not been demonstrated.
 
