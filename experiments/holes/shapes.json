@@ -1,0 +1,249 @@
+[
+  {
+    "scan": "PHerc0139",
+    "index": 1,
+    "grid": [
+      364,
+      340
+    ],
+    "count": 2,
+    "total": 18,
+    "bins": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "largest": 9
+  },
+  {
+    "scan": "PHerc0139",
+    "index": 3,
+    "grid": [
+      372,
+      366
+    ],
+    "count": 0,
+    "total": 0,
+    "bins": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "largest": 0
+  },
+  {
+    "scan": "PHerc0139",
+    "index": 5,
+    "grid": [
+      366,
+      365
+    ],
+    "count": 0,
+    "total": 0,
+    "bins": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "largest": 0
+  },
+  {
+    "scan": "PHerc0139",
+    "index": 7,
+    "grid": [
+      363,
+      368
+    ],
+    "count": 0,
+    "total": 0,
+    "bins": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "largest": 0
+  },
+  {
+    "scan": "PHerc0814",
+    "index": 0,
+    "grid": [
+      258,
+      950
+    ],
+    "count": 21,
+    "total": 3449,
+    "bins": [
+      0,
+      1,
+      7,
+      10,
+      3,
+      0
+    ],
+    "largest": 894
+  },
+  {
+    "scan": "PHerc0814",
+    "index": 1,
+    "grid": [
+      239,
+      1084
+    ],
+    "count": 21,
+    "total": 3672,
+    "bins": [
+      0,
+      0,
+      8,
+      9,
+      4,
+      0
+    ],
+    "largest": 800
+  },
+  {
+    "scan": "PHerc0814",
+    "index": 2,
+    "grid": [
+      232,
+      1593
+    ],
+    "count": 40,
+    "total": 7533,
+    "bins": [
+      0,
+      2,
+      15,
+      14,
+      9,
+      0
+    ],
+    "largest": 781
+  },
+  {
+    "scan": "PHerc0814",
+    "index": 3,
+    "grid": [
+      204,
+      345
+    ],
+    "count": 7,
+    "total": 868,
+    "bins": [
+      0,
+      0,
+      2,
+      4,
+      1,
+      0
+    ],
+    "largest": 357
+  },
+  {
+    "scan": "PHerc0814",
+    "index": 4,
+    "grid": [
+      196,
+      595
+    ],
+    "count": 12,
+    "total": 3072,
+    "bins": [
+      0,
+      0,
+      2,
+      6,
+      4,
+      0
+    ],
+    "largest": 791
+  },
+  {
+    "scan": "PHerc0814",
+    "index": 5,
+    "grid": [
+      270,
+      2589
+    ],
+    "count": 65,
+    "total": 10374,
+    "bins": [
+      0,
+      3,
+      22,
+      26,
+      14,
+      0
+    ],
+    "largest": 846
+  },
+  {
+    "scan": "PHerc0814",
+    "index": 6,
+    "grid": [
+      241,
+      1361
+    ],
+    "count": 44,
+    "total": 7035,
+    "bins": [
+      0,
+      3,
+      19,
+      13,
+      9,
+      0
+    ],
+    "largest": 993
+  },
+  {
+    "scan": "PHerc0814",
+    "index": 7,
+    "grid": [
+      231,
+      1223
+    ],
+    "count": 38,
+    "total": 4376,
+    "bins": [
+      3,
+      3,
+      10,
+      17,
+      5,
+      0
+    ],
+    "largest": 589
+  },
+  {
+    "scan": "PHerc0211",
+    "index": 0,
+    "grid": [
+      86,
+      300
+    ],
+    "count": 1,
+    "total": 6,
+    "bins": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "largest": 6
+  }
+]
