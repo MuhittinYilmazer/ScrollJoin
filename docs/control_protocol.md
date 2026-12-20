@@ -1,0 +1,7 @@
+# Does the same extra loss help on existing tracks?
+
+Exploratory control chosen after seeing seeds 1–4 of the [four original arms](fit_protocol.md). Fix before scoring this new arm. Use identical training, weights, seeds, endpoints and evaluations. Replace each anchored Flow strip by measurements from **one continuous baseline track**. Test whether a new connection contributes more than repeating a comparable amount of single-row evidence.
+
+In saved order, take each N-point group of polyline length L and find its midpoint by arc length. On the central XY plane consider only rows retained by the baseline. Do not reuse a row. Visit vertices with at least L/2 of travel on each side in order of distance to the midpoint, breaking ties by row then vertex. Sample N equally spaced arc positions symmetrically around a vertex and snap to the nearest measured vertex, ties to the earlier index. Begin with span L and rescale by L divided by the realized polyline length, capped at the maximum symmetric span. Try up to eight times and retain the closest length. Use the first vertex giving strictly increasing indices and length within 1% of L. Report failure if unmatched.
+
+The proposal locations guide this control. No reference geometry or model outcome enters matching. A positive difference does not by itself distinguish better links from residual differences in spatial support, orientation, curvature and point spacing.
