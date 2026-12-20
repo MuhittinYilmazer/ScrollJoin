@@ -50,16 +50,21 @@ class TraceField:
             self.trees.append(cKDTree(points))
             self.tangents.append(_unit(points[b]-points[a]))
 
-    def _walk(self, tail, tip, mode):
+    def _walk(self, tail, tip, mode, *, length=LENGTH):
         use = [2] if mode == 'center' else range(5)
         z = np.asarray(use, float)-2
         prior = np.exp(-.38*z*z)
+        # Flow borrows orientation more freely across layers, but only
+        # close samples exert appreciable sideways attraction.
+        flow = mode == 'flow'
+        angle, width, attraction, guidance = ((.6, 1.8, 2., .5) if flow
+                                             else (.26, 2.8, 1., .15))
         x = tip
         h = _unit(tip-tail)
         # w is displacement along the normal per eight voxels of depth.
         w = np.zeros(len(x))
         points, evidence = [x], []
-        for _ in range(LENGTH//STEP):
+        for _ in range(length//STEP):
             n = h[:, ::-1]*[-1., 1.]
             pred = x+h*STEP
             stencil = pred[:, None, :]+(w[:, None]*z)[..., None]*n[:, None, :]
@@ -75,23 +80,29 @@ class TraceField:
             sn = _dot(t, n[:, None, :])*np.where(cs < 0, -1., 1.)
             along = _dot(delta, h[:, None, :])
             offset = _dot(delta, n[:, None, :])-sn*along
-            agree = np.exp(-.5*((along/3.)**2+(sn/.26)**2)) * (np.abs(cs) > 1.e-6)
-            weight = agree*np.exp(-.5*(offset/2.8)**2)*prior
+            agree = np.exp(-.5*((along/3.)**2+(sn/angle)**2)) * (np.abs(cs) > 1.e-6)
+            weight = agree*np.exp(-.5*(offset/width)**2)*prior
             mass = weight.sum(1)
             f = (weight*offset).sum(1)
-            if mode == 'ribbon':
+            if mode == 'ribbon' or flow:
                 # Weighted ridge fit offset ~ move + z * change_in_tilt.
                 b = weight@z
                 c = weight@(z*z)+1.2
                 g = (weight*offset)@z
-                move = (f-b*g/c)/(mass+1.-b*b/c)
+                move = (f-b*g/c)/(mass+attraction-b*b/c)
                 w = .98*w+.5*(g-b*move)/c
             else:
                 move = f/(mass+1.)
             # A nearby parallel layer can indicate a bend at a larger
             # distance than we allow for positional correction.
-            orient = weight+.15*agree*np.exp(-.5*(offset/12.)**2)*prior
+            orient = weight+guidance*agree*np.exp(-.5*(offset/12.)**2)*prior
             turn = (orient*sn).sum(1)/(.25+orient.sum(1))
+            if flow:
+                # A difference in heading between planes predicts the
+                # derivative of tilt. Advance by half a step to damp noise.
+                shear = ((orient*sn)@z - (orient@z)*turn)/(orient@(z*z)+1.)
+                w += .5*STEP*shear
+                move += .5*STEP*turn
             h = _unit(h+turn[:, None]*n)
             x = x+STEP*_unit(pred-x+move[:, None]*n)
             points.append(x)

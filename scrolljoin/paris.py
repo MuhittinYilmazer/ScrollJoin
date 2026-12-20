@@ -23,6 +23,12 @@ HOLDOUT = (7412, 7836, 8260, 8684, 9116, 9524, 9964, 10444, 10812,
            14668, 15108, 15572, 15924, 16340, 16764, 17188)
 
 
+PROSPECTIVE = (7348, 7668, 7996, 8324, 8548, 9052, 9428, 9684, 10068, 10124,
+               10916, 11140, 11364, 11900, 12148, 12356, 12780, 13028, 13300,
+               13644, 13924, 14308, 14732, 14916, 15260, 15804, 15988, 16276,
+               16604, 16852, 17332)
+
+
 def fetch(folder, centers, *, meshes=True):
     folder = Path(folder)
     folder.mkdir(exist_ok=True, parents=True)
@@ -52,8 +58,10 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', type=Path)
     choice = parser.add_mutually_exclusive_group()
+    choice.add_argument('--prospective', action='store_true', help='Read the 31 new 0.4 centers')
     choice.add_argument('--holdout', action='store_true', help='Read the 24 fresh centers only')
     choice.add_argument('--repeat', action='store_true', help='Read the 18 additional centers only')
     args = parser.parse_args()
-    centers = HOLDOUT if args.holdout else REPEAT if args.repeat else PILOT
-    fetch(args.directory, centers, meshes=not (args.repeat or args.holdout))
+    centers = (PROSPECTIVE if args.prospective else HOLDOUT if args.holdout
+               else REPEAT if args.repeat else PILOT)
+    fetch(args.directory, centers, meshes=centers is PILOT)
