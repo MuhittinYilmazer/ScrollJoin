@@ -1,0 +1,6 @@
+2026-12-20T18:49:49+00:00
+# Post-hoc choice, fixed repeat across initial fits
+
+The base ablation with track differences alone in the correction gave the strongest pooled mesh results. The original ray-plus-track version lost its pooled gate on the Windcon starting checkpoints. We now test the track-only correction on all other saved starting models from the same two windows, with unchanged knots, thresholds, regularization, optimization and masks. The comparison uses the 4 seeds for each of ctrl (Windcon), rows (single rows), joins (Flow), links (witnessed). Each starts from a different 1,200-update Villa model with the original shared supervision, including neural winding rays. Controls are the starting model and an identically sized nearest correction without track differences.
+
+A useful repeat should improve pooled strict quad satisfaction by five percentage points or more over both controls and avoid a pooled loss on human or contour satisfaction versus the starting model, for each family of initial fits separately. Report all scores by family, window and seed, including individual regressions. This tests sensitivity to initialization on the same evaluation data, not transfer to new geometry. No retuning.

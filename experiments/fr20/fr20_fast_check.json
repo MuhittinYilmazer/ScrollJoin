@@ -1,0 +1,88 @@
+[
+  {
+    "seed": 1,
+    "line_spiral_error_voxels": {
+      "median": 0.0,
+      "p99": 0.0004958519712090492,
+      "maximum": 0.006517057307064533
+    },
+    "line_winding_error": {
+      "median": 0.0,
+      "p99": 1.9073486328125e-05,
+      "maximum": 0.000335693359375
+    },
+    "line_scores": {
+      "points": 152139,
+      "scored": 152097,
+      "off_model": 42,
+      "n025": 91239,
+      "n05": 133893,
+      "jumps": 161,
+      "lines": 51,
+      "f025": 0.5998737647685358,
+      "f05": 0.8803132211680704,
+      "f025_cens": 0.5997081616153649,
+      "f05_cens": 0.8800701989627906,
+      "jumps_per_1k": 1.0585350138398522
+    },
+    "inverse_count": 2409,
+    "inverse_scan_error_voxels": {
+      "median": 0.0,
+      "p99": 0.0003452669770922512,
+      "maximum": 0.000732421875
+    },
+    "anchor_scores": {
+      "evaluated": 3522,
+      "off": 498,
+      "rejected": 0,
+      "outside_z": 0,
+      "nonfinite": 0,
+      "n_fibers": 22,
+      "pooled_off_rate": 0.141396933560477,
+      "equal_fiber_off_rate": 0.18010181597458474
+    }
+  },
+  {
+    "seed": 2,
+    "line_spiral_error_voxels": {
+      "median": 0.0,
+      "p99": 0.0005066522001288789,
+      "maximum": 0.006469798739999533
+    },
+    "line_winding_error": {
+      "median": 0.0,
+      "p99": 1.9073486328125e-05,
+      "maximum": 0.000339508056640625
+    },
+    "line_scores": {
+      "points": 152139,
+      "scored": 152103,
+      "off_model": 36,
+      "n025": 91317,
+      "n05": 133856,
+      "jumps": 169,
+      "lines": 51,
+      "f025": 0.6003629119741228,
+      "f05": 0.8800352392786467,
+      "f025_cens": 0.6002208506694536,
+      "f05_cens": 0.879827000308928,
+      "jumps_per_1k": 1.1110891961368283
+    },
+    "inverse_count": 2409,
+    "inverse_scan_error_voxels": {
+      "median": 0.0,
+      "p99": 0.0003452669770922512,
+      "maximum": 0.0010139921214431524
+    },
+    "anchor_scores": {
+      "evaluated": 3522,
+      "off": 488,
+      "rejected": 0,
+      "outside_z": 0,
+      "nonfinite": 0,
+      "n_fibers": 22,
+      "pooled_off_rate": 0.13855763770584895,
+      "equal_fiber_off_rate": 0.17339312439979207
+    }
+  }
+]

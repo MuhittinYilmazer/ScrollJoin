@@ -1,0 +1,20 @@
+{
+  "line_count": 51,
+  "sample_intervals": 152088,
+  "seed_1_jumps": 161,
+  "seed_2_jumps": 169,
+  "jump_in_both": 135,
+  "jump_in_either": 195,
+  "sample_step_L2_voxels_all": {
+    "count": 152088,
+    "min": 6.111097048176853,
+    "median": 7.183632805482917,
+    "max": 7.280584021001122
+  },
+  "sample_step_L2_voxels_jump_in_either": {
+    "count": 195,
+    "min": 6.794960654665724,
+    "median": 6.940074179946014,
+    "max": 7.256671956957709
+  }
+}

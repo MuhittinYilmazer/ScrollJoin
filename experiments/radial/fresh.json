@@ -1,0 +1,439 @@
+{
+  "villa": "728f25be9a086c530cfaed82836b3da0036dc1db",
+  "summary": {
+    "base": {
+      "original": {
+        "quads": {
+          "satisfied": 81,
+          "total": 4170,
+          "fraction": 0.019424460431654675,
+          "patch_passed": 0,
+          "boundary_passed": 0
+        },
+        "human": {
+          "satisfied": 240,
+          "total": 448,
+          "fraction": 0.5357142857142857,
+          "mean_abs_deviation": 0.21866490785942005
+        },
+        "mesh": {
+          "satisfied": 1901,
+          "total": 4288,
+          "fraction": 0.443330223880597,
+          "mean_abs_deviation": 0.34786654443620396
+        }
+      },
+      "nearest": {
+        "quads": {
+          "satisfied": 113,
+          "total": 4170,
+          "fraction": 0.027098321342925658,
+          "patch_passed": 0,
+          "boundary_passed": 0
+        },
+        "human": {
+          "satisfied": 294,
+          "total": 448,
+          "fraction": 0.65625,
+          "mean_abs_deviation": 0.25443268950097525
+        },
+        "mesh": {
+          "satisfied": 1967,
+          "total": 4288,
+          "fraction": 0.4587220149253731,
+          "mean_abs_deviation": 0.37887312881993995
+        }
+      },
+      "tracks_diff": {
+        "quads": {
+          "satisfied": 52,
+          "total": 4170,
+          "fraction": 0.012470023980815348,
+          "patch_passed": 0,
+          "boundary_passed": 0
+        },
+        "human": {
+          "satisfied": 288,
+          "total": 448,
+          "fraction": 0.6428571428571429,
+          "mean_abs_deviation": 0.12282167944899161
+        },
+        "mesh": {
+          "satisfied": 2078,
+          "total": 4288,
+          "fraction": 0.4846082089552239,
+          "mean_abs_deviation": 0.34610983131095174
+        }
+      },
+      "tracks": {
+        "quads": {
+          "satisfied": 69,
+          "total": 4170,
+          "fraction": 0.016546762589928057,
+          "patch_passed": 0,
+          "boundary_passed": 0
+        },
+        "human": {
+          "satisfied": 366,
+          "total": 448,
+          "fraction": 0.8169642857142857,
+          "mean_abs_deviation": 0.12337296472868989
+        },
+        "mesh": {
+          "satisfied": 2241,
+          "total": 4288,
+          "fraction": 0.5226212686567164,
+          "mean_abs_deviation": 0.3540582100365147
+        }
+      }
+    }
+  },
+  "by_center": {
+    "base": {
+      "14068": {
+        "original": {
+          "quads": {
+            "satisfied": 81,
+            "total": 4170,
+            "fraction": 0.019424460431654675,
+            "patch_passed": 0,
+            "boundary_passed": 0
+          },
+          "human": {
+            "satisfied": 240,
+            "total": 448,
+            "fraction": 0.5357142857142857,
+            "mean_abs_deviation": 0.21866490785942005
+          },
+          "mesh": {
+            "satisfied": 1901,
+            "total": 4288,
+            "fraction": 0.443330223880597,
+            "mean_abs_deviation": 0.34786654443620396
+          }
+        },
+        "nearest": {
+          "quads": {
+            "satisfied": 113,
+            "total": 4170,
+            "fraction": 0.027098321342925658,
+            "patch_passed": 0,
+            "boundary_passed": 0
+          },
+          "human": {
+            "satisfied": 294,
+            "total": 448,
+            "fraction": 0.65625,
+            "mean_abs_deviation": 0.25443268950097525
+          },
+          "mesh": {
+            "satisfied": 1967,
+            "total": 4288,
+            "fraction": 0.4587220149253731,
+            "mean_abs_deviation": 0.37887312881993995
+          }
+        },
+        "tracks_diff": {
+          "quads": {
+            "satisfied": 52,
+            "total": 4170,
+            "fraction": 0.012470023980815348,
+            "patch_passed": 0,
+            "boundary_passed": 0
+          },
+          "human": {
+            "satisfied": 288,
+            "total": 448,
+            "fraction": 0.6428571428571429,
+            "mean_abs_deviation": 0.12282167944899161
+          },
+          "mesh": {
+            "satisfied": 2078,
+            "total": 4288,
+            "fraction": 0.4846082089552239,
+            "mean_abs_deviation": 0.34610983131095174
+          }
+        },
+        "tracks": {
+          "quads": {
+            "satisfied": 69,
+            "total": 4170,
+            "fraction": 0.016546762589928057,
+            "patch_passed": 0,
+            "boundary_passed": 0
+          },
+          "human": {
+            "satisfied": 366,
+            "total": 448,
+            "fraction": 0.8169642857142857,
+            "mean_abs_deviation": 0.12337296472868989
+          },
+          "mesh": {
+            "satisfied": 2241,
+            "total": 4288,
+            "fraction": 0.5226212686567164,
+            "mean_abs_deviation": 0.3540582100365147
+          }
+        }
+      }
+    }
+  },
+  "by_fit": [
+    {
+      "start": "base",
+      "center": 14068,
+      "seed": 1,
+      "model_sha256": "8af82cf60ec3136587168c62a4b68abb1ebd89da6469b9b8f896bfb79a96d6b3",
+      "tracks": 23892,
+      "track_samples": 289498,
+      "available_pairs": 0,
+      "variant": "original",
+      "quads": {
+        "quads": 2085,
+        "quads_with_target": 92,
+        "satisfied": 64,
+        "area_fraction": 0.030695443645083934,
+        "patch_passed": false,
+        "boundary_passed": false
+      },
+      "human": {
+        "strips": 6,
+        "points": 224,
+        "satisfied": 124,
+        "mean_abs_deviation": 0.1975301889921996,
+        "median_abs_deviation": 0.14540037512779236
+      },
+      "mesh": {
+        "strips": 20,
+        "points": 2144,
+        "satisfied": 901,
+        "mean_abs_deviation": 0.34501859104485355,
+        "median_abs_deviation": 0.27778828144073486
+      }
+    },
+    {
+      "start": "base",
+      "center": 14068,
+      "seed": 1,
+      "model_sha256": "8af82cf60ec3136587168c62a4b68abb1ebd89da6469b9b8f896bfb79a96d6b3",
+      "tracks": 23892,
+      "track_samples": 289498,
+      "available_pairs": 0,
+      "variant": "nearest",
+      "quads": {
+        "quads": 2085,
+        "quads_with_target": 92,
+        "satisfied": 71,
+        "area_fraction": 0.03405275779376499,
+        "patch_passed": false,
+        "boundary_passed": false
+      },
+      "human": {
+        "strips": 6,
+        "points": 224,
+        "satisfied": 145,
+        "mean_abs_deviation": 0.2670169416038074,
+        "median_abs_deviation": 0.15193937718868256
+      },
+      "mesh": {
+        "strips": 20,
+        "points": 2144,
+        "satisfied": 936,
+        "mean_abs_deviation": 0.3826456164877649,
+        "median_abs_deviation": 0.3130125403404236
+      }
+    },
+    {
+      "start": "base",
+      "center": 14068,
+      "seed": 1,
+      "model_sha256": "8af82cf60ec3136587168c62a4b68abb1ebd89da6469b9b8f896bfb79a96d6b3",
+      "tracks": 23892,
+      "track_samples": 289498,
+      "available_pairs": 0,
+      "variant": "tracks_diff",
+      "quads": {
+        "quads": 2085,
+        "quads_with_target": 92,
+        "satisfied": 23,
+        "area_fraction": 0.011031175059952039,
+        "patch_passed": false,
+        "boundary_passed": false
+      },
+      "human": {
+        "strips": 6,
+        "points": 224,
+        "satisfied": 163,
+        "mean_abs_deviation": 0.12423503372026191,
+        "median_abs_deviation": 0.10861074924468994
+      },
+      "mesh": {
+        "strips": 20,
+        "points": 2144,
+        "satisfied": 966,
+        "mean_abs_deviation": 0.32543675674230427,
+        "median_abs_deviation": 0.22935104370117188
+      }
+    },
+    {
+      "start": "base",
+      "center": 14068,
+      "seed": 1,
+      "model_sha256": "8af82cf60ec3136587168c62a4b68abb1ebd89da6469b9b8f896bfb79a96d6b3",
+      "tracks": 23892,
+      "track_samples": 289498,
+      "available_pairs": 0,
+      "variant": "tracks",
+      "quads": {
+        "quads": 2085,
+        "quads_with_target": 92,
+        "satisfied": 37,
+        "area_fraction": 0.017745803357314148,
+        "patch_passed": false,
+        "boundary_passed": false
+      },
+      "human": {
+        "strips": 6,
+        "points": 224,
+        "satisfied": 198,
+        "mean_abs_deviation": 0.11920098941228778,
+        "median_abs_deviation": 0.09106801450252533
+      },
+      "mesh": {
+        "strips": 20,
+        "points": 2144,
+        "satisfied": 1027,
+        "mean_abs_deviation": 0.33871858615132744,
+        "median_abs_deviation": 0.23895521461963654
+      }
+    },
+    {
+      "start": "base",
+      "center": 14068,
+      "seed": 2,
+      "model_sha256": "f9a5a98e1e045c5fd7fe96f866bdc7182f8e1b9d557a0f682fe51a80ae288587",
+      "tracks": 23892,
+      "track_samples": 289498,
+      "available_pairs": 0,
+      "variant": "original",
+      "quads": {
+        "quads": 2085,
+        "quads_with_target": 92,
+        "satisfied": 17,
+        "area_fraction": 0.00815347721822542,
+        "patch_passed": false,
+        "boundary_passed": false
+      },
+      "human": {
+        "strips": 6,
+        "points": 224,
+        "satisfied": 116,
+        "mean_abs_deviation": 0.2397996267266405,
+        "median_abs_deviation": 0.16979548335075378
+      },
+      "mesh": {
+        "strips": 20,
+        "points": 2144,
+        "satisfied": 1000,
+        "mean_abs_deviation": 0.35071449782755443,
+        "median_abs_deviation": 0.2726936340332031
+      }
+    },
+    {
+      "start": "base",
+      "center": 14068,
+      "seed": 2,
+      "model_sha256": "f9a5a98e1e045c5fd7fe96f866bdc7182f8e1b9d557a0f682fe51a80ae288587",
+      "tracks": 23892,
+      "track_samples": 289498,
+      "available_pairs": 0,
+      "variant": "nearest",
+      "quads": {
+        "quads": 2085,
+        "quads_with_target": 92,
+        "satisfied": 42,
+        "area_fraction": 0.02014388489208633,
+        "patch_passed": false,
+        "boundary_passed": false
+      },
+      "human": {
+        "strips": 6,
+        "points": 224,
+        "satisfied": 149,
+        "mean_abs_deviation": 0.24184843739814305,
+        "median_abs_deviation": 0.17169706523418427
+      },
+      "mesh": {
+        "strips": 20,
+        "points": 2144,
+        "satisfied": 1031,
+        "mean_abs_deviation": 0.375100641152115,
+        "median_abs_deviation": 0.28957048058509827
+      }
+    },
+    {
+      "start": "base",
+      "center": 14068,
+      "seed": 2,
+      "model_sha256": "f9a5a98e1e045c5fd7fe96f866bdc7182f8e1b9d557a0f682fe51a80ae288587",
+      "tracks": 23892,
+      "track_samples": 289498,
+      "available_pairs": 0,
+      "variant": "tracks_diff",
+      "quads": {
+        "quads": 2085,
+        "quads_with_target": 92,
+        "satisfied": 29,
+        "area_fraction": 0.013908872901678656,
+        "patch_passed": false,
+        "boundary_passed": false
+      },
+      "human": {
+        "strips": 6,
+        "points": 224,
+        "satisfied": 125,
+        "mean_abs_deviation": 0.12140832517772131,
+        "median_abs_deviation": 0.09322033077478409
+      },
+      "mesh": {
+        "strips": 20,
+        "points": 2144,
+        "satisfied": 1112,
+        "mean_abs_deviation": 0.3667829058795992,
+        "median_abs_deviation": 0.23955000936985016
+      }
+    },
+    {
+      "start": "base",
+      "center": 14068,
+      "seed": 2,
+      "model_sha256": "f9a5a98e1e045c5fd7fe96f866bdc7182f8e1b9d557a0f682fe51a80ae288587",
+      "tracks": 23892,
+      "track_samples": 289498,
+      "available_pairs": 0,
+      "variant": "tracks",
+      "quads": {
+        "quads": 2085,
+        "quads_with_target": 92,
+        "satisfied": 32,
+        "area_fraction": 0.015347721822541967,
+        "patch_passed": false,
+        "boundary_passed": false
+      },
+      "human": {
+        "strips": 6,
+        "points": 224,
+        "satisfied": 168,
+        "mean_abs_deviation": 0.127544940045092,
+        "median_abs_deviation": 0.09182840585708618
+      },
+      "mesh": {
+        "strips": 20,
+        "points": 2144,
+        "satisfied": 1214,
+        "mean_abs_deviation": 0.369397833921702,
+        "median_abs_deviation": 0.23427189886569977
+      }
+    }
+  ]
+}

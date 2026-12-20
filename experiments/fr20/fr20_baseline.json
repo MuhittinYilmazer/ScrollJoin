@@ -1,0 +1,110 @@
+[
+  {
+    "seed": 1,
+    "dr": 19.175697326660156,
+    "lines": {
+      "points": 152139,
+      "scored": 152097,
+      "off_model": 42,
+      "n025": 91239,
+      "n05": 133893,
+      "jumps": 161,
+      "lines": 51,
+      "f025": 0.5998737647685358,
+      "f05": 0.8803132211680704,
+      "f025_cens": 0.5997081616153649,
+      "f05_cens": 0.8800701989627906,
+      "jumps_per_1k": 1.0585350138398522
+    },
+    "anchors": {
+      "evaluated": 3522,
+      "off": 498,
+      "rejected": 0,
+      "outside_z": 0,
+      "nonfinite": 0,
+      "n_fibers": 22,
+      "pooled_off_rate": 0.141396933560477,
+      "equal_fiber_off_rate": 0.18010181597458474
+    },
+    "line_count_differences": {},
+    "fiber_count_differences": [],
+    "reference_lines": {
+      "points": 152139,
+      "scored": 152097,
+      "off_model": 42,
+      "n025": 91239,
+      "n05": 133893,
+      "jumps": 161,
+      "lines": 51,
+      "f025": 0.5998737647685358,
+      "f05": 0.8803132211680704,
+      "f025_cens": 0.5997081616153649,
+      "f05_cens": 0.8800701989627906,
+      "jumps_per_1k": 1.0585350138398522
+    },
+    "reference_anchors": {
+      "evaluated": 3522,
+      "off": 498,
+      "rejected": 0,
+      "outside_z": 0,
+      "nonfinite": 0,
+      "n_fibers": 22,
+      "pooled_off_rate": 0.141396933560477,
+      "equal_fiber_off_rate": 0.18010181597458474
+    }
+  },
+  {
+    "seed": 2,
+    "dr": 19.137561798095703,
+    "lines": {
+      "points": 152139,
+      "scored": 152103,
+      "off_model": 36,
+      "n025": 91316,
+      "n05": 133857,
+      "jumps": 169,
+      "lines": 51,
+      "f025": 0.6003563374818379,
+      "f05": 0.8800418137709315,
+      "f025_cens": 0.6002142777328627,
+      "f05_cens": 0.8798335732455189,
+      "jumps_per_1k": 1.1110891961368283
+    },
+    "anchors": {
+      "evaluated": 3522,
+      "off": 488,
+      "rejected": 0,
+      "outside_z": 0,
+      "nonfinite": 0,
+      "n_fibers": 22,
+      "pooled_off_rate": 0.13855763770584895,
+      "equal_fiber_off_rate": 0.17339312439979207
+    },
+    "line_count_differences": {},
+    "fiber_count_differences": [],
+    "reference_lines": {
+      "points": 152139,
+      "scored": 152103,
+      "off_model": 36,
+      "n025": 91316,
+      "n05": 133857,
+      "jumps": 169,
+      "lines": 51,
+      "f025": 0.6003563374818379,
+      "f05": 0.8800418137709315,
+      "f025_cens": 0.6002142777328627,
+      "f05_cens": 0.8798335732455189,
+      "jumps_per_1k": 1.1110891961368283
+    },
+    "reference_anchors": {
+      "evaluated": 3522,
+      "off": 488,
+      "rejected": 0,
+      "outside_z": 0,
+      "nonfinite": 0,
+      "n_fibers": 22,
+      "pooled_off_rate": 0.13855763770584895,
+      "equal_fiber_off_rate": 0.17339312439979207
+    }
+  }
+]

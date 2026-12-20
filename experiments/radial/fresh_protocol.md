@@ -1,0 +1,4 @@
+2026-12-20T18:53:20+00:00
+# New depth and reference for the post-map
+
+Among the other locally available Paris4 centers, 14068 has the most withheld human planar observations (6 lines, 224 samples), a different mesh (0000_top_band), and enough sampled training fibers in four cached 24 MiB ranges starting at 7360,7600,7856,8128 MiB. No fit or post-map at this depth has been scored by this pilot. Other ScrollJoin experiments studied this depth. Train Villa baseline only, with the same settings as 0.5 except for the four fiber ranges and center. Use 1,200 steps, seeds 1 and 2. Test the original, nearest, and track-only correction, with the existing 320x72 periodic grid and unchanged solver. Report every fit. Use the same strict quad gate (+5pp over original and nearest) with no human or contour loss vs original. Include both early difference-only and final variants. If the selected reference has no eligible quads, report that fact and do not substitute another surface.

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "verified_patches/0000_top_band/meta.json": "b80db95c8c48446c630fd3aa6ecf02b716bb1d8bc4f64c219919d8cd58622151",
+    "verified_patches/0000_top_band/x.tif": "897bcd53022b26f10345e59103c83596e30dcbd79461f3c24f48cd67d059b0f9",
+    "verified_patches/0000_top_band/y.tif": "945316af9a8966d83483100313abcb4c7e168a5e90a4890ae1b5d25eefc8de51",
+    "verified_patches/0000_top_band/z.tif": "8a98c968792d25ee361d587ff957b7d10a61f9ec405c9391ddbe15e3762631c4"
+  },
+  "fiber_ranges": {
+    "7360": "c6cfafcd5a6abb400260999ba766ab4d34b3d955be78a4d9d8ddb830d03e7e5d",
+    "7600": "a18fc33a658ae822abb8c6caf617f0d6ed795cdc7ca3edddf3c9d7607bb4b56d",
+    "7856": "da799ee77be52a2bfe155216522c8843cb05c2764963292eda321504b15311cb",
+    "8128": "bf67897316b7cdedc111b2cc57de4062613e564c1e15926a5f979fb637689dca"
+  },
+  "slabs": {
+    "14068": "c2c9f73176c1ca16ecdd507882b3850921f2cc8e2a74ad43beff43674ace9b64"
+  }
+}

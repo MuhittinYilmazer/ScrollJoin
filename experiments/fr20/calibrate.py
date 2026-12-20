@@ -1,14 +1,14 @@
 """Fit depth-interpolated radial corrections from M7. No evaluation input."""
+
 import argparse
-from pathlib import Path
 import pickletools
 import sqlite3
 import time
-
-import numpy as np
+from pathlib import Path
 
 import fr20
 import fr20_fast
+import numpy as np
 import repair
 
 STEP = 64
@@ -19,7 +19,9 @@ DB_HASH = "51b452d21795c31b2eae2fc605c1a062577f25999c25cd72a007be9a28dc1e8f"
 
 def sample(db, z):
     """Read only the typed byte buffers in this digest-pinned M7 archive."""
-    data, = db.execute("SELECT value FROM Dict WHERE key=?", (f"h:{z}".encode(),)).fetchone()
+    (data,) = db.execute(
+        "SELECT value FROM Dict WHERE key=?", (f"h:{z}".encode(),)
+    ).fetchone()
     for op, v, _ in pickletools.genops(data):
         if op.name != "BYTEARRAY8":
             continue
@@ -51,15 +53,17 @@ def collect(dbpath, model):
 
 
 def fit(bins, dr):
-    fields = {k: np.zeros((len(KNOTS)+2, repair.NA, repair.NR))
-              for k in ("nearest", "differences", "coupled")}
+    fields = {
+        k: np.zeros((len(KNOTS) + 2, repair.NA, repair.NR))
+        for k in ("nearest", "differences", "coupled")
+    }
     counts = []
     for i, group in enumerate(bins):
         points, lengths = np.vstack(group), np.array([len(t) for t in group])
         counts.append((len(group), len(points)))
         for mode in (False, True):
             for name, corr in repair.fit_corrections(points, lengths, dr, coupled=mode):
-                fields[name][i+1] = corr.grid
+                fields[name][i + 1] = corr.grid
         if i % 8 == 0:
             print("fit", i, counts[-1], flush=True)
     return dict(fields, counts=counts, dr=dr)
@@ -74,7 +78,7 @@ if __name__ == "__main__":
     t = time.perf_counter()
     m = fr20_fast.load_model(a.seed)
     bins = collect(a.database, m)
-    print("mapped in", time.perf_counter()-t, flush=True)
+    print("mapped in", time.perf_counter() - t, flush=True)
     f = fit(bins, m.dr)
     np.savez(a.output, **f)
-    print("total seconds", time.perf_counter()-t)
+    print("total seconds", time.perf_counter() - t)
