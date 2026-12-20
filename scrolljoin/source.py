@@ -129,17 +129,30 @@ def iter_slabs(reader, folder, quantiles=(.31,.51,.71), centers=None):
 
 
 def unpack_slab(s):
-    if len(s['z'])!=5 or len(s['counts'])!=5 or np.any(np.diff(s['z'])<=0):
+    """Validate the packed layout before using counts to partition tracks."""
+    try:
+        z, counts, lens, keys, yx = (np.asarray(s[name])
+                                     for name in ('z', 'counts', 'lengths', 'keys', 'yx'))
+    except KeyError as exc:
+        raise ValueError('Missing packed slab field') from exc
+    if any(a.dtype.kind not in 'iu' for a in (z, counts, lens, keys, yx)):
+        raise ValueError('Expected integer slab arrays')
+    if z.shape != (5,) or counts.shape != (5,) or not (z[1:] > z[:-1]).all():
         raise ValueError('Expected five ordered planes')
-    lens = s['lengths']
-    if len(lens)!=len(s['keys']) or lens.sum()!=len(s['yx']) or s['counts'].sum()!=len(lens) or np.any(lens<2):
+    # Negative counts can overlap slices even when their sum looks correct.
+    # Sum as Python integers to avoid wraparound from a malformed uint64 array.
+    if (lens.ndim != 1 or keys.shape != lens.shape or yx.ndim != 2 or yx.shape[1] != 2
+            or np.any(counts < 0) or np.any(lens < 2)
+            or sum(map(int, counts)) != len(lens) or sum(map(int, lens)) != len(yx)):
         raise ValueError('Corrupted slab')
-    pts = np.cumsum(s['yx'],axis=0,dtype=np.int64)
-    starts = np.cumsum(lens)-lens
-    pts -= np.repeat(pts[starts]-s['yx'][starts],lens,axis=0)
-    tracks = np.split(pts,np.cumsum(lens)[:-1])
-    edges = np.r_[0,np.cumsum(s['counts'])]
-    return [(int(depth),tracks[i:j],s['keys'][i:j]) for depth,i,j in zip(s['z'],edges[:-1],edges[1:])]
+    lens = lens.astype(np.intp, copy=False)
+    pts = np.cumsum(yx, axis=0, dtype=np.int64)
+    ends = np.cumsum(lens)
+    starts = ends - lens
+    pts -= np.repeat(pts[starts] - yx[starts].astype(np.int64), lens, axis=0)
+    tracks = np.split(pts, ends[:-1])
+    edges = np.r_[0, np.cumsum(counts, dtype=np.intp)]
+    return [(int(depth), tracks[i:j], keys[i:j]) for depth, i, j in zip(z, edges[:-1], edges[1:])]
 
 
 def save_slabs(folder, scrolls, budget_mib=1200):

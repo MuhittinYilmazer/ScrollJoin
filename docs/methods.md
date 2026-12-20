@@ -1,4 +1,8 @@
-# What the review queue measures
+# Original protocol for 0.1
+
+Run the benchmark with `--legacy` to reproduce this historical comparison. See [0.2 and Paris 4](paris.md) for the new controls and a stricter accounting of all links touching labeled tips.
+
+![Original outer-plane comparison on eight scrolls](support.svg)
 
 ## Question and scope
 
@@ -48,6 +52,6 @@ The 21 orphan tips used by the strict method show a specific failure mode. Revie
 
 ## Integration boundary
 
-The viewer writes the [VC point-collection v1 structure](https://github.com/ScrollPrize/villa/blob/main/vc_object_store/src/formats/PointCollectionInput.cpp) with one collection per kept pair, unique point IDs within the document, a deterministic collection UUID and two observed XYZ positions. The interpolated curve is excluded. Names carry the volume, central depth, source track IDs and endpoint sides. The JSON carries no winding attributes. Only positive uniform scale with a common origin is supported. The viewer displays sparse tracks, so original CT and frame verification are separate steps. The exporter has structural tests. A full ingest and downstream fit have yet to be evaluated.
+In 0.2 the UUID uses the volume, Z and the unordered pair of endpoint positions. The viewer writes the [VC point-collection v1 structure](https://github.com/ScrollPrize/villa/blob/main/vc_object_store/src/formats/PointCollectionInput.cpp) with one collection per kept pair, unique point IDs within the document, a deterministic collection UUID and two observed XYZ positions. The interpolated curve is excluded. Names carry the volume, central depth, packed row indices and endpoint sides. The JSON carries no winding attributes. Only positive uniform scale with a common origin is supported. The viewer displays sparse tracks, so original CT and frame verification are separate steps. The exporter has structural tests. A full ingest and downstream fit have yet to be evaluated.
 
 A useful next experiment is a blinded comparison against current annotation practice. Shuffle lists, mask the generating method, log seconds per confirmed pair, inspect sheet jumps in CT and compare fit residuals on independent annotations before passing any pairs to a production fitter.

@@ -30,7 +30,13 @@ def main():
     review = sub.add_parser('review', help='Create a private offline HTML file for one volume')
     review.add_argument('paths', nargs='+', type=Path)
     review.add_argument('--mode', choices=['both', 'either', 'geometry'], default='both')
+    review.add_argument('--patches', nargs='+', type=Path,
+                        help='Optional TIFXYZ reference directories using the same volume and frame')
     review.add_argument('-o', '--output', required=True)
+    bench.add_argument('--legacy', action='store_true', help='Use v0.1 filters and its conditional counts')
+    for command in (bench, review):
+        command.add_argument('--grid-step', type=int, default=2, choices=[2, 4],
+                             help='Spacing of the XY sample lattice in input voxels')
     args = parser.parse_args()
     if args.command == 'demo':
         items = queue(synthetic()[1:4], 'DEMO', 'geometry')
@@ -49,9 +55,10 @@ def main():
         if any(isinstance(value, str) for value in report.values()):
             raise SystemExit('Partial download. Inspect sections.json before benchmarking.')
     elif args.command == 'benchmark':
-        print(run(args.cache, args.output, args.stress)['total'])
+        print(run(args.cache, args.output, args.stress, legacy=args.legacy, grid_step=args.grid_step)['total'])
     elif args.command == 'review':
-        print(review_files(args.paths, args.output, args.mode), 'proposals')
+        print(review_files(args.paths, args.output, args.mode, grid_step=args.grid_step,
+                           patch_dirs=args.patches), 'proposals')
 
 
 if __name__ == '__main__':

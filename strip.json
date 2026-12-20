@@ -1,0 +1,75 @@
+{
+  "centers": 14,
+  "drop_0": {
+    "all": {
+      "guarded": {
+        "slots": 8096,
+        "exact": 7733,
+        "failed": 7,
+        "unknown": 356,
+        "orphan_tips_used": 0
+      },
+      "mask_geometry": {
+        "slots": 8096,
+        "exact": 7771,
+        "failed": 47,
+        "unknown": 278,
+        "orphan_tips_used": 0
+      },
+      "fallback": 0
+    },
+    "known_pool": {
+      "guarded": {
+        "slots": 7740,
+        "exact": 7733,
+        "failed": 7,
+        "unknown": 0,
+        "orphan_tips_used": 0
+      },
+      "mask_geometry": {
+        "slots": 7740,
+        "exact": 7694,
+        "failed": 46,
+        "unknown": 0,
+        "orphan_tips_used": 0
+      },
+      "fallback": 0
+    }
+  },
+  "drop_30": {
+    "all": {
+      "guarded": {
+        "slots": 5318,
+        "exact": 4971,
+        "failed": 16,
+        "unknown": 331,
+        "orphan_tips_used": 11
+      },
+      "mask_geometry": {
+        "slots": 5318,
+        "exact": 5011,
+        "failed": 41,
+        "unknown": 266,
+        "orphan_tips_used": 11
+      },
+      "fallback": 0
+    },
+    "known_pool": {
+      "guarded": {
+        "slots": 4987,
+        "exact": 4971,
+        "failed": 16,
+        "unknown": 0,
+        "orphan_tips_used": 11
+      },
+      "mask_geometry": {
+        "slots": 4987,
+        "exact": 4948,
+        "failed": 39,
+        "unknown": 0,
+        "orphan_tips_used": 11
+      },
+      "fallback": 0
+    }
+  }
+}

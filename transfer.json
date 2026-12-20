@@ -1,0 +1,451 @@
+{
+  "training": {
+    "exact": 5614,
+    "failed": 125,
+    "omitted": 1373
+  },
+  "pilot": {
+    "drop_0": {
+      "pairs": 20283,
+      "orphans": 0,
+      "eligible": 24352,
+      "all": {
+        "geometry": {
+          "slots": 8721,
+          "exact": 6145,
+          "failed": 14,
+          "unknown": 2562
+        },
+        "one_then_cost": {
+          "slots": 8721,
+          "exact": 7623,
+          "failed": 9,
+          "unknown": 1089
+        },
+        "guarded": {
+          "slots": 8721,
+          "exact": 8555,
+          "failed": 0,
+          "unknown": 166
+        },
+        "learned_geometry": {
+          "slots": 8721,
+          "exact": 7519,
+          "failed": 45,
+          "unknown": 1157
+        },
+        "learned": {
+          "slots": 8721,
+          "exact": 8536,
+          "failed": 1,
+          "unknown": 184
+        },
+        "learned_vs_guarded_failures": {
+          "fewer": 0,
+          "tied": 13,
+          "more": 1
+        }
+      },
+      "known_only": {
+        "geometry": {
+          "slots": 8555,
+          "exact": 8522,
+          "failed": 33,
+          "unknown": 0
+        },
+        "one_then_cost": {
+          "slots": 8555,
+          "exact": 8546,
+          "failed": 9,
+          "unknown": 0
+        },
+        "guarded": {
+          "slots": 8555,
+          "exact": 8555,
+          "failed": 0,
+          "unknown": 0
+        },
+        "learned_geometry": {
+          "slots": 8555,
+          "exact": 8507,
+          "failed": 48,
+          "unknown": 0
+        },
+        "learned": {
+          "slots": 8555,
+          "exact": 8554,
+          "failed": 1,
+          "unknown": 0
+        },
+        "learned_vs_guarded_failures": {
+          "fewer": 0,
+          "tied": 13,
+          "more": 1
+        }
+      }
+    },
+    "drop_30": {
+      "pairs": 14116,
+      "orphans": 6167,
+      "eligible": 18282,
+      "all": {
+        "geometry": {
+          "slots": 6104,
+          "exact": 3992,
+          "failed": 9,
+          "unknown": 2103
+        },
+        "one_then_cost": {
+          "slots": 6104,
+          "exact": 5176,
+          "failed": 8,
+          "unknown": 920
+        },
+        "guarded": {
+          "slots": 6104,
+          "exact": 5960,
+          "failed": 1,
+          "unknown": 143
+        },
+        "learned_geometry": {
+          "slots": 6104,
+          "exact": 5070,
+          "failed": 46,
+          "unknown": 988
+        },
+        "learned": {
+          "slots": 6104,
+          "exact": 5935,
+          "failed": 3,
+          "unknown": 166
+        },
+        "learned_vs_guarded_failures": {
+          "fewer": 0,
+          "tied": 12,
+          "more": 2
+        }
+      },
+      "known_only": {
+        "geometry": {
+          "slots": 5961,
+          "exact": 5935,
+          "failed": 26,
+          "unknown": 0
+        },
+        "one_then_cost": {
+          "slots": 5961,
+          "exact": 5952,
+          "failed": 9,
+          "unknown": 0
+        },
+        "guarded": {
+          "slots": 5961,
+          "exact": 5960,
+          "failed": 1,
+          "unknown": 0
+        },
+        "learned_geometry": {
+          "slots": 5961,
+          "exact": 5905,
+          "failed": 56,
+          "unknown": 0
+        },
+        "learned": {
+          "slots": 5961,
+          "exact": 5958,
+          "failed": 3,
+          "unknown": 0
+        },
+        "learned_vs_guarded_failures": {
+          "fewer": 0,
+          "tied": 12,
+          "more": 2
+        }
+      }
+    },
+    "natural": {
+      "geometry": {
+        "slots": 166,
+        "one_tip_3": 1,
+        "two_tips_3": 1,
+        "path_3": 1,
+        "one_tip_6": 1,
+        "two_tips_6": 1,
+        "path_6": 1,
+        "one_tip_10": 3,
+        "two_tips_10": 2,
+        "path_10": 2
+      },
+      "one_then_cost": {
+        "slots": 166,
+        "one_tip_3": 2,
+        "two_tips_3": 2,
+        "path_3": 2,
+        "one_tip_6": 3,
+        "two_tips_6": 3,
+        "path_6": 3,
+        "one_tip_10": 5,
+        "two_tips_10": 5,
+        "path_10": 4
+      },
+      "guarded": {
+        "slots": 166,
+        "one_tip_3": 3,
+        "two_tips_3": 3,
+        "path_3": 3,
+        "one_tip_6": 3,
+        "two_tips_6": 3,
+        "path_6": 3,
+        "one_tip_10": 4,
+        "two_tips_10": 3,
+        "path_10": 3
+      },
+      "learned_geometry": {
+        "slots": 166,
+        "one_tip_3": 2,
+        "two_tips_3": 2,
+        "path_3": 2,
+        "one_tip_6": 2,
+        "two_tips_6": 2,
+        "path_6": 2,
+        "one_tip_10": 3,
+        "two_tips_10": 3,
+        "path_10": 3
+      },
+      "learned": {
+        "slots": 166,
+        "one_tip_3": 3,
+        "two_tips_3": 3,
+        "path_3": 3,
+        "one_tip_6": 3,
+        "two_tips_6": 3,
+        "path_6": 3,
+        "one_tip_10": 5,
+        "two_tips_10": 4,
+        "path_10": 3
+      }
+    }
+  },
+  "repeat": {
+    "drop_0": {
+      "pairs": 25381,
+      "orphans": 0,
+      "eligible": 30364,
+      "all": {
+        "geometry": {
+          "slots": 11051,
+          "exact": 7870,
+          "failed": 10,
+          "unknown": 3171
+        },
+        "one_then_cost": {
+          "slots": 11051,
+          "exact": 9690,
+          "failed": 4,
+          "unknown": 1357
+        },
+        "guarded": {
+          "slots": 11051,
+          "exact": 10818,
+          "failed": 0,
+          "unknown": 233
+        },
+        "learned_geometry": {
+          "slots": 11051,
+          "exact": 9625,
+          "failed": 32,
+          "unknown": 1394
+        },
+        "learned": {
+          "slots": 11051,
+          "exact": 10792,
+          "failed": 1,
+          "unknown": 258
+        },
+        "learned_vs_guarded_failures": {
+          "fewer": 0,
+          "tied": 17,
+          "more": 1
+        }
+      },
+      "known_only": {
+        "geometry": {
+          "slots": 10818,
+          "exact": 10801,
+          "failed": 17,
+          "unknown": 0
+        },
+        "one_then_cost": {
+          "slots": 10818,
+          "exact": 10814,
+          "failed": 4,
+          "unknown": 0
+        },
+        "guarded": {
+          "slots": 10818,
+          "exact": 10818,
+          "failed": 0,
+          "unknown": 0
+        },
+        "learned_geometry": {
+          "slots": 10818,
+          "exact": 10781,
+          "failed": 37,
+          "unknown": 0
+        },
+        "learned": {
+          "slots": 10818,
+          "exact": 10817,
+          "failed": 1,
+          "unknown": 0
+        },
+        "learned_vs_guarded_failures": {
+          "fewer": 0,
+          "tied": 17,
+          "more": 1
+        }
+      }
+    },
+    "drop_30": {
+      "pairs": 17848,
+      "orphans": 7533,
+      "eligible": 22893,
+      "all": {
+        "geometry": {
+          "slots": 7850,
+          "exact": 5205,
+          "failed": 9,
+          "unknown": 2636
+        },
+        "one_then_cost": {
+          "slots": 7850,
+          "exact": 6726,
+          "failed": 3,
+          "unknown": 1121
+        },
+        "guarded": {
+          "slots": 7850,
+          "exact": 7658,
+          "failed": 2,
+          "unknown": 190
+        },
+        "learned_geometry": {
+          "slots": 7850,
+          "exact": 6640,
+          "failed": 40,
+          "unknown": 1170
+        },
+        "learned": {
+          "slots": 7850,
+          "exact": 7638,
+          "failed": 2,
+          "unknown": 210
+        },
+        "learned_vs_guarded_failures": {
+          "fewer": 1,
+          "tied": 16,
+          "more": 1
+        }
+      },
+      "known_only": {
+        "geometry": {
+          "slots": 7660,
+          "exact": 7644,
+          "failed": 16,
+          "unknown": 0
+        },
+        "one_then_cost": {
+          "slots": 7660,
+          "exact": 7656,
+          "failed": 4,
+          "unknown": 0
+        },
+        "guarded": {
+          "slots": 7660,
+          "exact": 7658,
+          "failed": 2,
+          "unknown": 0
+        },
+        "learned_geometry": {
+          "slots": 7660,
+          "exact": 7611,
+          "failed": 49,
+          "unknown": 0
+        },
+        "learned": {
+          "slots": 7660,
+          "exact": 7658,
+          "failed": 2,
+          "unknown": 0
+        },
+        "learned_vs_guarded_failures": {
+          "fewer": 1,
+          "tied": 16,
+          "more": 1
+        }
+      }
+    },
+    "natural": {
+      "geometry": {
+        "slots": 233,
+        "one_tip_3": 3,
+        "two_tips_3": 3,
+        "path_3": 2,
+        "one_tip_6": 3,
+        "two_tips_6": 3,
+        "path_6": 3,
+        "one_tip_10": 5,
+        "two_tips_10": 4,
+        "path_10": 3
+      },
+      "one_then_cost": {
+        "slots": 233,
+        "one_tip_3": 2,
+        "two_tips_3": 2,
+        "path_3": 1,
+        "one_tip_6": 2,
+        "two_tips_6": 2,
+        "path_6": 2,
+        "one_tip_10": 2,
+        "two_tips_10": 2,
+        "path_10": 2
+      },
+      "guarded": {
+        "slots": 233,
+        "one_tip_3": 5,
+        "two_tips_3": 4,
+        "path_3": 3,
+        "one_tip_6": 7,
+        "two_tips_6": 7,
+        "path_6": 6,
+        "one_tip_10": 7,
+        "two_tips_10": 7,
+        "path_10": 7
+      },
+      "learned_geometry": {
+        "slots": 233,
+        "one_tip_3": 5,
+        "two_tips_3": 5,
+        "path_3": 5,
+        "one_tip_6": 5,
+        "two_tips_6": 5,
+        "path_6": 5,
+        "one_tip_10": 6,
+        "two_tips_10": 5,
+        "path_10": 5
+      },
+      "learned": {
+        "slots": 233,
+        "one_tip_3": 4,
+        "two_tips_3": 3,
+        "path_3": 2,
+        "one_tip_6": 5,
+        "two_tips_6": 5,
+        "path_6": 4,
+        "one_tip_10": 6,
+        "two_tips_10": 5,
+        "path_10": 5
+      }
+    }
+  }
+}

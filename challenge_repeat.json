@@ -1,0 +1,41 @@
+{
+  "paired": 1685,
+  "ambiguous_geometry": 1192,
+  "local": {
+    "geometry": 1679,
+    "old_both": 657,
+    "new_both": 590,
+    "old_either": 1279,
+    "new_either": 1201,
+    "hard_old_both": 432,
+    "hard_new_both": 385
+  },
+  "distant": {
+    "geometry": 1192,
+    "old_both": 8,
+    "new_both": 3,
+    "old_either": 143,
+    "new_either": 60,
+    "hard_old_both": 8,
+    "hard_new_both": 3
+  },
+  "equal_slots": {
+    "budget": 593,
+    "geometry": {
+      "local": 593,
+      "distant": 0
+    },
+    "old_max": {
+      "local": 588,
+      "distant": 5
+    },
+    "old_mean": {
+      "local": 591,
+      "distant": 2
+    },
+    "midpoint": {
+      "local": 592,
+      "distant": 1
+    }
+  }
+}

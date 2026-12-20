@@ -1,0 +1,161 @@
+{
+  "centers": 14,
+  "drop_0": {
+    "groups": 28,
+    "eligible": 25378,
+    "pairs": 24939,
+    "orphan_tips": 0,
+    "guarded": {
+      "slots": 8096,
+      "exact": 7733,
+      "failed": 7,
+      "unknown": 356,
+      "orphan_tips_used": 0
+    },
+    "geometry": {
+      "slots": 8096,
+      "exact": 4013,
+      "failed": 11,
+      "unknown": 4072,
+      "orphan_tips_used": 0,
+      "centers_by_guarded_exact": {
+        "more": 14,
+        "same": 0,
+        "fewer": 0
+      }
+    },
+    "shortest": {
+      "slots": 8096,
+      "exact": 2951,
+      "failed": 28,
+      "unknown": 5117,
+      "orphan_tips_used": 0,
+      "centers_by_guarded_exact": {
+        "more": 14,
+        "same": 0,
+        "fewer": 0
+      }
+    },
+    "one_then_cost": {
+      "slots": 8096,
+      "exact": 6203,
+      "failed": 15,
+      "unknown": 1878,
+      "orphan_tips_used": 0,
+      "centers_by_guarded_exact": {
+        "more": 14,
+        "same": 0,
+        "fewer": 0
+      }
+    },
+    "known_pool": {
+      "guarded": {
+        "slots": 7740,
+        "exact": 7733,
+        "failed": 7,
+        "unknown": 0,
+        "orphan_tips_used": 0
+      },
+      "geometry": {
+        "slots": 7740,
+        "exact": 7672,
+        "failed": 68,
+        "unknown": 0,
+        "orphan_tips_used": 0
+      },
+      "shortest": {
+        "slots": 7740,
+        "exact": 7599,
+        "failed": 141,
+        "unknown": 0,
+        "orphan_tips_used": 0
+      },
+      "one_then_cost": {
+        "slots": 7740,
+        "exact": 7720,
+        "failed": 20,
+        "unknown": 0,
+        "orphan_tips_used": 0
+      }
+    }
+  },
+  "drop_30": {
+    "groups": 28,
+    "eligible": 20182,
+    "pairs": 16479,
+    "orphan_tips": 8072,
+    "guarded": {
+      "slots": 5318,
+      "exact": 4971,
+      "failed": 16,
+      "unknown": 331,
+      "orphan_tips_used": 11
+    },
+    "geometry": {
+      "slots": 5318,
+      "exact": 1982,
+      "failed": 10,
+      "unknown": 3326,
+      "orphan_tips_used": 6,
+      "centers_by_guarded_exact": {
+        "more": 14,
+        "same": 0,
+        "fewer": 0
+      }
+    },
+    "shortest": {
+      "slots": 5318,
+      "exact": 1225,
+      "failed": 17,
+      "unknown": 4076,
+      "orphan_tips_used": 12,
+      "centers_by_guarded_exact": {
+        "more": 14,
+        "same": 0,
+        "fewer": 0
+      }
+    },
+    "one_then_cost": {
+      "slots": 5318,
+      "exact": 3621,
+      "failed": 21,
+      "unknown": 1676,
+      "orphan_tips_used": 12,
+      "centers_by_guarded_exact": {
+        "more": 14,
+        "same": 0,
+        "fewer": 0
+      }
+    },
+    "known_pool": {
+      "guarded": {
+        "slots": 4987,
+        "exact": 4971,
+        "failed": 16,
+        "unknown": 0,
+        "orphan_tips_used": 11
+      },
+      "geometry": {
+        "slots": 4987,
+        "exact": 4906,
+        "failed": 81,
+        "unknown": 0,
+        "orphan_tips_used": 40
+      },
+      "shortest": {
+        "slots": 4987,
+        "exact": 4790,
+        "failed": 197,
+        "unknown": 0,
+        "orphan_tips_used": 121
+      },
+      "one_then_cost": {
+        "slots": 4987,
+        "exact": 4955,
+        "failed": 32,
+        "unknown": 0,
+        "orphan_tips_used": 16
+      }
+    }
+  }
+}

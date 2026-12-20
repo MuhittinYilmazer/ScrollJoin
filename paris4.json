@@ -1,0 +1,116 @@
+{
+  "centers": 14,
+  "centers_with_mesh": 13,
+  "v01": {
+    "all": {
+      "n": 5676,
+      "one_tip_3": 107,
+      "two_tips_3": 72,
+      "path_3": 39,
+      "one_tip_6": 134,
+      "two_tips_6": 114,
+      "path_6": 93,
+      "one_tip_10": 145,
+      "two_tips_10": 135,
+      "path_10": 119
+    },
+    "geometry": {
+      "n": 299,
+      "one_tip_3": 1,
+      "two_tips_3": 1,
+      "path_3": 1,
+      "one_tip_6": 2,
+      "two_tips_6": 2,
+      "path_6": 2,
+      "one_tip_10": 5,
+      "two_tips_10": 4,
+      "path_10": 3,
+      "shift_y_-32": 1,
+      "shift_y_32": 3
+    },
+    "best_near": {
+      "n": 299,
+      "one_tip_3": 6,
+      "two_tips_3": 5,
+      "path_3": 2,
+      "one_tip_6": 6,
+      "two_tips_6": 6,
+      "path_6": 5,
+      "one_tip_10": 8,
+      "two_tips_10": 7,
+      "path_10": 6,
+      "shift_y_-32": 1,
+      "shift_y_32": 1
+    },
+    "both": {
+      "n": 299,
+      "one_tip_3": 6,
+      "two_tips_3": 6,
+      "path_3": 4,
+      "one_tip_6": 6,
+      "two_tips_6": 6,
+      "path_6": 6,
+      "one_tip_10": 7,
+      "two_tips_10": 6,
+      "path_10": 6,
+      "shift_y_-32": 1,
+      "shift_y_32": 1
+    }
+  },
+  "v02": {
+    "all": {
+      "n": 5648,
+      "one_tip_3": 107,
+      "two_tips_3": 72,
+      "path_3": 39,
+      "one_tip_6": 134,
+      "two_tips_6": 114,
+      "path_6": 93,
+      "one_tip_10": 145,
+      "two_tips_10": 135,
+      "path_10": 119
+    },
+    "geometry": {
+      "n": 166,
+      "one_tip_3": 1,
+      "two_tips_3": 1,
+      "path_3": 1,
+      "one_tip_6": 1,
+      "two_tips_6": 1,
+      "path_6": 1,
+      "one_tip_10": 3,
+      "two_tips_10": 2,
+      "path_10": 2,
+      "shift_y_-32": 0,
+      "shift_y_32": 2
+    },
+    "best_near": {
+      "n": 166,
+      "one_tip_3": 2,
+      "two_tips_3": 1,
+      "path_3": 1,
+      "one_tip_6": 2,
+      "two_tips_6": 2,
+      "path_6": 1,
+      "one_tip_10": 3,
+      "two_tips_10": 2,
+      "path_10": 2,
+      "shift_y_-32": 0,
+      "shift_y_32": 0
+    },
+    "both": {
+      "n": 166,
+      "one_tip_3": 3,
+      "two_tips_3": 3,
+      "path_3": 3,
+      "one_tip_6": 3,
+      "two_tips_6": 3,
+      "path_6": 3,
+      "one_tip_10": 4,
+      "two_tips_10": 3,
+      "path_10": 3,
+      "shift_y_-32": 0,
+      "shift_y_32": 1
+    }
+  }
+}

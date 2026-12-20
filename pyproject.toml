@@ -4,12 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "scrolljoin"
-version = "0.1.0"
+version = "0.2.0"
 authors = [{name = "Muhittin Yılmazer"}]
 description = "Prioritize broken papyrus traces for human review with support from adjacent XY sections"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 license = "MIT"
+
+[project.optional-dependencies]
+mesh = ["Pillow>=9"]
 
 [project.scripts]
 scrolljoin = "scrolljoin.__main__:main"

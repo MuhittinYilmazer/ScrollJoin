@@ -1,0 +1,51 @@
+"""Request small portions of the official Paris 4 dataset. Keep all output private."""
+import argparse
+from pathlib import Path
+
+import numpy as np
+
+from .source import Reader, ROOT, iter_slabs
+
+BASE = ROOT + 'PHercParis4/'
+TRACKS = BASE + 'tracks/2um_ds2_ps256_surf_v2.dbm.vctracks/'
+PATCHES = ('0000_low_band_final', '0000_mid_band_final', '0000_top_band',
+           '0000_top_vt_strip_1', '0000_top_vt_strip_2', '0000_top_vt_strip_3')
+# First ten centers chosen for high annotation density, last four by depth fraction.
+PILOT = (10340, 10604, 14068, 12420, 7884, 8748, 8452, 15332, 8876, 16916,
+         7228, 9564, 12028, 14372)
+# Separate depth groups within the same six patch ranges, fixed before download.
+REPEAT = (7524, 7732, 8132, 9156, 9364, 9772, 10004, 10852, 11204, 11556,
+          13460, 13764, 14628, 14980, 15700, 16052, 16404, 17268)
+
+
+def fetch(folder, centers, *, meshes=True):
+    folder = Path(folder)
+    folder.mkdir(exist_ok=True, parents=True)
+    reader = Reader(1300)
+    for pack in iter_slabs(reader, TRACKS, centers=centers):
+        z = int(pack['z'][2])
+        if z not in centers:
+            raise ValueError('Section location changed')
+        with (folder / f'Paris4-{z}.npz').open('xb') as out:
+            np.savez_compressed(out, **pack)
+        print('Group saved', z, flush=True)
+    if meshes:
+        # These six public patch folders had no additional mask at sampling time.
+        # Fail if the catalog changes to require a mask or uses a different layout.
+        for name in PATCHES:
+            url = BASE + 'verified_patches/' + name + '/'
+            index = reader.read(url, '').lower()
+            if b'mask.' in index or not all(f.encode() in index for f in ('meta.json','x.tif','y.tif','z.tif')):
+                raise ValueError('Patch catalog changed. Review the mesh and mask files.')
+            directory = folder / name
+            directory.mkdir(exist_ok=False)
+            for file in ('meta.json', 'x.tif', 'y.tif', 'z.tif'):
+                (directory / file).write_bytes(reader.read(url, file))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', type=Path)
+    parser.add_argument('--repeat', action='store_true', help='Read the 18 additional centers only')
+    args = parser.parse_args()
+    fetch(args.directory, REPEAT if args.repeat else PILOT, meshes=not args.repeat)

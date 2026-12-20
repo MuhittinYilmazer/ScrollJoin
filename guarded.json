@@ -1,0 +1,724 @@
+{
+  "per_scroll": {
+    "PHerc0139": {
+      "sections": 15,
+      "tracks": 32844,
+      "samples": 4100892,
+      "natural": {
+        "eligible": {
+          "n": 493,
+          "outer_one": 318,
+          "outer_both": 127
+        },
+        "shortest": {
+          "n": 18,
+          "outer_one": 17,
+          "outer_both": 8
+        },
+        "geometry": {
+          "n": 18,
+          "outer_one": 15,
+          "outer_both": 10
+        },
+        "one_or_more": {
+          "n": 124,
+          "outer_one": 113,
+          "outer_both": 60
+        },
+        "both": {
+          "n": 18,
+          "outer_one": 18,
+          "outer_both": 14
+        }
+      },
+      "mask_18_drop_0": {
+        "pairs": 4694,
+        "orphans": 0,
+        "eligible": {
+          "n": 3536,
+          "exact": 3531,
+          "orphan_tips_used": 0,
+          "unscored": 84,
+          "attempted": 3620,
+          "failed": 89
+        },
+        "one_or_more": {
+          "n": 2974,
+          "exact": 2974,
+          "orphan_tips_used": 0,
+          "unscored": 10,
+          "attempted": 2984,
+          "failed": 10
+        },
+        "both": {
+          "n": 2419,
+          "exact": 2419,
+          "orphan_tips_used": 0,
+          "unscored": 2,
+          "attempted": 2421,
+          "failed": 2
+        }
+      },
+      "mask_18_drop_30": {
+        "pairs": 3013,
+        "orphans": 1559,
+        "eligible": {
+          "n": 2236,
+          "exact": 2219,
+          "orphan_tips_used": 78,
+          "unscored": 111,
+          "attempted": 2347,
+          "failed": 128
+        },
+        "one_or_more": {
+          "n": 1855,
+          "exact": 1855,
+          "orphan_tips_used": 11,
+          "unscored": 15,
+          "attempted": 1870,
+          "failed": 15
+        },
+        "both": {
+          "n": 1502,
+          "exact": 1502,
+          "orphan_tips_used": 0,
+          "unscored": 1,
+          "attempted": 1503,
+          "failed": 1
+        }
+      },
+      "mask_36_drop_0": {
+        "pairs": 4287,
+        "orphans": 0,
+        "eligible": {
+          "n": 2854,
+          "exact": 2692,
+          "orphan_tips_used": 0,
+          "unscored": 102,
+          "attempted": 2956,
+          "failed": 264
+        },
+        "one_or_more": {
+          "n": 2226,
+          "exact": 2226,
+          "orphan_tips_used": 0,
+          "unscored": 6,
+          "attempted": 2232,
+          "failed": 6
+        },
+        "both": {
+          "n": 1772,
+          "exact": 1772,
+          "orphan_tips_used": 0,
+          "unscored": 0,
+          "attempted": 1772,
+          "failed": 0
+        }
+      },
+      "mask_36_drop_30": {
+        "pairs": 2745,
+        "orphans": 1430,
+        "eligible": {
+          "n": 1884,
+          "exact": 1746,
+          "orphan_tips_used": 153,
+          "unscored": 110,
+          "attempted": 1994,
+          "failed": 248
+        },
+        "one_or_more": {
+          "n": 1421,
+          "exact": 1421,
+          "orphan_tips_used": 7,
+          "unscored": 11,
+          "attempted": 1432,
+          "failed": 11
+        },
+        "both": {
+          "n": 1113,
+          "exact": 1113,
+          "orphan_tips_used": 2,
+          "unscored": 3,
+          "attempted": 1116,
+          "failed": 3
+        }
+      }
+    },
+    "PHerc0211": {
+      "sections": 15,
+      "tracks": 51534,
+      "samples": 3210955,
+      "natural": {
+        "eligible": {
+          "n": 419,
+          "outer_one": 230,
+          "outer_both": 77
+        },
+        "shortest": {
+          "n": 10,
+          "outer_one": 8,
+          "outer_both": 1
+        },
+        "geometry": {
+          "n": 10,
+          "outer_one": 8,
+          "outer_both": 2
+        },
+        "one_or_more": {
+          "n": 80,
+          "outer_one": 70,
+          "outer_both": 34
+        },
+        "both": {
+          "n": 10,
+          "outer_one": 9,
+          "outer_both": 5
+        }
+      },
+      "mask_18_drop_0": {
+        "pairs": 3089,
+        "orphans": 0,
+        "eligible": {
+          "n": 1990,
+          "exact": 1982,
+          "orphan_tips_used": 0,
+          "unscored": 67,
+          "attempted": 2057,
+          "failed": 75
+        },
+        "one_or_more": {
+          "n": 1742,
+          "exact": 1742,
+          "orphan_tips_used": 0,
+          "unscored": 14,
+          "attempted": 1756,
+          "failed": 14
+        },
+        "both": {
+          "n": 1365,
+          "exact": 1365,
+          "orphan_tips_used": 0,
+          "unscored": 2,
+          "attempted": 1367,
+          "failed": 2
+        }
+      },
+      "mask_18_drop_30": {
+        "pairs": 2035,
+        "orphans": 998,
+        "eligible": {
+          "n": 1301,
+          "exact": 1292,
+          "orphan_tips_used": 51,
+          "unscored": 91,
+          "attempted": 1392,
+          "failed": 100
+        },
+        "one_or_more": {
+          "n": 1130,
+          "exact": 1130,
+          "orphan_tips_used": 10,
+          "unscored": 22,
+          "attempted": 1152,
+          "failed": 22
+        },
+        "both": {
+          "n": 875,
+          "exact": 875,
+          "orphan_tips_used": 0,
+          "unscored": 2,
+          "attempted": 877,
+          "failed": 2
+        }
+      },
+      "mask_36_drop_0": {
+        "pairs": 2699,
+        "orphans": 0,
+        "eligible": {
+          "n": 1550,
+          "exact": 1470,
+          "orphan_tips_used": 0,
+          "unscored": 79,
+          "attempted": 1629,
+          "failed": 159
+        },
+        "one_or_more": {
+          "n": 1272,
+          "exact": 1272,
+          "orphan_tips_used": 0,
+          "unscored": 11,
+          "attempted": 1283,
+          "failed": 11
+        },
+        "both": {
+          "n": 996,
+          "exact": 996,
+          "orphan_tips_used": 0,
+          "unscored": 2,
+          "attempted": 998,
+          "failed": 2
+        }
+      },
+      "mask_36_drop_30": {
+        "pairs": 1789,
+        "orphans": 861,
+        "eligible": {
+          "n": 1019,
+          "exact": 946,
+          "orphan_tips_used": 83,
+          "unscored": 91,
+          "attempted": 1110,
+          "failed": 164
+        },
+        "one_or_more": {
+          "n": 808,
+          "exact": 808,
+          "orphan_tips_used": 4,
+          "unscored": 10,
+          "attempted": 818,
+          "failed": 10
+        },
+        "both": {
+          "n": 615,
+          "exact": 615,
+          "orphan_tips_used": 1,
+          "unscored": 2,
+          "attempted": 617,
+          "failed": 2
+        }
+      }
+    },
+    "PHerc0814": {
+      "sections": 15,
+      "tracks": 34680,
+      "samples": 2204019,
+      "natural": {
+        "eligible": {
+          "n": 382,
+          "outer_one": 195,
+          "outer_both": 57
+        },
+        "shortest": {
+          "n": 5,
+          "outer_one": 4,
+          "outer_both": 2
+        },
+        "geometry": {
+          "n": 5,
+          "outer_one": 4,
+          "outer_both": 4
+        },
+        "one_or_more": {
+          "n": 72,
+          "outer_one": 66,
+          "outer_both": 26
+        },
+        "both": {
+          "n": 5,
+          "outer_one": 5,
+          "outer_both": 5
+        }
+      },
+      "mask_18_drop_0": {
+        "pairs": 2241,
+        "orphans": 0,
+        "eligible": {
+          "n": 1369,
+          "exact": 1362,
+          "orphan_tips_used": 0,
+          "unscored": 47,
+          "attempted": 1416,
+          "failed": 54
+        },
+        "one_or_more": {
+          "n": 1211,
+          "exact": 1211,
+          "orphan_tips_used": 0,
+          "unscored": 6,
+          "attempted": 1217,
+          "failed": 6
+        },
+        "both": {
+          "n": 911,
+          "exact": 911,
+          "orphan_tips_used": 0,
+          "unscored": 0,
+          "attempted": 911,
+          "failed": 0
+        }
+      },
+      "mask_18_drop_30": {
+        "pairs": 1561,
+        "orphans": 664,
+        "eligible": {
+          "n": 951,
+          "exact": 944,
+          "orphan_tips_used": 38,
+          "unscored": 74,
+          "attempted": 1025,
+          "failed": 81
+        },
+        "one_or_more": {
+          "n": 842,
+          "exact": 842,
+          "orphan_tips_used": 11,
+          "unscored": 16,
+          "attempted": 858,
+          "failed": 16
+        },
+        "both": {
+          "n": 636,
+          "exact": 636,
+          "orphan_tips_used": 3,
+          "unscored": 3,
+          "attempted": 639,
+          "failed": 3
+        }
+      },
+      "mask_36_drop_0": {
+        "pairs": 1900,
+        "orphans": 0,
+        "eligible": {
+          "n": 1042,
+          "exact": 988,
+          "orphan_tips_used": 0,
+          "unscored": 51,
+          "attempted": 1093,
+          "failed": 105
+        },
+        "one_or_more": {
+          "n": 864,
+          "exact": 863,
+          "orphan_tips_used": 0,
+          "unscored": 3,
+          "attempted": 867,
+          "failed": 4
+        },
+        "both": {
+          "n": 639,
+          "exact": 639,
+          "orphan_tips_used": 0,
+          "unscored": 0,
+          "attempted": 639,
+          "failed": 0
+        }
+      },
+      "mask_36_drop_30": {
+        "pairs": 1326,
+        "orphans": 560,
+        "eligible": {
+          "n": 735,
+          "exact": 692,
+          "orphan_tips_used": 38,
+          "unscored": 54,
+          "attempted": 789,
+          "failed": 97
+        },
+        "one_or_more": {
+          "n": 605,
+          "exact": 604,
+          "orphan_tips_used": 3,
+          "unscored": 4,
+          "attempted": 609,
+          "failed": 5
+        },
+        "both": {
+          "n": 459,
+          "exact": 459,
+          "orphan_tips_used": 0,
+          "unscored": 0,
+          "attempted": 459,
+          "failed": 0
+        }
+      }
+    },
+    "PHerc0826": {
+      "sections": 15,
+      "tracks": 29819,
+      "samples": 2631794,
+      "natural": {
+        "eligible": {
+          "n": 301,
+          "outer_one": 201,
+          "outer_both": 78
+        },
+        "shortest": {
+          "n": 7,
+          "outer_one": 6,
+          "outer_both": 3
+        },
+        "geometry": {
+          "n": 7,
+          "outer_one": 5,
+          "outer_both": 2
+        },
+        "one_or_more": {
+          "n": 67,
+          "outer_one": 60,
+          "outer_both": 31
+        },
+        "both": {
+          "n": 7,
+          "outer_one": 7,
+          "outer_both": 4
+        }
+      },
+      "mask_18_drop_0": {
+        "pairs": 2595,
+        "orphans": 0,
+        "eligible": {
+          "n": 1844,
+          "exact": 1839,
+          "orphan_tips_used": 0,
+          "unscored": 41,
+          "attempted": 1885,
+          "failed": 46
+        },
+        "one_or_more": {
+          "n": 1599,
+          "exact": 1599,
+          "orphan_tips_used": 0,
+          "unscored": 8,
+          "attempted": 1607,
+          "failed": 8
+        },
+        "both": {
+          "n": 1286,
+          "exact": 1286,
+          "orphan_tips_used": 0,
+          "unscored": 0,
+          "attempted": 1286,
+          "failed": 0
+        }
+      },
+      "mask_18_drop_30": {
+        "pairs": 1698,
+        "orphans": 849,
+        "eligible": {
+          "n": 1202,
+          "exact": 1196,
+          "orphan_tips_used": 52,
+          "unscored": 75,
+          "attempted": 1277,
+          "failed": 81
+        },
+        "one_or_more": {
+          "n": 1027,
+          "exact": 1027,
+          "orphan_tips_used": 6,
+          "unscored": 13,
+          "attempted": 1040,
+          "failed": 13
+        },
+        "both": {
+          "n": 827,
+          "exact": 827,
+          "orphan_tips_used": 0,
+          "unscored": 0,
+          "attempted": 827,
+          "failed": 0
+        }
+      },
+      "mask_36_drop_0": {
+        "pairs": 2369,
+        "orphans": 0,
+        "eligible": {
+          "n": 1489,
+          "exact": 1430,
+          "orphan_tips_used": 0,
+          "unscored": 63,
+          "attempted": 1552,
+          "failed": 122
+        },
+        "one_or_more": {
+          "n": 1230,
+          "exact": 1229,
+          "orphan_tips_used": 0,
+          "unscored": 6,
+          "attempted": 1236,
+          "failed": 7
+        },
+        "both": {
+          "n": 968,
+          "exact": 968,
+          "orphan_tips_used": 0,
+          "unscored": 1,
+          "attempted": 969,
+          "failed": 1
+        }
+      },
+      "mask_36_drop_30": {
+        "pairs": 1538,
+        "orphans": 781,
+        "eligible": {
+          "n": 975,
+          "exact": 918,
+          "orphan_tips_used": 66,
+          "unscored": 67,
+          "attempted": 1042,
+          "failed": 124
+        },
+        "one_or_more": {
+          "n": 782,
+          "exact": 781,
+          "orphan_tips_used": 0,
+          "unscored": 4,
+          "attempted": 786,
+          "failed": 5
+        },
+        "both": {
+          "n": 608,
+          "exact": 608,
+          "orphan_tips_used": 0,
+          "unscored": 0,
+          "attempted": 608,
+          "failed": 0
+        }
+      }
+    }
+  },
+  "total": {
+    "sections": 60,
+    "tracks": 148877,
+    "samples": 12147660,
+    "natural": {
+      "eligible": {
+        "n": 1595,
+        "outer_one": 944,
+        "outer_both": 339
+      },
+      "shortest": {
+        "n": 40,
+        "outer_one": 35,
+        "outer_both": 14
+      },
+      "geometry": {
+        "n": 40,
+        "outer_one": 32,
+        "outer_both": 18
+      },
+      "one_or_more": {
+        "n": 343,
+        "outer_one": 309,
+        "outer_both": 151
+      },
+      "both": {
+        "n": 40,
+        "outer_one": 39,
+        "outer_both": 28
+      }
+    },
+    "mask_18_drop_0": {
+      "pairs": 12619,
+      "orphans": 0,
+      "eligible": {
+        "n": 8739,
+        "exact": 8714,
+        "orphan_tips_used": 0,
+        "unscored": 239,
+        "attempted": 8978,
+        "failed": 264
+      },
+      "one_or_more": {
+        "n": 7526,
+        "exact": 7526,
+        "orphan_tips_used": 0,
+        "unscored": 38,
+        "attempted": 7564,
+        "failed": 38
+      },
+      "both": {
+        "n": 5981,
+        "exact": 5981,
+        "orphan_tips_used": 0,
+        "unscored": 4,
+        "attempted": 5985,
+        "failed": 4
+      }
+    },
+    "mask_18_drop_30": {
+      "pairs": 8307,
+      "orphans": 4070,
+      "eligible": {
+        "n": 5690,
+        "exact": 5651,
+        "orphan_tips_used": 219,
+        "unscored": 351,
+        "attempted": 6041,
+        "failed": 390
+      },
+      "one_or_more": {
+        "n": 4854,
+        "exact": 4854,
+        "orphan_tips_used": 38,
+        "unscored": 66,
+        "attempted": 4920,
+        "failed": 66
+      },
+      "both": {
+        "n": 3840,
+        "exact": 3840,
+        "orphan_tips_used": 3,
+        "unscored": 6,
+        "attempted": 3846,
+        "failed": 6
+      }
+    },
+    "mask_36_drop_0": {
+      "pairs": 11255,
+      "orphans": 0,
+      "eligible": {
+        "n": 6935,
+        "exact": 6580,
+        "orphan_tips_used": 0,
+        "unscored": 295,
+        "attempted": 7230,
+        "failed": 650
+      },
+      "one_or_more": {
+        "n": 5592,
+        "exact": 5590,
+        "orphan_tips_used": 0,
+        "unscored": 26,
+        "attempted": 5618,
+        "failed": 28
+      },
+      "both": {
+        "n": 4375,
+        "exact": 4375,
+        "orphan_tips_used": 0,
+        "unscored": 3,
+        "attempted": 4378,
+        "failed": 3
+      }
+    },
+    "mask_36_drop_30": {
+      "pairs": 7398,
+      "orphans": 3632,
+      "eligible": {
+        "n": 4613,
+        "exact": 4302,
+        "orphan_tips_used": 340,
+        "unscored": 322,
+        "attempted": 4935,
+        "failed": 633
+      },
+      "one_or_more": {
+        "n": 3616,
+        "exact": 3614,
+        "orphan_tips_used": 14,
+        "unscored": 29,
+        "attempted": 3645,
+        "failed": 31
+      },
+      "both": {
+        "n": 2795,
+        "exact": 2795,
+        "orphan_tips_used": 3,
+        "unscored": 5,
+        "attempted": 2800,
+        "failed": 5
+      }
+    }
+  }
+}

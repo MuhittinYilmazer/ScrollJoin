@@ -46,15 +46,20 @@ def context(index, owners, lines, center, half, exclude):
     return result
 
 
-def queue(three, volume, mode='both'):
+def queue(three, volume, mode='both', *, grid_step=2, patches=None):
     if mode not in ('both', 'either', 'geometry'):
         raise ValueError('Unknown queue mode')
     z, lines, keys = three[1]
-    records = screen(three)
+    records = screen(three, grid_step=grid_step)
     if not records:
         return []
     owners = np.repeat(np.arange(len(lines)), list(map(len, lines)))
     index = cKDTree(np.concatenate(lines))
+    reference = None
+    if patches is not None:
+        from .patches import intersect
+        from .reference import Reference
+        reference = Reference([line for patch in patches for line in intersect(patch, z)])
     items = []
     for p, near in records:
         hits = sum(map(bool, near))
@@ -73,20 +78,25 @@ def queue(three, volume, mode='both'):
                 lo, hi = sorted((witness.start, witness.end))
                 w.update(path=xy(layer[1][witness.row][lo:hi+1]), error=round(witness.error, 2))
             witnesses.append(w)
-        tag = '-'.join(f'{keys[e.row]}.{e.side}' for e in (p.a, p.b))
+        tag = '-'.join(f'row{keys[e.row]}.{e.side}' for e in (p.a, p.b))
         name = f'{volume}-{z}-{tag}'
         ends = [[*e.point[::-1].tolist(), z] for e in (p.a, p.b)]
-        items.append(dict(id=name, uid=str(uuid.uuid5(uuid.NAMESPACE_URL, 'urn:scrolljoin:'+name)),
+        identity = json.dumps([volume, z, sorted(ends)], allow_nan=False, separators=(',', ':'))
+        items.append(dict(id=name, uid=str(uuid.uuid5(uuid.NAMESPACE_URL, 'urn:scrolljoin:'+identity)),
                           z=z, gap=round(p.gap, 2), half=half, points=ends,
                           cost=round(p.cost, 3), wings=wings, curve=xy(p.curve), near=witnesses,
                           background=context(index, owners, lines, center, half, [p.a.row, p.b.row])))
+        if reference is not None:
+            # Preserve every local mesh crossing, including competing surface layers.
+            items[-1]['reference'] = context(reference.tree, reference.owner, reference.paths,
+                                             center, half, []) if reference.paths else []
     return sorted(items, key=lambda d: (-sum('path' in w for w in d['near']), d['cost'], d['id']))
 
 
 def write_review(items, volume, output, demo=False):
     if not items:
         raise ValueError('No matching proposals. Try another center or mode.')
-    if len({i['id'] for i in items}) != len(items):
+    if any(len({i[k] for i in items}) != len(items) for k in ('id', 'uid')):
         raise ValueError('Duplicate candidates')
     if not all(i['id'].startswith(volume+'-') for i in items):
         raise ValueError('Mixed volumes are not allowed')
@@ -95,18 +105,23 @@ def write_review(items, volume, output, demo=False):
     js = json.dumps(payload, separators=(',', ':'), allow_nan=False).replace('<', r'\u003c')
     template = Path(__file__).with_name('viewer.html').read_text(encoding='utf-8')
     Path(output).write_text(template.replace('/*QUEUE*/null', js), encoding='utf-8')
+    return payload['key']
 
 
-def review_files(paths, output, mode='both'):
+def review_files(paths, output, mode='both', *, grid_step=2, patch_dirs=None):
     volumes = {Path(p).stem.rsplit('-', 1)[0] for p in paths}
     if len(volumes) != 1:
         raise ValueError('Select a single volume')
     name = volumes.pop()
     volume = name+'-'+VOLUMES.get(name, 'local')
     items = []
+    patches = None
+    if patch_dirs:
+        from .patches import load_patch
+        patches = [load_patch(directory) for directory in patch_dirs]
     for path in paths:
         with np.load(path, allow_pickle=False) as data:
             slab = unpack_slab(data)
-        items += queue(slab[1:4], volume, mode)
+        items += queue(slab[1:4], volume, mode, grid_step=grid_step, patches=patches)
     write_review(items, volume, output)
     return len(items)

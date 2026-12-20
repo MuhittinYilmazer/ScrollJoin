@@ -1,0 +1,24 @@
+{
+  "gap_voxels": 36,
+  "centers": 18,
+  "contributing_centers": 11,
+  "largest_center": 587,
+  "largest_two_combined": 1049,
+  "paired": 1685,
+  "chord": {
+    "local": 1669,
+    "distant": 16,
+    "tie": 0
+  },
+  "both_geometry_pass": 1192,
+  "chord_on_both": {
+    "local": 1182,
+    "distant": 10,
+    "tie": 0
+  },
+  "geometry_on_both": {
+    "local": 1192,
+    "distant": 0,
+    "tie": 0
+  }
+}
