@@ -86,3 +86,4 @@ paris-*/
 !/experiments/windcon/atlas.json
 !/experiments/windcon/ablation.json
 !/experiments/windcon/repeat.json
+!/experiments/windcon/gallery.html

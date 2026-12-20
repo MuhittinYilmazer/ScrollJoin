@@ -2,7 +2,7 @@
 
 **Find the next piece of a papyrus sheet worth checking.** ScrollJoin 0.5 reads Vesuvius XY traces, suggests continuations and shows the evidence on five slices. It runs on CPU. A reviewer can check the original CT and export observed samples to VC point-collection JSON. Inferred gaps stay out of the export.
 
-[Download the synthetic demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) · [Inspect a scan](docs/review.md) · [Check a link across a gap](docs/links.md) · [Compare with Windcon](experiments/windcon/README.md) · [Spiral experiment](experiments/spiral/README.md)
+[Download the synthetic demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) · [Inspect a scan](docs/review.md) · [Recreate four CT comparisons](experiments/windcon/README.md#see-the-same-region-side-by-side) · [Check a link across a gap](docs/links.md) · [Compare with Windcon](experiments/windcon/README.md) · [Spiral experiment](experiments/spiral/README.md)
 
 ## What changes for a reviewer?
 

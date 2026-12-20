@@ -103,3 +103,15 @@ python experiments/windcon/repeat.py "$SHARD" local-repeat --fetch > local-repea
 ```
 
 Try the paired overlay in the [reviewer](../../docs/review.md) with `--flanks`. It uses the area around each proposed path. The benchmark used annotation boxes, so the visible runs can differ. The overlay never supplies coordinates to the export.
+
+## See the same region side by side
+
+After the two ATLAS commands above, generate a [local comparison](gallery.py) with actual CT from both scans. Run from the repository root with the same Windcon environment and Pillow. The script retrieves four small regions from the public S3 volumes and uses the local geometry. Keep the result private.
+
+```bash
+python experiments/windcon/gallery.py "$SHARD" local-atlas local-repeat local-comparison.html
+```
+
+Open the resulting HTML. Compare the novelty-filtered neighbors and the paired alternative on the same reference. Use the slider to move both panels together. White dashes show the ATLAS intersection, blue shows center tracks and red marks scored errors. Only paths that claimed the reference appear. The totals stay fixed when hiding layers.
+
+The two examples per scroll maximize added coverage and added wrong length over the raw center, respectively. Selection uses the scores and intentionally shows extremes. On PHerc0841 the largest gain covers 218 previously unclaimed pixels. The worst case adds 78 wrong pixels and only 36 new covered pixels. On PHerc0846A even the largest gain over raw covers **less** than the novelty control. See the tables for performance across all eligible crops.

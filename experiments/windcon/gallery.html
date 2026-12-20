@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScrollJoin · ATLAS comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#101816;color:#f8f1e4;max-width:1220px;font:16px/1.45 system-ui,sans-serif;padding:20px}
+h1{font:normal 2.3em Georgia;margin:3px 0}p{max-width:80ch;color:#b5c4bc}header{color:#9be6bc;font:600 12px monospace;letter-spacing:1px}
+select,button{font:inherit;color:inherit;background:#1a2a25;border:1px solid #598779;border-radius:6px;max-width:100%;padding:7px;cursor:pointer}
+.row{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;margin:12px 0}
+input{accent-color:#9be6bc}input[type=range]{flex:1;min-width:90px}
+#panels{display:grid;grid-template-columns:1fr 1fr;gap:12px}article{min-width:0}
+svg{display:block;width:100%;height:clamp(200px,42vw,476px);background:#080c0a;border:1px solid #385149;border-radius:7px}
+small{display:block;margin:5px 0 9px;font-variant-numeric:tabular-nums}footer{font-size:13px;color:#b5c4bc;border-top:1px solid #385149;padding:10px 0}
+@media(max-width:670px){body{padding:10px;font-size:14px}h1{font-size:26px}#panels{grid-template-columns:1fr}svg{height:clamp(214px,67vw,340px)}.row{gap:6px 10px}}
+</style></head><body>
+<header>SCROLLJOIN &nbsp; / &nbsp; ATLAS-15k</header>
+<h1>Do the neighboring slices agree?</h1>
+<p>Each pair shows the same CT region. The left method adds long nearby tracks with gaps in center support. The right uses runs corroborated by both neighbors. The control has the same upper limit on added length.</p>
+<select id="cases" aria-label="Region"></select>
+<div class="row">
+<label><input id="ref" type="checkbox" checked> ATLAS</label>
+<label style="color:#8ab8ff"><input id="raw" type="checkbox" checked> Center</label>
+<label><input id="extra" type="checkbox" checked> Additions</label>
+<label style="color:#ff6386"><input id="bad" type="checkbox" checked> Scored errors</label>
+</div>
+<div class="row"><button id="zoom">Inspect</button><input id="pos" type="range" min="0" max="100" value="50" aria-label="Position along reference"></div>
+<div id="panels">
+<article><b style="color:#ffc176">Center + selected neighbors</b><small id="n"></small><svg id="novel" aria-label="Control"></svg></article>
+<article><b style="color:#70ffb9">Center + ScrollJoin</b><small id="p"></small><svg id="paired" aria-label="Paired traces"></svg></article>
+</div>
+<small id="meta"></small>
+<p>Largest coverage gain and largest added error per scan, chosen after scoring. These extremes illustrate behavior. See the per-depth results for the full comparison. Both panels show only traces claiming the reference. Unscored regions are unknown. Each image averages five CT slices.</p>
+<footer>Private review · Vesuvius Challenge · EduceLab-Scrolls · ATLAS-15k by Samir Lerognon · Windcon by Pray Apostel · ScrollJoin by Muhittin Yılmazer with OpenAI Codex</footer>
+<script>
+const cases=__CASES__, by=id=>document.getElementById(id), tr=document.documentElement.lang==='tr';
+const terms=tr?['En büyük kazanç','En büyük hata','kapsama','hatalı px','Merkez','Ölçek','Tümü','Yakınlaştır']:
+ ['Largest gain','Largest error','covered','wrong px','Center','Scale','Overview','Inspect'];
+for(const c of cases)by('cases').add(new Option(c.scan+' · Z '+c.z+' · '+terms[c.criterion==='gain'?0:1]));
+let zoom=false;
+function draw(){
+ const c=cases[by('cases').selectedIndex], [cx,cy]=c.target[Math.round((c.target.length-1)*by('pos').value/100)];
+ const w=zoom?Math.min(c.w,192):c.w,h=zoom?Math.min(c.h,180):c.h;
+ const x=Math.min(c.w-w,Math.max(0,cx-w/2)),y=Math.min(c.h-h,Math.max(0,cy-h/2));
+ function percent(k){return (100*c.covered[k]/c.total).toLocaleString(tr?'tr-TR':'en-US',{maximumFractionDigits:1})+'%'}
+ for(const key of ['novel','paired']){
+   const svg=by(key);
+   svg.replaceChildren();
+   svg.setAttribute('viewBox',[x,y,w,h].join(' '));
+   function mark(tag,attrs){
+     const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+     for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+     svg.append(el)
+   }
+   function line(q,stroke,width,dash='none'){
+     mark('polyline',{points:q.join(' '),stroke,fill:'none','stroke-width':width,'stroke-dasharray':dash,'vector-effect':'non-scaling-stroke'})
+   }
+   mark('image',{width:c.w,height:c.h,href:c.img,opacity:.85});
+   const layers=['raw',key].filter(k=>by(k==='raw'?'raw':'extra').checked);
+   for(const k of layers)for(const [p] of c.paths[k])line(p,k==='raw'?'#8ab8ff':k==='paired'?'#70ffb9':'#ffc176',k==='raw'?3:4);
+   if(by('ref').checked){line(c.target,'#101816',3,'5 5');line(c.target,'white',1.5,'5 5')}
+   if(by('bad').checked)for(const k of layers)for(const [,parts] of c.paths[k])for(const p of parts)line(p,'#ff6386',4);
+   const scale=[[x+8,y+h-10],[x+8+1000/c.pitch,y+h-10]];
+   line(scale,'#101816',5);line(scale,'white',2);
+   by(key==='paired'?'p':'n').textContent=percent(key)+' '+terms[2]+' · '+Math.round(c.error[key])+' '+terms[3]
+ }
+ by('meta').textContent=terms[4]+' · '+percent('raw')+' '+terms[2]+' · '+Math.round(c.error.raw)+' '+terms[3]+' · '+terms[5]+' 1 mm';
+ by('zoom').textContent=terms[zoom?6:7]
+}
+by('cases').onchange=()=>{zoom=false;by('pos').value=50;draw()};
+by('zoom').onclick=()=>{zoom=!zoom;draw()};
+by('pos').oninput=()=>{zoom=true;draw()};
+for(const id of ['ref','raw','extra','bad'])by(id).onchange=draw;
+draw();
+</script></body></html>
