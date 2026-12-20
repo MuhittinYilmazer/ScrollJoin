@@ -1,0 +1,24 @@
+{
+  "10340": {
+    "strips": 41,
+    "distinct_rows": 41,
+    "points": 421,
+    "flow_total_length": 11990.990976060904,
+    "row_total_length": 11982.41586904679,
+    "median_absolute_relative_length_error": 0.003224766524516805,
+    "max_absolute_relative_length_error": 0.009843312762880502,
+    "median_midpoint_to_anchor": 20.40414225807358,
+    "max_midpoint_to_anchor": 280.8139621709078
+  },
+  "10604": {
+    "strips": 25,
+    "distinct_rows": 25,
+    "points": 291,
+    "flow_total_length": 8326.377844945262,
+    "row_total_length": 8313.67901089167,
+    "median_absolute_relative_length_error": 0.0024821133500879454,
+    "max_absolute_relative_length_error": 0.00930076970574726,
+    "median_midpoint_to_anchor": 24.05282843917775,
+    "max_midpoint_to_anchor": 134.35779996241956
+  }
+}

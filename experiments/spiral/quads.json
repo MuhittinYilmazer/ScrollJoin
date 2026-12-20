@@ -1,0 +1,443 @@
+{
+  "status": "Additional post-hoc diagnostic on the same patch and fitted models.",
+  "summary": {
+    "base": {
+      "quads": 44172,
+      "satisfied": 6912,
+      "area_fraction": 0.15647921760391198,
+      "satisfied_by_seed": {
+        "1": 1276,
+        "2": 1429,
+        "3": 1594,
+        "4": 2613
+      },
+      "patches_passed": 0,
+      "boundaries_passed": 0
+    },
+    "joins": {
+      "quads": 44172,
+      "satisfied": 7334,
+      "area_fraction": 0.1660327809472064,
+      "satisfied_by_seed": {
+        "1": 1071,
+        "2": 1236,
+        "3": 2414,
+        "4": 2613
+      },
+      "patches_passed": 0,
+      "boundaries_passed": 0
+    },
+    "links": {
+      "quads": 44172,
+      "satisfied": 7467,
+      "area_fraction": 0.16904373811464277,
+      "satisfied_by_seed": {
+        "1": 1595,
+        "2": 1163,
+        "3": 2455,
+        "4": 2254
+      },
+      "patches_passed": 0,
+      "boundaries_passed": 0
+    },
+    "ctrl": {
+      "quads": 44172,
+      "satisfied": 10170,
+      "area_fraction": 0.23023634881825591,
+      "satisfied_by_seed": {
+        "1": 1921,
+        "2": 2280,
+        "3": 2720,
+        "4": 3249
+      },
+      "patches_passed": 0,
+      "boundaries_passed": 0
+    }
+  },
+  "by_fit": [
+    {
+      "center": 10340,
+      "seed": 1,
+      "arm": "base",
+      "model_sha256": "c194fe5b112ff5ae901bbff09477b843ba802ec5bbe4982c9cdd740e70cd067f",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 897,
+      "area_fraction": 0.16291318561569199,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 1,
+      "arm": "joins",
+      "model_sha256": "deecaeead230b75561b4cdcb9f2623bb4f473b29a60416c3016194bc7678d71f",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 806,
+      "area_fraction": 0.14638576098801306,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 1,
+      "arm": "links",
+      "model_sha256": "93c53b33cb2ff989a5687c61eeefe1c027ab91849b3d40c7c6648d89ba507bfb",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1373,
+      "area_fraction": 0.24936432982201234,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 1,
+      "arm": "ctrl",
+      "model_sha256": "8448ff07c743b5236159bc2016e82cf1f5a79782d0f65795cda48610935de345",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1571,
+      "area_fraction": 0.28532509989102794,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 2,
+      "arm": "base",
+      "model_sha256": "6a441c1b61c76908b3cbfb0de97477d9af2498b2ca36f5955aed82e4007c064a",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 507,
+      "area_fraction": 0.09208136578278242,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 2,
+      "arm": "joins",
+      "model_sha256": "3e022fc030b7c370e0a5812baf55a3718ad231a7537ae501e0010940257bfc06",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 732,
+      "area_fraction": 0.13294587722484563,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 2,
+      "arm": "links",
+      "model_sha256": "38d567e3edad610ad66232b01000ead7d7bf9e8a53327349d7b7a4cda902418c",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 536,
+      "area_fraction": 0.09734834725753723,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 2,
+      "arm": "ctrl",
+      "model_sha256": "fc1b48d7e5d6a3d97f0f6b8d9bd62db4c017e3f25ade57eafd5d7b50dba3aada",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1896,
+      "area_fraction": 0.3443516164184526,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 3,
+      "arm": "base",
+      "model_sha256": "0ec621569b447df04d099916f5f6333da0bf80769fb0018007f281875af72fb7",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1227,
+      "area_fraction": 0.22284780239738466,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 3,
+      "arm": "joins",
+      "model_sha256": "7c079014e64f140f66519a56a053401606b5d51be119e35ba531dd2de276d112",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1879,
+      "area_fraction": 0.34126407555394117,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 3,
+      "arm": "links",
+      "model_sha256": "554857bb5017cf26012511e3a88114efc1d553afd4562e12f54a1d7e88f72a41",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1552,
+      "area_fraction": 0.2818743189248093,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 3,
+      "arm": "ctrl",
+      "model_sha256": "47d9b9186b524d6bc9eb05e792c630fb97557a83f9f7bacc106fef2a593961fe",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1786,
+      "area_fraction": 0.324373410824555,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 4,
+      "arm": "base",
+      "model_sha256": "255b7b914730d8be5fe3484bc341bbb5739e462a65b142a202bad5eec9be8de3",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 631,
+      "area_fraction": 0.11460225208863059,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 4,
+      "arm": "joins",
+      "model_sha256": "9a8bcdc4f75b904c52ad90222a95cd6a7671b035f60014e671e90f3a32b243c0",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1501,
+      "area_fraction": 0.27261169633127497,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 4,
+      "arm": "links",
+      "model_sha256": "6cf6947c31283789c0e4982038e43c132defe0d05a5ef17ab5aaadbbd57a3e49",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1054,
+      "area_fraction": 0.1914275335997094,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 4,
+      "arm": "ctrl",
+      "model_sha256": "74dc06b0e0ac37d45a6ca6c654b9932358f2722bd7a4260ea7ebab8b2c161576",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1789,
+      "area_fraction": 0.3249182709771159,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 1,
+      "arm": "base",
+      "model_sha256": "6c8fc24b5eccf1aaebf90b133dc4bd86d4d935b4c919903644372713b8bd5fab",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 379,
+      "area_fraction": 0.06844861838540726,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 1,
+      "arm": "joins",
+      "model_sha256": "9e174a5aff0a133e7483dd02bceaed5d0ebbb219fd25e99dd7b44adf9a7b6a30",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 265,
+      "area_fraction": 0.04785985190536392,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 1,
+      "arm": "links",
+      "model_sha256": "aefc7681221adc742f976e1f1bbdeacbc410357b8e7acdd7c3f60546fa668bc5",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 222,
+      "area_fraction": 0.04009391367166336,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 1,
+      "arm": "ctrl",
+      "model_sha256": "a014af655186eeffeae062b4baa6b3e37bb515f3d6ef5db6d395749ec30b75c6",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 350,
+      "area_fraction": 0.0632111251580278,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 2,
+      "arm": "base",
+      "model_sha256": "2d7792b7abebf3fc0a0bd72713678228b7b45ea94197ff7efeadd308890094b5",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 922,
+      "area_fraction": 0.16651616398771898,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 2,
+      "arm": "joins",
+      "model_sha256": "06769d81feb29b3f24e6d348c3e7485c238c3a079f74c3fe1e2377017e4de2c8",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 504,
+      "area_fraction": 0.09102402022756005,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 2,
+      "arm": "links",
+      "model_sha256": "c56f674b2de0c575cb9b2c07a1093cc66b1e3ead7d64556e88b214cec5b2c342",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 627,
+      "area_fraction": 0.1132382156402384,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 2,
+      "arm": "ctrl",
+      "model_sha256": "8d55d326d60f3e130c4aa984abdd9a71c11e6e6fc80b908e3b3125da5ebc31a0",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 384,
+      "area_fraction": 0.06935163445909337,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 3,
+      "arm": "base",
+      "model_sha256": "4e2fd2007a22c261eca88e5007a44d2dcd46fa336ab5b32b3ee4e73144368362",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 367,
+      "area_fraction": 0.0662813798085606,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 3,
+      "arm": "joins",
+      "model_sha256": "061479dc7c49537702e34c7fb9ba2460b2ff7252f5d71808b6a2e73168bff975",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 535,
+      "area_fraction": 0.09662271988441394,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 3,
+      "arm": "links",
+      "model_sha256": "59433d6bc8034724deaf5e8bf3e890a3d8f0b3f7fd1b13c7388e7d4002c37ddb",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 903,
+      "area_fraction": 0.16308470290771176,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 3,
+      "arm": "ctrl",
+      "model_sha256": "d203a1bcc4781f27e4ab9986f56ed3f8a7b2a755c62d1ebc67be96832a325dcd",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 934,
+      "area_fraction": 0.16868340256456565,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 4,
+      "arm": "base",
+      "model_sha256": "4e34e1ba18f20b941626018bc8cc3b5b3dfee17fcc8a0d6cf02806672645cdb5",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 1982,
+      "area_fraction": 0.3579555716091746,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 4,
+      "arm": "joins",
+      "model_sha256": "11e872229b19f3e45fcb62a087abeaef0dd4d1e71d32beb9d896979530cb1611",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 1112,
+      "area_fraction": 0.2008307747877912,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 4,
+      "arm": "links",
+      "model_sha256": "e58b6e3854ad137fefbf9da43bb6205b2d575826db66221f24bcd1d0d0a92515",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 1200,
+      "area_fraction": 0.2167238576846668,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 4,
+      "arm": "ctrl",
+      "model_sha256": "6e27bfe641d01877ad4b6de1741ae2b1736e00922991ddbff2f835af051d9405",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 1460,
+      "area_fraction": 0.2636806935163446,
+      "patch_passed": false,
+      "boundary_passed": false
+    }
+  ]
+}

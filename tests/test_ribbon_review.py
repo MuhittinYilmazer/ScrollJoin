@@ -26,6 +26,17 @@ class TestReview(unittest.TestCase):
         with self.assertRaises(ValueError):
             proposal(planes,0,2,1)
 
+    def test_group_sources_at_shared_vertices(self):
+        from scrolljoin.ribbon_review import group_sources
+        lines = [np.array([[1, 2], [3, 4], [3, 4]]), np.array([[3, 4], [5, 6]])]
+        group = [dict(y=y, x=x) for y, x in [(1, 2), (3, 4), (5, 6), (5, 7)]]
+        self.assertEqual(group_sources(lines, [group]), [[[0], [0, 1], [1], []]])
+        planes = slab()
+        case = proposal(planes, 0, 10, 1)
+        indexed = view(planes, case, tree=TraceField(planes).trees[2])
+        self.assertEqual(indexed['group_sources'], [[[0]] * 33])
+        self.assertEqual(indexed['stamp'], case['stamp'])
+
     def test_long_track(self):
         planes = slab()
         case = proposal(planes,0,10,1)
@@ -51,6 +62,16 @@ class TestReview(unittest.TestCase):
         with self.assertRaises(ValueError):
             export(planes,dict(case,passes=False),0,g[-1]['index'],True,case['stamp'])
         self.assertEqual(len(view(planes,case)['planes'][2]),2)
+
+    def test_flank_overlay_is_display_only(self):
+        from scrolljoin.flanks import Flanks
+        planes = slab(True)
+        case = proposal(planes, 0, 10, 1)
+        shown = view(planes, case, flanks=Flanks(planes))
+        self.assertTrue(shown['flanks'])
+        self.assertNotIn('flanks', case)
+        self.assertEqual(case['groups'], shown['groups'])
+        self.assertEqual(case['stamp'], shown['stamp'])
 
     def test_demo_and_template(self):
         with tempfile.TemporaryDirectory() as d:

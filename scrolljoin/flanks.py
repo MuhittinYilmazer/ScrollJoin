@@ -25,8 +25,8 @@ def portions(p, mask):
 class Flanks:
     """Index once per slab. All exposed polylines are XY in the CT frame."""
 
-    def __init__(self, slab):
-        self.field = TraceField(slab)
+    def __init__(self, slab, *, field=None):
+        self.field = TraceField(slab) if field is None else field
         self.cuts = [np.cumsum(list(map(len, lines))) for _, lines, _ in slab]
         self.slab = slab
 
@@ -37,6 +37,10 @@ class Flanks:
 
     def paired(self, box, z, *, guard=True):
         """Interpolate contiguous corresponding runs in a half-open (x0,x1,y0,y1) crop."""
+        return [mid for mid, _ in self.matched(box, z, guard=guard)]
+
+    def matched(self, box, z, *, guard=True):
+        """Return inferred paths and the same samples on the lower donor, in XY."""
         if len(box) != 4 or not np.isfinite(box).all() or not np.isfinite(z):
             raise ValueError('Invalid crop or depth')
         f = self.field
@@ -63,5 +67,16 @@ class Flanks:
             # Prevent a jump to a different branch within one self-near donor.
             breaks |= np.abs(np.diff(j)) > 3
         spans = np.split(np.arange(len(ix)), np.flatnonzero(breaks)+1)
-        return [r for take in spans if len(take) >= 15
-                for r in portions(xy[take], ok[take]) if (center.query(r[:, ::-1])[0] > 4).sum() >= 10]
+        result = []
+        for take in spans:
+            if len(take) < 15:
+                continue
+            edges = np.flatnonzero(np.diff(np.r_[False, ok[take], False])).reshape(-1, 2)
+            for i, j in edges:
+                ids = take[i:j]
+                if len(ids) < 15:
+                    continue
+                run = xy[ids]
+                if length(run) >= 40 and (center.query(run[:, ::-1])[0] > 4).sum() >= 10:
+                    result.append((run, p[ids, ::-1]))
+        return result

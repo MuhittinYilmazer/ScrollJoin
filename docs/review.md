@@ -28,6 +28,12 @@ The queue considers both ends of each row with eight preceding edges and a nonze
 
 With `--adaptive`, failed walks get another chance at 512 and then 256 voxels. Full-length walks are shown first. A repeated failure at every length leaves the start out. The optional `--rank learned` replaces reverse ranking on full-length proposals only. Review filtering, spacing and group requirements make this operational queue distinct from the fixed-count study, which preselects starts using references and keeps a fixed number without these extra checks.
 
+Use [`--rank coverage`](diversity.md) on the full-length queue to reduce repeated proposals. It gives priority to high-scoring walks that spend little time near earlier ones. Choose either ranking option without `--adaptive`. For two identified components and an explicit supporting trace on another plane, try the [link viewer](links.md).
+
+### Cross-check the gap
+
+Add `--flanks` to either `review` or `queue`. The purple overlay shows [paired paths](../experiments/windcon/README.md) inferred from consistent observations at Z − 8 and Z + 8. Toggle it and inspect each donor in gray. A correlated error on both planes can cross a sheet boundary. A missing purple path may just mean the center has enough observations already. The overlay is computed after ranking and never changes the group, review code or export.
+
 ## Add the center CT
 
 Install `python -m pip install '.[ct]'`. Add `--ct /path/to/volume.zarr/2` to `review` or `queue` for a local array, or pass a memory-mapped `.npy` file. Supply the matching ZYX array level. The tool assumes zero-based indices, matching voxel centers and no offset or rotation. An in-bounds result cannot prove registration. For the published Paris 4 tracks, use level 2 of the [specified 2.4 µm scan](https://scrollprize.org/data/datasets/spiral-input-PHercParis4-README.md). Each local image includes up to 100 voxels of context and uses the 1st and 99th percentiles for contrast. The HTML embeds the pixels. Keep it private.
@@ -38,7 +44,7 @@ The command-line default is Flow. Use `--method ribbon` on `review` for the prev
 
 1. **Check the start.** Confirm the blue trace and direction on the original CT. Gray lines show nearby extracted traces. Change Z to see the surrounding evidence. Colored overlays stay at the original center depth.
 2. **Inspect disagreements.** Use the slider and **Inspect** to check sharp turns, gaps, close parallel traces and the endpoint. The cursor follows the selected path. A long measured track takes precedence. When the input is short, the walk predicts from the original start, so the paths can separate even before the measured trace ends.
-3. **Select one group.** White points are observations on the center plane. We search at nominal 32-voxel intervals and drop positions without an observation within two voxels. A local check also rejects some competing parallel strands. Every missing position breaks the group. Groups containing a single observation are discarded. The check is heuristic and can miss a jump.
+3. **Select one group.** White points are observations on the center plane. We search at nominal 32-voxel intervals and drop positions without an observation within two voxels. A local check also rejects some competing parallel strands. Every missing position breaks the group. Groups containing a single observation are discarded. The check is heuristic and can miss a jump. The viewer lists how many distinct input rows can explain the coordinates. A pink ring marks a shared coordinate, an unresolved source or a change of row since the previous point. Separate rows can belong to one sheet, and a single row can cross a sheet boundary. Check both cases.
 4. **Verify the whole selected interval on CT.** The viewer includes a CT crop only when one was supplied. On a short track, a reverse discrepancy over two voxels or a minimum window support of 0.5 or less disables export. Passing that filter still leaves many incorrect proposals. If the interval is ambiguous, leave it unexported.
 
 ## Save one checked group

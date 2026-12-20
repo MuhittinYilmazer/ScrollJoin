@@ -1,0 +1,30 @@
+[
+  {
+    "center": 10604,
+    "seed": 1,
+    "relative_draws": 153600,
+    "adjacent_draws": 153600,
+    "relative_accepted": 1522,
+    "adjacent_accepted": 5627,
+    "steps_without_relative": 338,
+    "steps_without_adjacent": 8,
+    "first_step_accepted": [
+      0,
+      6
+    ]
+  },
+  {
+    "center": 10604,
+    "seed": 2,
+    "relative_draws": 153600,
+    "adjacent_draws": 153600,
+    "relative_accepted": 1477,
+    "adjacent_accepted": 5580,
+    "steps_without_relative": 348,
+    "steps_without_adjacent": 6,
+    "first_step_accepted": [
+      3,
+      3
+    ]
+  }
+]

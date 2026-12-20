@@ -1,0 +1,334 @@
+{
+  "status": "Additional post-hoc diagnostic on the same patch and fitted models.",
+  "summary": {
+    "rows": {
+      "quads": 44172,
+      "satisfied": 8701,
+      "area_fraction": 0.1969799873222856,
+      "satisfied_by_seed": {
+        "1": 1021,
+        "2": 1789,
+        "3": 2195,
+        "4": 3696
+      },
+      "patches_passed": 0,
+      "boundaries_passed": 0
+    },
+    "joins": {
+      "quads": 44172,
+      "satisfied": 7334,
+      "area_fraction": 0.1660327809472064,
+      "satisfied_by_seed": {
+        "1": 1071,
+        "2": 1236,
+        "3": 2414,
+        "4": 2613
+      },
+      "patches_passed": 0,
+      "boundaries_passed": 0
+    },
+    "base": {
+      "quads": 44172,
+      "satisfied": 6912,
+      "area_fraction": 0.15647921760391198,
+      "satisfied_by_seed": {
+        "1": 1276,
+        "2": 1429,
+        "3": 1594,
+        "4": 2613
+      },
+      "patches_passed": 0,
+      "boundaries_passed": 0
+    }
+  },
+  "by_fit": [
+    {
+      "center": 10340,
+      "seed": 1,
+      "arm": "rows",
+      "model_sha256": "98893c29eab5fe2fdd7d3e2876a7899992837ca9f7ee0340831a90925117fc5e",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 926,
+      "area_fraction": 0.16818016709044678,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 1,
+      "arm": "joins",
+      "model_sha256": "deecaeead230b75561b4cdcb9f2623bb4f473b29a60416c3016194bc7678d71f",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 806,
+      "area_fraction": 0.14638576098801306,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 1,
+      "arm": "base",
+      "model_sha256": "c194fe5b112ff5ae901bbff09477b843ba802ec5bbe4982c9cdd740e70cd067f",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 897,
+      "area_fraction": 0.16291318561569199,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 2,
+      "arm": "rows",
+      "model_sha256": "e1f6ccd5389a31239d0cf9c5f762b2eb0310cc3fc4561e3029572e99b3541f88",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1284,
+      "area_fraction": 0.2332001452960407,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 2,
+      "arm": "joins",
+      "model_sha256": "3e022fc030b7c370e0a5812baf55a3718ad231a7537ae501e0010940257bfc06",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 732,
+      "area_fraction": 0.13294587722484563,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 2,
+      "arm": "base",
+      "model_sha256": "6a441c1b61c76908b3cbfb0de97477d9af2498b2ca36f5955aed82e4007c064a",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 507,
+      "area_fraction": 0.09208136578278242,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 3,
+      "arm": "rows",
+      "model_sha256": "13f9b46a3fbfe619c2fcf639794b8bb2ecb6749c9e979f8dff84684ef782893c",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1462,
+      "area_fraction": 0.265528514347984,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 3,
+      "arm": "joins",
+      "model_sha256": "7c079014e64f140f66519a56a053401606b5d51be119e35ba531dd2de276d112",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1879,
+      "area_fraction": 0.34126407555394117,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 3,
+      "arm": "base",
+      "model_sha256": "0ec621569b447df04d099916f5f6333da0bf80769fb0018007f281875af72fb7",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1227,
+      "area_fraction": 0.22284780239738466,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 4,
+      "arm": "rows",
+      "model_sha256": "d645db4eb98524ced6f1e125ebc29a3c2dec822a547e78ec0ef2eee8f252945e",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 2230,
+      "area_fraction": 0.40501271340355977,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 4,
+      "arm": "joins",
+      "model_sha256": "9a8bcdc4f75b904c52ad90222a95cd6a7671b035f60014e671e90f3a32b243c0",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 1501,
+      "area_fraction": 0.27261169633127497,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10340,
+      "seed": 4,
+      "arm": "base",
+      "model_sha256": "255b7b914730d8be5fe3484bc341bbb5739e462a65b142a202bad5eec9be8de3",
+      "quads": 5506,
+      "quads_with_target": 5506,
+      "satisfied": 631,
+      "area_fraction": 0.11460225208863059,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 1,
+      "arm": "rows",
+      "model_sha256": "47b8beb560473d5ab18cdaa256b5cd8840a776070b268ebe759019afd1f63fda",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 95,
+      "area_fraction": 0.01715730540003612,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 1,
+      "arm": "joins",
+      "model_sha256": "9e174a5aff0a133e7483dd02bceaed5d0ebbb219fd25e99dd7b44adf9a7b6a30",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 265,
+      "area_fraction": 0.04785985190536392,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 1,
+      "arm": "base",
+      "model_sha256": "6c8fc24b5eccf1aaebf90b133dc4bd86d4d935b4c919903644372713b8bd5fab",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 379,
+      "area_fraction": 0.06844861838540726,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 2,
+      "arm": "rows",
+      "model_sha256": "84b34ec85a9ecc9848271a463665dba0c040eb4e44764d68afba4998114f468c",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 505,
+      "area_fraction": 0.09120462344229727,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 2,
+      "arm": "joins",
+      "model_sha256": "06769d81feb29b3f24e6d348c3e7485c238c3a079f74c3fe1e2377017e4de2c8",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 504,
+      "area_fraction": 0.09102402022756005,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 2,
+      "arm": "base",
+      "model_sha256": "2d7792b7abebf3fc0a0bd72713678228b7b45ea94197ff7efeadd308890094b5",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 922,
+      "area_fraction": 0.16651616398771898,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 3,
+      "arm": "rows",
+      "model_sha256": "41437948b2483ef49b952e4bbfef7c1206857f5e84b5b307849cf8bd52b4e8ed",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 733,
+      "area_fraction": 0.13238215640238396,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 3,
+      "arm": "joins",
+      "model_sha256": "061479dc7c49537702e34c7fb9ba2460b2ff7252f5d71808b6a2e73168bff975",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 535,
+      "area_fraction": 0.09662271988441394,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 3,
+      "arm": "base",
+      "model_sha256": "4e2fd2007a22c261eca88e5007a44d2dcd46fa336ab5b32b3ee4e73144368362",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 367,
+      "area_fraction": 0.0662813798085606,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 4,
+      "arm": "rows",
+      "model_sha256": "f9342ee417bba1b987e7031db8aa9ea933ba70af2880508ec247ed5cdf887e80",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 1466,
+      "area_fraction": 0.2647643128047679,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 4,
+      "arm": "joins",
+      "model_sha256": "11e872229b19f3e45fcb62a087abeaef0dd4d1e71d32beb9d896979530cb1611",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 1112,
+      "area_fraction": 0.2008307747877912,
+      "patch_passed": false,
+      "boundary_passed": false
+    },
+    {
+      "center": 10604,
+      "seed": 4,
+      "arm": "base",
+      "model_sha256": "4e34e1ba18f20b941626018bc8cc3b5b3dfee17fcc8a0d6cf02806672645cdb5",
+      "quads": 5537,
+      "quads_with_target": 5537,
+      "satisfied": 1982,
+      "area_fraction": 0.3579555716091746,
+      "patch_passed": false,
+      "boundary_passed": false
+    }
+  ]
+}

@@ -49,3 +49,57 @@ python experiments/windcon/compare_arcs.py local-arcs/same_windings.json local-a
 For [spiral fitting](../spiral/README.md), use the separate controls.py. It chooses boxes from a deterministic sample of machine points. Reusing the benchmark boxes in a fit would leak evaluation locations.
 
 A post hoc check also broke a run whenever its match advanced or reversed by more than three indices on the same donor trace. The extra guard leaves the replication scores unchanged. It is enabled by default in Flanks.paired. It cannot rule out a switch to another sheet.
+
+## Transfer to PHerc0846A
+
+[Protocol](../../docs/atlas_protocol.md) · [Results by depth](atlas.json) · [Scorer](atlas.py) · [Additional controls](ablation.json)
+
+We used [Samir Lerognon's ATLAS-15k](https://huggingface.co/datasets/Qualzz20/ATLAS-15k/tree/fabd0c5496d5584a5f4c5783ee60d471198e182f), train shard 00012, with the matching 9.362 µm M7 grid on scan 20250728152254. The 80 largest patches supplied a feasibility screen. We fixed 15 depths at least 48 voxels apart before scoring. Four fell outside available M7 coverage (2692, 3444, 3516, 3692). On the other 11 we intersected all 581 PHerc0846A entries, keeping the longest connected intersection of at least 256 voxels per patch and depth. The result was 545 curves from 340 patch IDs.
+
+| Input | Coverage | Precision | Added coverage px | Added wrong px | Added path px |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| M7 center | 55.45% | 74.28% | 0 | 0 | 0 |
+| + length-limited neighbors | 56.12% | 73.79% | 1,526 | 3,343 | 177,857 |
+| + paired flanks | **56.86%** | 74.55% | **3,217** | **627** | 181,928 |
+| + lower donor only, same selection | 56.90% | 74.58% | 3,299 | 688 | 188,185 |
+| + neighbors with novelty check | 56.50% | 73.57% | 2,392 | 4,164 | 175,630 |
+
+Each row adds to the same center tracks. Baseline wrong length was 45,588 px. Added coverage is the change in interval union over 228,461 reference pixels. Repeated correct paths contribute to precision, but covered intervals count once per curve. Only the first three rows were fixed in advance. The paired arm beat the length-limited neighbor control on coverage at 10 of 11 depths and reduced wrong length at eight. Both aggregate differences kept their sign after omitting any one depth. **On the 11 feasibility examples alone** the paired arm raised coverage from 62.94% to 63.89% and lowered precision from 77.27% to 76.61%.
+
+### What part of the method matters?
+
+We ran two [exploratory controls](ablation.py). First we kept exactly the selected lower-plane observations and discarded the interpolation. On Paris 4 coverage was 71.67% with 353 wrong pixels versus 72.09% with 313. On PHerc0846A coverage rose slightly with the single donor. Selecting a run by agreement across planes seems more useful here than calculating a precise intermediate position.
+
+Second, we added the same novelty condition to the longest-first neighbor rule. A run needs at least ten points farther than four voxels from center observations. As before, take only whole runs fitting the additional length available per crop. This comparator covered **more** in Paris 4 (74.94%, 1,475 wrong pixels) but had more wrong length on both scans. The cap can leave unused space. The matched-sample control has no cap after substituting coordinates.
+
+The ATLAS scores concern **intersections of reconstructed surfaces**, with crops selected using their footprints. The upstream lineage of the surfaces and M7 training may overlap. Curves from one volume are correlated. These results cannot establish independent physical identity, blind precision or a reliable winding label.
+
+## Fixed repeat on PHerc0841
+
+[Protocol committed before scores](https://github.com/MuhittinYilmazer/ScrollJoin/commit/1b68f1f9d2252d11bc6d04ab2e1f3fe870e430ba) · [Results by depth](repeat.json) · [Code](repeat.py)
+
+On a second scan from the same ATLAS shard, 72 patch IDs supplied 80 intersections over eight depths. The reference curves total 34,457 px. The center alone produced 11,560 wrong pixels. The comparison fixed in advance required both more coverage and less wrong length than the neighbor rule with the novelty check.
+
+| Input | Coverage | Precision | Added coverage px | Added wrong px | Added path px |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| M7 center | 65.16% | 66.78% | 0 | 0 | 0 |
+| + length-limited neighbors | 65.54% | 66.82% | 129 | 954 | 43,594 |
+| + neighbors with novelty check | 65.52% | 66.36% | 121 | 284 | 43,400 |
+| + paired flanks | **67.27%** | 67.77% | **724** | **78** | 44,495 |
+| + lower donor only, same selection | 67.34% | 67.82% | 749 | 128 | 46,245 |
+
+The primary comparison passed. Paired flanks covered 604 more reference pixels, with 206 fewer scored wrong pixels, at 2.5% more additional path length. Four depths gained coverage and four tied. Omitting any one depth retained at least 222 extra pixels after rounding. **All of the wrong-length difference came from depth 11980.** Omitting that depth leaves a tie on errors. The result again favors the selection rule. Interpolation itself lost 25 pixels of coverage and saved 50 wrong pixels relative to using selected lower samples directly. PHerc0846B had no matching M7 file at the tested path.
+
+### Reproduce both transfer tests
+
+Use the Windcon environment above and the pinned ATLAS parquet file. The fetch commands need new private folders. Drop `--fetch` to reuse the slabs.
+
+```bash
+python -m pip install pyarrow==26.0.1
+SHARD=/path/to/ATLAS15k-train-00012.parquet
+python experiments/windcon/atlas.py "$SHARD" local-atlas --fetch > local-atlas.json
+python experiments/windcon/ablation.py local-arcs "$SHARD" local-atlas > local-ablation.json
+python experiments/windcon/repeat.py "$SHARD" local-repeat --fetch > local-repeat.json
+```
+
+Try the paired overlay in the [reviewer](../../docs/review.md) with `--flanks`. It uses the area around each proposed path. The benchmark used annotation boxes, so the visible runs can differ. The overlay never supplies coordinates to the export.

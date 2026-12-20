@@ -1,0 +1,25 @@
+{
+  "fiber_ranges": {
+    "4240": "ccb27a1b0f81a417872b8018c04a08296cb7ec2ef7d641478b6b8508a560f95c",
+    "4420": "41b2f0adc3b57c2d60f1b1abcfc398e5bcb20c66e4bc2f772de80af4ed240386",
+    "4576": "715fd060d4d5f33cd9f73db8ddf68ae21d57c5550c561217c4461447230ec353",
+    "4720": "90d5cd91b3b958ad5c95bbd5e1a3e445b5ffe82aba27474785d73ba25fb2e71a"
+  },
+  "files": {
+    "outer_shell/meta.json": "38b9250bddf0e2b44b531d622be23d5b77e6f5392f9adf7e39db15c0f3401442",
+    "outer_shell/x.tif": "385358f5ae2127d1d05a29c06ce5e3541ab50178bd37aecedbed4f180bc84f12",
+    "outer_shell/y.tif": "142511805f19c9215c9e35d48a57e43285b8913c601c59ab47a304d19e84402c",
+    "outer_shell/z.tif": "5e0f3e6dd9ccc5980c62326781f8cda750db2227015cc063abfce73a454835ba",
+    "same_windings.json": "d9be52c5ebb42853f75f235241cbfd159738f6f34468bcd182523bc91dc91048",
+    "umbilicus.json": "c5f30b0d135c1d333f8170e592079a3d5a636e0071c0dcce560eecebb0ee2602",
+    "verified_patches/0000_mid_band_final/meta.json": "57a76b83526c87571d73ca0a2737644f46109b7478e41dc911ebc8b71b7e3dfb",
+    "verified_patches/0000_mid_band_final/x.tif": "8b5d6ddfc176cc7dd52887950d42e06767f272629f19a82b12ee7f4219ad7e8c",
+    "verified_patches/0000_mid_band_final/y.tif": "1c901d406fa5d0901a52a345719453a7e065dbfe224963b9253febe23f6a08b7",
+    "verified_patches/0000_mid_band_final/z.tif": "2bed9e28539fe48778837492c63fc5b945bf4d6ee1b4af52be4e849c90381eb5",
+    "winding_inference/manifest.json": "53d919a7a536fb48be937b46f60dda3815822d391874884aba3b557c9a9426e6"
+  },
+  "slabs": {
+    "10340": "3408d9d18b8b5763f47c13318161784fedc8c0f52617d53649180ef608f1925b",
+    "10604": "9cd5e006a3c8045b421a9b12acc23fd41c5faa7097a6476407b9134936ee6281"
+  }
+}

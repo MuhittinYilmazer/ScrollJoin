@@ -1,0 +1,8 @@
+numpy==2.3.5
+scipy==1.17.0
+Pillow==13.0.0
+einops==0.8.2
+kornia==0.8.2
+pyro-ppl==1.9.1
+trimesh==5.2.5
+tqdm==4.70.2

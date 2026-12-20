@@ -1,0 +1,640 @@
+{
+  "paris": {
+    "all": {
+      "paired": {
+        "arcs": 28,
+        "claims": 55,
+        "precision": 0.9826849626195476,
+        "coverage": 0.7209284759574026,
+        "departure_rate": 0.03636363636363636,
+        "correct_px": 17781.003690361933,
+        "wrong_px": 313.3036072312181,
+        "traced_px": 877247.0610600564,
+        "total_arc_px": 22760.925945371335
+      },
+      "lower": {
+        "arcs": 28,
+        "claims": 54,
+        "precision": 0.9804251731997293,
+        "coverage": 0.7166740425686052,
+        "departure_rate": 0.05555555555555555,
+        "correct_px": 17675.43606210866,
+        "wrong_px": 352.9015869776648,
+        "traced_px": 881455.5749603545,
+        "total_arc_px": 22760.925945371335
+      },
+      "novel": {
+        "arcs": 28,
+        "claims": 52,
+        "precision": 0.9376031614108303,
+        "coverage": 0.749387352083714,
+        "departure_rate": 0.1346153846153846,
+        "correct_px": 22158.545294273772,
+        "wrong_px": 1474.6357851621838,
+        "traced_px": 877007.1896764294,
+        "total_arc_px": 22760.925945371335
+      }
+    },
+    "depths": {
+      "10343": {
+        "paired": {
+          "arcs": 17,
+          "claims": 26,
+          "precision": 1.0,
+          "coverage": 0.7010559595687144,
+          "departure_rate": 0.0,
+          "correct_px": 9764.822067286743,
+          "wrong_px": 0.0,
+          "traced_px": 510873.93063267565,
+          "total_arc_px": 12929.349685117173
+        },
+        "lower": {
+          "arcs": 17,
+          "claims": 25,
+          "precision": 0.9959051902967259,
+          "coverage": 0.6932823102731343,
+          "departure_rate": 0.04,
+          "correct_px": 9630.687727251036,
+          "wrong_px": 39.597979746446676,
+          "traced_px": 513818.1481162062,
+          "total_arc_px": 12929.349685117173
+        },
+        "novel": {
+          "arcs": 17,
+          "claims": 28,
+          "precision": 0.9420799807368554,
+          "coverage": 0.8070069331905216,
+          "departure_rate": 0.14285714285714285,
+          "correct_px": 14530.379787260947,
+          "wrong_px": 893.3422791987324,
+          "traced_px": 510699.42632159125,
+          "total_arc_px": 12929.349685117173
+        }
+      },
+      "14068": {
+        "paired": {
+          "arcs": 6,
+          "claims": 20,
+          "precision": 1.0,
+          "coverage": 0.7217416021193465,
+          "departure_rate": 0.0,
+          "correct_px": 4122.83913585155,
+          "wrong_px": 0.0,
+          "traced_px": 212614.1153001762,
+          "total_arc_px": 5124.678924675492
+        },
+        "lower": {
+          "arcs": 6,
+          "claims": 20,
+          "precision": 1.0,
+          "coverage": 0.7220254002545177,
+          "departure_rate": 0.0,
+          "correct_px": 4144.579361637693,
+          "wrong_px": 0.0,
+          "traced_px": 213411.2353194499,
+          "total_arc_px": 5124.678924675492
+        },
+        "novel": {
+          "arcs": 6,
+          "claims": 16,
+          "precision": 0.9352844014693114,
+          "coverage": 0.6066162699376402,
+          "departure_rate": 0.0625,
+          "correct_px": 3873.0503576620613,
+          "wrong_px": 267.98989873223314,
+          "traced_px": 212576.75942146842,
+          "total_arc_px": 5124.678924675492
+        }
+      },
+      "7888": {
+        "paired": {
+          "arcs": 1,
+          "claims": 2,
+          "precision": 1.0,
+          "coverage": 0.9981018142972324,
+          "departure_rate": 0.0,
+          "correct_px": 2017.2489168102834,
+          "wrong_px": 0.0,
+          "traced_px": 83107.3653516703,
+          "total_arc_px": 1917.080491110456
+        },
+        "lower": {
+          "arcs": 1,
+          "claims": 2,
+          "precision": 1.0,
+          "coverage": 0.9981018142972324,
+          "departure_rate": 0.0,
+          "correct_px": 2017.2489168102834,
+          "wrong_px": 0.0,
+          "traced_px": 83278.59604694831,
+          "total_arc_px": 1917.080491110456
+        },
+        "novel": {
+          "arcs": 1,
+          "claims": 2,
+          "precision": 1.0,
+          "coverage": 0.9981018142972324,
+          "departure_rate": 0.0,
+          "correct_px": 2017.2489168102834,
+          "wrong_px": 0.0,
+          "traced_px": 83101.1098990223,
+          "total_arc_px": 1917.080491110456
+        }
+      },
+      "13000": {
+        "paired": {
+          "arcs": 2,
+          "claims": 5,
+          "precision": 0.9814642725061752,
+          "coverage": 0.5451328891507667,
+          "departure_rate": 0.2,
+          "correct_px": 872.8934268383538,
+          "wrong_px": 16.48528137423857,
+          "traced_px": 36865.445644952204,
+          "total_arc_px": 1492.8678599580062
+        },
+        "lower": {
+          "arcs": 2,
+          "claims": 5,
+          "precision": 0.9816054610252614,
+          "coverage": 0.5466192983015266,
+          "departure_rate": 0.2,
+          "correct_px": 879.7199128346447,
+          "wrong_px": 16.48528137423857,
+          "traced_px": 37015.26996038869,
+          "total_arc_px": 1492.8678599580062
+        },
+        "novel": {
+          "arcs": 2,
+          "claims": 4,
+          "precision": 0.9780533165149086,
+          "coverage": 0.4566143702301689,
+          "departure_rate": 0.25,
+          "correct_px": 734.6660889654823,
+          "wrong_px": 16.48528137423857,
+          "traced_px": 36853.641676838946,
+          "total_arc_px": 1492.8678599580062
+        }
+      },
+      "13500": {
+        "paired": {
+          "arcs": 2,
+          "claims": 2,
+          "precision": 0.7716814546591257,
+          "coverage": 0.7084743892456536,
+          "departure_rate": 0.5,
+          "correct_px": 1003.200143575001,
+          "wrong_px": 296.8183258569795,
+          "traced_px": 33786.2041305821,
+          "total_arc_px": 1296.9489845102046
+        },
+        "lower": {
+          "arcs": 2,
+          "claims": 2,
+          "precision": 0.7716814546591257,
+          "coverage": 0.7084743892456536,
+          "departure_rate": 0.5,
+          "correct_px": 1003.200143575001,
+          "wrong_px": 296.8183258569795,
+          "traced_px": 33932.32551736141,
+          "total_arc_px": 1296.9489845102046
+        },
+        "novel": {
+          "arcs": 2,
+          "claims": 2,
+          "precision": 0.7716814546591257,
+          "coverage": 0.7084743892456536,
+          "departure_rate": 0.5,
+          "correct_px": 1003.200143575001,
+          "wrong_px": 296.8183258569795,
+          "traced_px": 33776.25235750849,
+          "total_arc_px": 1296.9489845102046
+        }
+      }
+    }
+  },
+  "atlas": {
+    "all": {
+      "paired": {
+        "arcs": 545,
+        "claims": 875,
+        "precision": 0.7454876768008823,
+        "coverage": 0.568628964729598,
+        "departure_rate": 0.5817142857142857,
+        "correct_px": 135368.07695298817,
+        "wrong_px": 46215.17541396489,
+        "traced_px": 4909404.653757599,
+        "total_arc_px": 228461.34218891285
+      },
+      "lower": {
+        "arcs": 545,
+        "claims": 880,
+        "precision": 0.7457540565694977,
+        "coverage": 0.5689882329794244,
+        "departure_rate": 0.5806818181818182,
+        "correct_px": 135737.10715069022,
+        "wrong_px": 46276.126240338235,
+        "traced_px": 4915661.030947275,
+        "total_arc_px": 228461.34218891285
+      },
+      "novel": {
+        "arcs": 545,
+        "claims": 867,
+        "precision": 0.7356727772868209,
+        "coverage": 0.5650155809239341,
+        "departure_rate": 0.6136101499423299,
+        "correct_px": 138469.52764037572,
+        "wrong_px": 49752.10012061702,
+        "traced_px": 4903106.485355648,
+        "total_arc_px": 228461.34218891285
+      }
+    },
+    "depths": {
+      "8172": {
+        "paired": {
+          "arcs": 45,
+          "claims": 69,
+          "precision": 0.7940367883781128,
+          "coverage": 0.4516813325320121,
+          "departure_rate": 0.5507246376811594,
+          "correct_px": 8982.667532197629,
+          "wrong_px": 2329.9916086281846,
+          "traced_px": 313389.6693457394,
+          "total_arc_px": 19264.654663438483
+        },
+        "lower": {
+          "arcs": 45,
+          "claims": 71,
+          "precision": 0.7935457568700467,
+          "coverage": 0.4517291723181423,
+          "departure_rate": 0.5352112676056338,
+          "correct_px": 9096.4616126316,
+          "wrong_px": 2366.59711319467,
+          "traced_px": 313887.2761960602,
+          "total_arc_px": 19264.654663438483
+        },
+        "novel": {
+          "arcs": 45,
+          "claims": 67,
+          "precision": 0.7739193027150005,
+          "coverage": 0.45037284196329763,
+          "departure_rate": 0.5671641791044776,
+          "correct_px": 8985.005768508887,
+          "wrong_px": 2624.739248818401,
+          "traced_px": 312830.6933682154,
+          "total_arc_px": 19264.654663438483
+        }
+      },
+      "4556": {
+        "paired": {
+          "arcs": 33,
+          "claims": 45,
+          "precision": 0.7748338577103918,
+          "coverage": 0.7667733089769828,
+          "departure_rate": 0.5777777777777777,
+          "correct_px": 11580.964362097737,
+          "wrong_px": 3365.419623133756,
+          "traced_px": 382048.27849509695,
+          "total_arc_px": 14458.022046438839
+        },
+        "lower": {
+          "arcs": 33,
+          "claims": 46,
+          "precision": 0.7734636685741373,
+          "coverage": 0.7672121061221372,
+          "departure_rate": 0.6086956521739131,
+          "correct_px": 11627.619618031984,
+          "wrong_px": 3405.5617587574866,
+          "traced_px": 382622.7862080468,
+          "total_arc_px": 14458.022046438839
+        },
+        "novel": {
+          "arcs": 33,
+          "claims": 44,
+          "precision": 0.7620549196820117,
+          "coverage": 0.7645680640766318,
+          "departure_rate": 0.6363636363636364,
+          "correct_px": 11557.134336657744,
+          "wrong_px": 3608.615582626649,
+          "traced_px": 381597.72820009553,
+          "total_arc_px": 14458.022046438839
+        }
+      },
+      "5868": {
+        "paired": {
+          "arcs": 68,
+          "claims": 96,
+          "precision": 0.7295907839319947,
+          "coverage": 0.6475233101874558,
+          "departure_rate": 0.6354166666666666,
+          "correct_px": 19015.258684587694,
+          "wrong_px": 7047.6509674620065,
+          "traced_px": 725025.2955813736,
+          "total_arc_px": 28310.60888778503
+        },
+        "lower": {
+          "arcs": 68,
+          "claims": 95,
+          "precision": 0.7299392503732285,
+          "coverage": 0.6467855142869373,
+          "departure_rate": 0.6421052631578947,
+          "correct_px": 18987.90634025799,
+          "wrong_px": 7025.089029629568,
+          "traced_px": 725801.0884983193,
+          "total_arc_px": 28310.60888778503
+        },
+        "novel": {
+          "arcs": 68,
+          "claims": 97,
+          "precision": 0.717869675490844,
+          "coverage": 0.6490993003025731,
+          "departure_rate": 0.711340206185567,
+          "correct_px": 20052.95006285939,
+          "wrong_px": 7881.020053858755,
+          "traced_px": 724179.6284701144,
+          "total_arc_px": 28310.60888778503
+        }
+      },
+      "6948": {
+        "paired": {
+          "arcs": 59,
+          "claims": 95,
+          "precision": 0.7094842749585148,
+          "coverage": 0.5642077442335444,
+          "departure_rate": 0.6842105263157895,
+          "correct_px": 14511.178920966242,
+          "wrong_px": 5941.957861825377,
+          "traced_px": 539514.5042334871,
+          "total_arc_px": 24649.32924536203
+        },
+        "lower": {
+          "arcs": 59,
+          "claims": 96,
+          "precision": 0.7099290054704462,
+          "coverage": 0.5650644581926137,
+          "departure_rate": 0.6770833333333334,
+          "correct_px": 14542.53722346307,
+          "wrong_px": 5941.957861825377,
+          "traced_px": 540226.9441879382,
+          "total_arc_px": 24649.32924536203
+        },
+        "novel": {
+          "arcs": 59,
+          "claims": 94,
+          "precision": 0.692116522700045,
+          "coverage": 0.5638278204633138,
+          "departure_rate": 0.7340425531914894,
+          "correct_px": 14857.875318579696,
+          "wrong_px": 6609.427991297968,
+          "traced_px": 538843.1469311686,
+          "total_arc_px": 24649.32924536203
+        }
+      },
+      "7156": {
+        "paired": {
+          "arcs": 68,
+          "claims": 117,
+          "precision": 0.7436906773214192,
+          "coverage": 0.45552608061999444,
+          "departure_rate": 0.5555555555555556,
+          "correct_px": 13691.91348157494,
+          "wrong_px": 4718.850427540686,
+          "traced_px": 573880.0530741906,
+          "total_arc_px": 28773.8096778008
+        },
+        "lower": {
+          "arcs": 68,
+          "claims": 118,
+          "precision": 0.7436849149103003,
+          "coverage": 0.4584489749297333,
+          "departure_rate": 0.559322033898305,
+          "correct_px": 13776.094798138447,
+          "wrong_px": 4748.006635060658,
+          "traced_px": 574562.4543741106,
+          "total_arc_px": 28773.8096778008
+        },
+        "novel": {
+          "arcs": 68,
+          "claims": 115,
+          "precision": 0.7327683854407124,
+          "coverage": 0.4481860255987306,
+          "departure_rate": 0.5739130434782609,
+          "correct_px": 13926.437943888955,
+          "wrong_px": 5078.800574299996,
+          "traced_px": 573159.1221961796,
+          "total_arc_px": 28773.8096778008
+        }
+      },
+      "7044": {
+        "paired": {
+          "arcs": 67,
+          "claims": 112,
+          "precision": 0.743890255850836,
+          "coverage": 0.5855344435290449,
+          "departure_rate": 0.5535714285714286,
+          "correct_px": 17333.411041427997,
+          "wrong_px": 5967.621476604704,
+          "traced_px": 613033.3191895226,
+          "total_arc_px": 28416.16299841481
+        },
+        "lower": {
+          "arcs": 67,
+          "claims": 113,
+          "precision": 0.7434322559806568,
+          "coverage": 0.5857534141372973,
+          "departure_rate": 0.5575221238938053,
+          "correct_px": 17374.20662995888,
+          "wrong_px": 5996.055408295936,
+          "traced_px": 613844.9263853634,
+          "total_arc_px": 28416.16299841481
+        },
+        "novel": {
+          "arcs": 67,
+          "claims": 110,
+          "precision": 0.7413753265676762,
+          "coverage": 0.5749856819409359,
+          "departure_rate": 0.5909090909090909,
+          "correct_px": 18027.828996322965,
+          "wrong_px": 6288.908222038321,
+          "traced_px": 612310.3881466718,
+          "total_arc_px": 28416.16299841481
+        }
+      },
+      "7212": {
+        "paired": {
+          "arcs": 68,
+          "claims": 114,
+          "precision": 0.7212092398891965,
+          "coverage": 0.4516907981384229,
+          "departure_rate": 0.5263157894736842,
+          "correct_px": 13194.077702777786,
+          "wrong_px": 5100.304805140258,
+          "traced_px": 524498.2216764542,
+          "total_arc_px": 28093.894794033138
+        },
+        "lower": {
+          "arcs": 68,
+          "claims": 114,
+          "precision": 0.7220951462427102,
+          "coverage": 0.45179269131213434,
+          "departure_rate": 0.5175438596491229,
+          "correct_px": 13220.1881605269,
+          "wrong_px": 5087.909088590099,
+          "traced_px": 525279.9013063797,
+          "total_arc_px": 28093.894794033138
+        },
+        "novel": {
+          "arcs": 68,
+          "claims": 112,
+          "precision": 0.7192782284087944,
+          "coverage": 0.44606593790893595,
+          "departure_rate": 0.5446428571428571,
+          "correct_px": 13385.668391267258,
+          "wrong_px": 5224.19335983756,
+          "traced_px": 523682.38240367186,
+          "total_arc_px": 28093.894794033138
+        }
+      },
+      "8852": {
+        "paired": {
+          "arcs": 31,
+          "claims": 54,
+          "precision": 0.7964941741240703,
+          "coverage": 0.47237991349985625,
+          "departure_rate": 0.5185185185185185,
+          "correct_px": 6375.424511584318,
+          "wrong_px": 1628.9334846252252,
+          "traced_px": 222159.1087177129,
+          "total_arc_px": 12801.372390054536
+        },
+        "lower": {
+          "arcs": 31,
+          "claims": 54,
+          "precision": 0.8001118832514934,
+          "coverage": 0.4724807648838644,
+          "departure_rate": 0.5,
+          "correct_px": 6409.143720050504,
+          "wrong_px": 1601.165655689593,
+          "traced_px": 222331.07290914052,
+          "total_arc_px": 12801.372390054536
+        },
+        "novel": {
+          "arcs": 31,
+          "claims": 54,
+          "precision": 0.7975046310855253,
+          "coverage": 0.4652244537729118,
+          "departure_rate": 0.5185185185185185,
+          "correct_px": 6410.315292925758,
+          "wrong_px": 1627.6509370638316,
+          "traced_px": 221913.7003261385,
+          "total_arc_px": 12801.372390054536
+        }
+      },
+      "6100": {
+        "paired": {
+          "arcs": 43,
+          "claims": 65,
+          "precision": 0.7579520047090245,
+          "coverage": 0.7232479458564379,
+          "departure_rate": 0.6923076923076923,
+          "correct_px": 13455.293630665528,
+          "wrong_px": 4296.877413239786,
+          "traced_px": 440324.07795036695,
+          "total_arc_px": 17844.94432479532
+        },
+        "lower": {
+          "arcs": 43,
+          "claims": 65,
+          "precision": 0.7588955974370183,
+          "coverage": 0.7242540014215287,
+          "departure_rate": 0.6923076923076923,
+          "correct_px": 13474.47834896002,
+          "wrong_px": 4280.899853874111,
+          "traced_px": 440923.8879641084,
+          "total_arc_px": 17844.94432479532
+        },
+        "novel": {
+          "arcs": 43,
+          "claims": 66,
+          "precision": 0.7503230984711798,
+          "coverage": 0.7228064824545288,
+          "departure_rate": 0.696969696969697,
+          "correct_px": 13805.213413696314,
+          "wrong_px": 4593.81154211954,
+          "traced_px": 439730.2858002798,
+          "total_arc_px": 17844.94432479532
+        }
+      },
+      "5260": {
+        "paired": {
+          "arcs": 33,
+          "claims": 48,
+          "precision": 0.8343291773752135,
+          "coverage": 0.644148575371385,
+          "departure_rate": 0.4791666666666667,
+          "correct_px": 9218.351810406308,
+          "wrong_px": 1830.466881763966,
+          "traced_px": 306402.68058530847,
+          "total_arc_px": 13781.22602529719
+        },
+        "lower": {
+          "arcs": 33,
+          "claims": 48,
+          "precision": 0.8339981033518779,
+          "coverage": 0.6443083147306714,
+          "departure_rate": 0.4791666666666667,
+          "correct_px": 9223.024237940861,
+          "wrong_px": 1835.7829714197956,
+          "traced_px": 306674.85511166754,
+          "total_arc_px": 13781.22602529719
+        },
+        "novel": {
+          "arcs": 33,
+          "claims": 50,
+          "precision": 0.830667842556595,
+          "coverage": 0.6504699147263046,
+          "departure_rate": 0.48,
+          "correct_px": 9457.249634685279,
+          "wrong_px": 1927.8662325404807,
+          "traced_px": 305994.948474056,
+          "total_arc_px": 13781.22602529719
+        }
+      },
+      "6340": {
+        "paired": {
+          "arcs": 30,
+          "claims": 60,
+          "precision": 0.6676484292844467,
+          "coverage": 0.6312008013238942,
+          "departure_rate": 0.6,
+          "correct_px": 8009.535274702035,
+          "wrong_px": 3987.100864000888,
+          "traced_px": 269129.44490834634,
+          "total_arc_px": 12067.317135492684
+        },
+        "lower": {
+          "arcs": 30,
+          "claims": 60,
+          "precision": 0.6675351152645649,
+          "coverage": 0.6278819233102998,
+          "departure_rate": 0.6,
+          "correct_px": 8005.446460729947,
+          "wrong_px": 3987.100864000888,
+          "traced_px": 269505.8378061409,
+          "total_arc_px": 12067.317135492684
+        },
+        "novel": {
+          "arcs": 30,
+          "claims": 58,
+          "precision": 0.6512003845149607,
+          "coverage": 0.6210629145325239,
+          "departure_rate": 0.6551724137931034,
+          "correct_px": 8003.848480983499,
+          "wrong_px": 4287.066376115482,
+          "traced_px": 268864.46103905677,
+          "total_arc_px": 12067.317135492684
+        }
+      }
+    }
+  }
+}

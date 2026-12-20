@@ -17,13 +17,14 @@ code{display:block;overflow-wrap:anywhere;color:var(--mint);margin:14px 0}small{
 @media(max-width:560px){.controls,.line{gap:9px}select,button{padding:7px;font-size:14px}#progress{width:100%;flex-basis:100%}#pos{font-size:12px}svg{height:260px}}
 </style></head>
 <body><main>
-<header><b>SCROLLJOIN &nbsp; / &nbsp; 04</b><span class="tag" id="mode"></span></header>
+<header><b>SCROLLJOIN &nbsp; / &nbsp; 05</b><span class="tag" id="mode"></span></header>
 <!-- intro -->
 <div class="line" id="chooser" hidden><select id="pages" aria-label="Case"></select></div>
 <h1 id="headline"></h1><p id="explain"></p>
 <div class="controls">
 <label style="color:var(--sky)"><input type="checkbox" id="track" checked>Supplied track</label>
 <label style="color:var(--gold)"><input type="checkbox" id="ribbon" checked><span id="walkName">Flow</span></label>
+<label id="flankToggle" style="color:#d2a2ff"><input type="checkbox" id="flanks" checked>Paired neighbors (inferred)</label>
 <label id="prevToggle" style="color:#f595ad"><input type="checkbox" id="before">0.3 walk</label>
 <label id="scanToggle"><input type="checkbox" id="scan" checked>Center CT</label>
 <label id="reference" style="color:var(--mint)"><input type="checkbox" id="mesh" checked>Reference</label>
@@ -78,17 +79,30 @@ function draw(){
  }
  if(plane>=0)for(const l of c.planes[plane])line(l,'#46535e',1.15);
  if(el('mesh').checked)line(c.target,'#78e0bf',6);
+ if(c.flanks&&el('flanks').checked)for(const p of c.flanks)line(p,'#d2a2ff',4.5,'3 3');
  if(el('track').checked)line(c.raw,'#81b7ff',3.8);
  if(el('before').checked)line(c.before,'#f595ad',3);
  if(el('ribbon').checked){
    if(c.source==='track'&&!c.category)line(c.path,'#ffbb63',2.2,'7 3');
    else line(c.ribbon,'#ffbb63',2.2,'7 3')
  }
- if(g&&el('measure').checked)for(const p of g)dot(p.y,p.x,detail?1.55:3.2,'#fff');
+ const origins=c.group_sources?.[Number(el('group').value)];
+ if(g&&el('measure').checked)g.forEach((p,k)=>{
+   const r=origins?.[k],prev=origins?.[k-1];
+   const check=r&&(r.length!==1||(prev&&!prev.includes(r[0])));
+   if(check)dot(p.y,p.x,detail?3:6,'#ff6386');
+   dot(p.y,p.x,detail?1.55:3.2,'#fff')
+ });
  dot(...c.path[0],detail?2:5,'#81b7ff');dot(y,x,detail?1.95:5.2,'#ffbb63');
  el('pos').textContent='X '+x.toFixed(1)+'  Y '+y.toFixed(1)+'  Z '+c.z+'  ·  '+i*4+' / '+c.length;
  el('zoom').textContent=detail?'Overview':'Inspect';
  el('size').textContent=g?g.length+' samples · '+(g[g.length-1].index-g[0].index)*4+' voxels':'';
+ if(g&&origins){
+   const rows=new Set(origins.flat()),ambiguous=origins.filter(a=>a.length!==1).length;
+   el('size').textContent+=' · '+rows.size+' possible source row'+(rows.size===1?'':'s');
+   if(ambiguous)el('size').textContent+=' · '+ambiguous+' unresolved';
+   if(rows.size>1||ambiguous)el('size').textContent+=' · Inspect source changes and shared points in pink.';
+ }
  el('cmd').textContent='';
  if(data.kind==='review'&&g&&(c.source==='track'||c.passes)){
    el('cmd').textContent='--method '+(c.method||'ribbon')+' --length '+c.length+' --row '+c.row+' --index '+c.index+' --sign '+c.sign+' --group '+g[0].index+' '+g[g.length-1].index+' --match '+c.stamp;
@@ -109,7 +123,9 @@ function choose(k){
  el('walkName').textContent=c.source==='track'&&!c.category?(method==='Flow'?'Smoothed track':'Sampled track'):method;
  el('prevToggle').hidden=!c.before;
  el('scanToggle').hidden=!c.ct;
+ el('flankToggle').hidden=!c.flanks?.length;
  el('note').textContent='Gray lines show traces from the selected depth. All other layers stay at the center. '+(c.ct?'CT is windowed locally at the 1st and 99th percentiles. Verify the scan and coordinates before export.':'No CT included. Check the source volume separately before export.');
+ if(c.flanks)el('note').textContent+=c.flanks.length?' Purple paths are hypotheses synthesized from the two adjacent planes and are excluded from export.':' No paired runs near this path.';
  el('status').textContent='Row '+c.row+'  ·  Sample '+c.index+'  ·  '+(c.source==='track'?'Alternative ':'')+method+' filter '+(c.passes?'passed':'failed')+'  ·  Reverse error '+c.reverse.toFixed(2)+' vx  ·  Minimum support '+c.support.toFixed(2);
  const box=el('group');box.replaceChildren();
  c.groups.forEach((g,i)=>option(box,i,(i+1)+'  /  '+g[0].index*4+' – '+g[g.length-1].index*4+' vx'));
@@ -131,6 +147,6 @@ el('group').onchange=()=>{
  const g=c.groups[Number(el('group').value)];
  if(g)el('progress').value=String(Math.round((g[0].index+g[g.length-1].index)/2)); draw()
 };
-for(const id of ['plane','ribbon','track','mesh','measure','progress','before','scan'])el(id).oninput=draw;
+for(const id of ['plane','ribbon','track','mesh','measure','progress','before','scan','flanks'])el(id).oninput=draw;
 choose(0)
 </script></body></html>

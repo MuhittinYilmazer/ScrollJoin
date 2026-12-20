@@ -31,9 +31,17 @@ for (const [j,c] of cases.entries()) {
   }
   for(let i=0;i<c.groups.length;i++){
     get('group').value=String(i);get('group').onchange();
+    if(c.group_sources)assert.ok(get('size').textContent.includes('possible source row'));
     if(vm.runInContext('data.kind',ctx)==='review' && (c.source==='track'||c.passes)){
       assert.ok(get('cmd').textContent.includes('--match '+c.stamp));
     } else assert.equal(get('cmd').textContent,'');
+  }
+  if(c.flanks?.length){
+    get('flanks').checked=true;get('flanks').oninput();
+    const full=get('map').children.length;
+    get('flanks').checked=false;get('flanks').oninput();
+    assert.equal(full-get('map').children.length,c.flanks.length);
+    get('flanks').checked=true;
   }
   for(const layer of ['track','mesh','ribbon','measure','before','scan']){
     get(layer).checked=false; get(layer).oninput();get(layer).checked=true;

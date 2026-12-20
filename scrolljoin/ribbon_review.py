@@ -11,6 +11,7 @@ from scipy.spatial import cKDTree
 from .confidence import score
 from .core import arc
 from .flow import review_walk
+from .flanks import Flanks
 from .progress import smooth_track
 from .raw_track import chord_length, follow
 from .ribbon import STEP, TraceField, _read, review_gate
@@ -178,14 +179,35 @@ def _clip(lines, path):
     return result
 
 
-def view(slab, case, target=None, *, ct=None):
+def group_sources(lines, groups, tree=None):
+    """Identify all rows at each exact measured coordinate, including shared tips."""
+    if not groups:
+        return []
+    if tree is None:
+        tree = cKDTree(np.concatenate(lines))
+    ends = np.cumsum(list(map(len, lines)))
+    out = []
+    for g in groups:
+        hits = tree.query_ball_point([[r['y'], r['x']] for r in g], r=0.)
+        out.append([np.unique(np.searchsorted(ends, ids, side='right')).tolist()
+                    for ids in hits])
+    return out
+
+
+def view(slab, case, target=None, *, ct=None, tree=None, flanks=None):
     lines = slab[2][1]
     original = lines[case['row']][case['index']::case['sign']][:1025]
     path = np.array(case['path'])
+    if flanks is not None:
+        y, x = path.min(0) - 64
+        bottom, right = path.max(0) + 64
+        runs = flanks.paired((x, right, y, bottom), case['z'])
+        case = dict(case, flanks=_clip([p[:, ::-1] for p in runs], path))
     if ct is not None:
         from .backdrop import backdrop
         case = dict(case, ct=backdrop(case, ct))
     return dict(case, raw=original.tolist(), target=None if target is None else target.tolist(),
+                group_sources=group_sources(lines, case['groups'], tree),
                 planes=[_clip(lines, path) for _, lines, _ in slab])
 
 
@@ -210,7 +232,8 @@ def example():
         others = [line+[k, 0] for k in (-27, 24)]
         lines = ([line[:198], line[230:]] if i == 0 else [line]) + others
         planes.append((160+i*8, lines, np.arange(len(lines))))
-    case = view(planes, proposal(planes, 0, 16, 1, method='flow'), sheet[16:507])
+    case = view(planes, proposal(planes, 0, 16, 1, method='flow'), sheet[16:507],
+                flanks=Flanks(planes))
     case['before'] = np.round(proposal(planes, 0, 16, 1)['path'], 3).tolist()
     # Retain the full-resolution walker. Downsample synthetic display lines only.
     for name in ('raw', 'target'):
@@ -248,6 +271,8 @@ def main():
                        help='For failed full walks, try 512 and then 256 voxels')
     batch.add_argument('--rank', choices=['reverse', 'learned', 'coverage'], default='reverse')
     for cmd in (review, batch):
+        cmd.add_argument('--flanks', action='store_true',
+                         help='Overlay inferred paths supported on both neighboring planes')
         cmd.add_argument('--ct', type=Path, help='Matching local ZYX .npy or Zarr array')
     for cmd in (demo, review, save, batch):
         cmd.add_argument('-o', '--output', type=Path, required=True)
@@ -294,7 +319,10 @@ def main():
             before = field.grow(tail, tip)[0]
             for item, old in zip(cases, before):
                 item['before'] = old[:len(item['path'])].tolist()
-        write_html(args.output, [view(slab, item, ct=args.ct) for item in cases], 'review')
+        flanks = Flanks(slab, field=field) if args.flanks else None
+        views = [view(slab, item, ct=args.ct, tree=field.trees[2], flanks=flanks)
+                 for item in cases]
+        write_html(args.output, views, 'review')
         return
     doc = export(slab, case, *args.group, args.checked_ct, args.match)
     with args.output.open('x', encoding='utf8') as out:

@@ -82,3 +82,7 @@ paris-*/
 !/diversity.json
 !/human_arcs.json
 !/experiments/windcon/controls.py
+!/experiments/spiral/*.json
+!/experiments/windcon/atlas.json
+!/experiments/windcon/ablation.json
+!/experiments/windcon/repeat.json

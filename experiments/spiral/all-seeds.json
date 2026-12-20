@@ -1,0 +1,1340 @@
+{
+  "centers": [
+    10340,
+    10604
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "model": "ScrollPrize/villa 728f25be9a086c530cfaed82836b3da0036dc1db",
+  "status": "Exploratory repeats, including seeds selected after the initial results. Same held-out points within each window.",
+  "hits_by_seed": {
+    "1": {
+      "base": {
+        "human": 475,
+        "mesh": 5846
+      },
+      "joins": {
+        "human": 683,
+        "mesh": 5023
+      },
+      "links": {
+        "human": 712,
+        "mesh": 4532
+      },
+      "ctrl": {
+        "human": 589,
+        "mesh": 6530
+      }
+    },
+    "2": {
+      "base": {
+        "human": 734,
+        "mesh": 6008
+      },
+      "joins": {
+        "human": 616,
+        "mesh": 4375
+      },
+      "links": {
+        "human": 728,
+        "mesh": 5393
+      },
+      "ctrl": {
+        "human": 621,
+        "mesh": 6805
+      }
+    },
+    "3": {
+      "base": {
+        "human": 561,
+        "mesh": 4528
+      },
+      "joins": {
+        "human": 636,
+        "mesh": 4888
+      },
+      "links": {
+        "human": 622,
+        "mesh": 5042
+      },
+      "ctrl": {
+        "human": 530,
+        "mesh": 6212
+      }
+    },
+    "4": {
+      "base": {
+        "human": 615,
+        "mesh": 6448
+      },
+      "joins": {
+        "human": 705,
+        "mesh": 4891
+      },
+      "links": {
+        "human": 569,
+        "mesh": 5153
+      },
+      "ctrl": {
+        "human": 569,
+        "mesh": 5957
+      }
+    }
+  },
+  "summary": {
+    "base": {
+      "human": {
+        "strips": 140,
+        "points": 4916,
+        "satisfied": 2385,
+        "fraction": 0.4851505288852726,
+        "mean_abs_deviation": 0.20964128788705258
+      },
+      "mesh": {
+        "strips": 24,
+        "points": 52180,
+        "satisfied": 22830,
+        "fraction": 0.4375239555385205,
+        "mean_abs_deviation": 0.3852177581852889
+      }
+    },
+    "joins": {
+      "human": {
+        "strips": 140,
+        "points": 4916,
+        "satisfied": 2640,
+        "gained": 1226,
+        "lost": 971,
+        "strips_better": 72,
+        "strips_worse": 60,
+        "fraction": 0.5370219690805533,
+        "mean_abs_deviation": 0.2125131659447922
+      },
+      "mesh": {
+        "strips": 24,
+        "points": 52180,
+        "satisfied": 19177,
+        "gained": 9200,
+        "lost": 12853,
+        "strips_better": 4,
+        "strips_worse": 20,
+        "fraction": 0.36751628976619394,
+        "mean_abs_deviation": 0.4412413605159298
+      }
+    },
+    "links": {
+      "human": {
+        "strips": 140,
+        "points": 4916,
+        "satisfied": 2631,
+        "gained": 1273,
+        "lost": 1027,
+        "strips_better": 76,
+        "strips_worse": 52,
+        "fraction": 0.5351912123677787,
+        "mean_abs_deviation": 0.21253062538587789
+      },
+      "mesh": {
+        "strips": 24,
+        "points": 52180,
+        "satisfied": 20120,
+        "gained": 10076,
+        "lost": 12786,
+        "strips_better": 6,
+        "strips_worse": 18,
+        "fraction": 0.3855883480260636,
+        "mean_abs_deviation": 0.36569176498116573
+      }
+    },
+    "ctrl": {
+      "human": {
+        "strips": 140,
+        "points": 4916,
+        "satisfied": 2309,
+        "gained": 1102,
+        "lost": 1178,
+        "strips_better": 64,
+        "strips_worse": 66,
+        "fraction": 0.4696908055329536,
+        "mean_abs_deviation": 0.23362720225341585
+      },
+      "mesh": {
+        "strips": 24,
+        "points": 52180,
+        "satisfied": 25504,
+        "gained": 9902,
+        "lost": 7228,
+        "strips_better": 15,
+        "strips_worse": 9,
+        "fraction": 0.4887696435415868,
+        "mean_abs_deviation": 0.37042611315016444
+      }
+    }
+  },
+  "by_fit": [
+    {
+      "arm": "base",
+      "center": 10340,
+      "seed": 1,
+      "steps": 1200,
+      "proposed_strips": 0,
+      "proposed_points": 0,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "c194fe5b112ff5ae901bbff09477b843ba802ec5bbe4982c9cdd740e70cd067f",
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 242,
+        "mean_abs_deviation": 0.20610170527392807,
+        "median_abs_deviation": 0.16317304968833923
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 2548,
+        "mean_abs_deviation": 0.3902369010405076,
+        "median_abs_deviation": 0.32139694690704346
+      }
+    },
+    {
+      "arm": "joins",
+      "center": 10340,
+      "seed": 1,
+      "steps": 1200,
+      "proposed_strips": 41,
+      "proposed_points": 421,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "deecaeead230b75561b4cdcb9f2623bb4f473b29a60416c3016194bc7678d71f",
+      "human_points_within_64": 39,
+      "human_gains_within_64": 0,
+      "human_losses_within_64": 5,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 427,
+        "mean_abs_deviation": 0.19029035126429714,
+        "median_abs_deviation": 0.14737145602703094,
+        "gained": 298,
+        "lost": 113,
+        "strips_better": 9,
+        "strips_worse": 7
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 2271,
+        "mean_abs_deviation": 0.43635504221487675,
+        "median_abs_deviation": 0.3293561339378357,
+        "gained": 588,
+        "lost": 865,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "links",
+      "center": 10340,
+      "seed": 1,
+      "steps": 1200,
+      "proposed_strips": 90,
+      "proposed_points": 1859,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "93c53b33cb2ff989a5687c61eeefe1c027ab91849b3d40c7c6648d89ba507bfb",
+      "human_points_within_64": 44,
+      "human_gains_within_64": 6,
+      "human_losses_within_64": 0,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 387,
+        "mean_abs_deviation": 0.19433689229113502,
+        "median_abs_deviation": 0.14912790060043335,
+        "gained": 264,
+        "lost": 119,
+        "strips_better": 11,
+        "strips_worse": 4
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 2136,
+        "mean_abs_deviation": 0.32118526066692443,
+        "median_abs_deviation": 0.2625444531440735,
+        "gained": 1766,
+        "lost": 2178,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "ctrl",
+      "center": 10340,
+      "seed": 1,
+      "steps": 1200,
+      "proposed_strips": 14,
+      "proposed_points": 73,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "8448ff07c743b5236159bc2016e82cf1f5a79782d0f65795cda48610935de345",
+      "human_points_within_64": 171,
+      "human_gains_within_64": 61,
+      "human_losses_within_64": 46,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 328,
+        "mean_abs_deviation": 0.2692799841525413,
+        "median_abs_deviation": 0.20814360678195953,
+        "gained": 238,
+        "lost": 152,
+        "strips_better": 9,
+        "strips_worse": 6
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 3348,
+        "mean_abs_deviation": 0.374754554814204,
+        "median_abs_deviation": 0.30369263887405396,
+        "gained": 1624,
+        "lost": 824,
+        "strips_better": 3,
+        "strips_worse": 0
+      }
+    },
+    {
+      "arm": "base",
+      "center": 10340,
+      "seed": 2,
+      "steps": 1200,
+      "proposed_strips": 0,
+      "proposed_points": 0,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "6a441c1b61c76908b3cbfb0de97477d9af2498b2ca36f5955aed82e4007c064a",
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 420,
+        "mean_abs_deviation": 0.18579675806042073,
+        "median_abs_deviation": 0.15051214396953583
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 3102,
+        "mean_abs_deviation": 0.3403643256330631,
+        "median_abs_deviation": 0.30519407987594604
+      }
+    },
+    {
+      "arm": "joins",
+      "center": 10340,
+      "seed": 2,
+      "steps": 1200,
+      "proposed_strips": 41,
+      "proposed_points": 421,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "3e022fc030b7c370e0a5812baf55a3718ad231a7537ae501e0010940257bfc06",
+      "human_points_within_64": 39,
+      "human_gains_within_64": 1,
+      "human_losses_within_64": 9,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 330,
+        "mean_abs_deviation": 0.20561863090055535,
+        "median_abs_deviation": 0.15700563788414001,
+        "gained": 86,
+        "lost": 176,
+        "strips_better": 4,
+        "strips_worse": 12
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 1964,
+        "mean_abs_deviation": 0.5481907917269477,
+        "median_abs_deviation": 0.5104109644889832,
+        "gained": 428,
+        "lost": 1566,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "links",
+      "center": 10340,
+      "seed": 2,
+      "steps": 1200,
+      "proposed_strips": 90,
+      "proposed_points": 1859,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "38d567e3edad610ad66232b01000ead7d7bf9e8a53327349d7b7a4cda902418c",
+      "human_points_within_64": 44,
+      "human_gains_within_64": 7,
+      "human_losses_within_64": 16,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 400,
+        "mean_abs_deviation": 0.1985136006616731,
+        "median_abs_deviation": 0.15460319817066193,
+        "gained": 75,
+        "lost": 95,
+        "strips_better": 7,
+        "strips_worse": 9
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 2866,
+        "mean_abs_deviation": 0.30362381922967163,
+        "median_abs_deviation": 0.26720333099365234,
+        "gained": 942,
+        "lost": 1178,
+        "strips_better": 1,
+        "strips_worse": 2
+      }
+    },
+    {
+      "arm": "ctrl",
+      "center": 10340,
+      "seed": 2,
+      "steps": 1200,
+      "proposed_strips": 14,
+      "proposed_points": 73,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "fc1b48d7e5d6a3d97f0f6b8d9bd62db4c017e3f25ade57eafd5d7b50dba3aada",
+      "human_points_within_64": 171,
+      "human_gains_within_64": 36,
+      "human_losses_within_64": 38,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 302,
+        "mean_abs_deviation": 0.24249198494031549,
+        "median_abs_deviation": 0.19481831789016724,
+        "gained": 134,
+        "lost": 252,
+        "strips_better": 4,
+        "strips_worse": 11
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 3917,
+        "mean_abs_deviation": 0.3107490051748284,
+        "median_abs_deviation": 0.24035219848155975,
+        "gained": 1571,
+        "lost": 756,
+        "strips_better": 3,
+        "strips_worse": 0
+      }
+    },
+    {
+      "arm": "base",
+      "center": 10340,
+      "seed": 3,
+      "steps": 1200,
+      "proposed_strips": 0,
+      "proposed_points": 0,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "0ec621569b447df04d099916f5f6333da0bf80769fb0018007f281875af72fb7",
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 328,
+        "mean_abs_deviation": 0.18545351747267755,
+        "median_abs_deviation": 0.1475251317024231
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 1715,
+        "mean_abs_deviation": 0.5335105526275125,
+        "median_abs_deviation": 0.45870140194892883
+      }
+    },
+    {
+      "arm": "joins",
+      "center": 10340,
+      "seed": 3,
+      "steps": 1200,
+      "proposed_strips": 41,
+      "proposed_points": 421,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "7c079014e64f140f66519a56a053401606b5d51be119e35ba531dd2de276d112",
+      "human_points_within_64": 39,
+      "human_gains_within_64": 8,
+      "human_losses_within_64": 8,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 303,
+        "mean_abs_deviation": 0.20134539058419373,
+        "median_abs_deviation": 0.14548346400260925,
+        "gained": 153,
+        "lost": 178,
+        "strips_better": 9,
+        "strips_worse": 8
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 2516,
+        "mean_abs_deviation": 0.4854143095095825,
+        "median_abs_deviation": 0.4034383296966553,
+        "gained": 2251,
+        "lost": 1450,
+        "strips_better": 3,
+        "strips_worse": 0
+      }
+    },
+    {
+      "arm": "links",
+      "center": 10340,
+      "seed": 3,
+      "steps": 1200,
+      "proposed_strips": 90,
+      "proposed_points": 1859,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "554857bb5017cf26012511e3a88114efc1d553afd4562e12f54a1d7e88f72a41",
+      "human_points_within_64": 44,
+      "human_gains_within_64": 12,
+      "human_losses_within_64": 8,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 301,
+        "mean_abs_deviation": 0.19085375469140428,
+        "median_abs_deviation": 0.1411045789718628,
+        "gained": 192,
+        "lost": 219,
+        "strips_better": 8,
+        "strips_worse": 7
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 2370,
+        "mean_abs_deviation": 0.5172677210778656,
+        "median_abs_deviation": 0.38891372084617615,
+        "gained": 2098,
+        "lost": 1443,
+        "strips_better": 3,
+        "strips_worse": 0
+      }
+    },
+    {
+      "arm": "ctrl",
+      "center": 10340,
+      "seed": 3,
+      "steps": 1200,
+      "proposed_strips": 14,
+      "proposed_points": 73,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "47d9b9186b524d6bc9eb05e792c630fb97557a83f9f7bacc106fef2a593961fe",
+      "human_points_within_64": 171,
+      "human_gains_within_64": 28,
+      "human_losses_within_64": 31,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 293,
+        "mean_abs_deviation": 0.18016057447872055,
+        "median_abs_deviation": 0.14646494388580322,
+        "gained": 139,
+        "lost": 174,
+        "strips_better": 5,
+        "strips_worse": 10
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 3097,
+        "mean_abs_deviation": 0.4059711185749251,
+        "median_abs_deviation": 0.30941423773765564,
+        "gained": 2623,
+        "lost": 1241,
+        "strips_better": 3,
+        "strips_worse": 0
+      }
+    },
+    {
+      "arm": "base",
+      "center": 10340,
+      "seed": 4,
+      "steps": 1200,
+      "proposed_strips": 0,
+      "proposed_points": 0,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "255b7b914730d8be5fe3484bc341bbb5739e462a65b142a202bad5eec9be8de3",
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 374,
+        "mean_abs_deviation": 0.2506181080291682,
+        "median_abs_deviation": 0.21270771324634552
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 3045,
+        "mean_abs_deviation": 0.3956374289796096,
+        "median_abs_deviation": 0.3141687214374542
+      }
+    },
+    {
+      "arm": "joins",
+      "center": 10340,
+      "seed": 4,
+      "steps": 1200,
+      "proposed_strips": 41,
+      "proposed_points": 421,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "9a8bcdc4f75b904c52ad90222a95cd6a7671b035f60014e671e90f3a32b243c0",
+      "human_points_within_64": 39,
+      "human_gains_within_64": 10,
+      "human_losses_within_64": 15,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 398,
+        "mean_abs_deviation": 0.2320893153702262,
+        "median_abs_deviation": 0.17053073644638062,
+        "gained": 122,
+        "lost": 98,
+        "strips_better": 10,
+        "strips_worse": 6
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 2549,
+        "mean_abs_deviation": 0.47702269659711716,
+        "median_abs_deviation": 0.41265669465065,
+        "gained": 1011,
+        "lost": 1507,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "links",
+      "center": 10340,
+      "seed": 4,
+      "steps": 1200,
+      "proposed_strips": 90,
+      "proposed_points": 1859,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "6cf6947c31283789c0e4982038e43c132defe0d05a5ef17ab5aaadbbd57a3e49",
+      "human_points_within_64": 44,
+      "human_gains_within_64": 7,
+      "human_losses_within_64": 2,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 259,
+        "mean_abs_deviation": 0.22987625314010401,
+        "median_abs_deviation": 0.1831304132938385,
+        "gained": 183,
+        "lost": 298,
+        "strips_better": 6,
+        "strips_worse": 10
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 2881,
+        "mean_abs_deviation": 0.29546742450740177,
+        "median_abs_deviation": 0.24598224461078644,
+        "gained": 1125,
+        "lost": 1289,
+        "strips_better": 1,
+        "strips_worse": 2
+      }
+    },
+    {
+      "arm": "ctrl",
+      "center": 10340,
+      "seed": 4,
+      "steps": 1200,
+      "proposed_strips": 14,
+      "proposed_points": 73,
+      "fibers": 407,
+      "fiber_points": 936,
+      "eligible_rays": 13805,
+      "train_tracks": 26898,
+      "train_points": 1671629,
+      "model_sha256": "74dc06b0e0ac37d45a6ca6c654b9932358f2722bd7a4260ea7ebab8b2c161576",
+      "human_points_within_64": 171,
+      "human_gains_within_64": 51,
+      "human_losses_within_64": 74,
+      "human": {
+        "strips": 17,
+        "points": 712,
+        "satisfied": 241,
+        "mean_abs_deviation": 0.28606976064090783,
+        "median_abs_deviation": 0.21195898950099945,
+        "gained": 152,
+        "lost": 285,
+        "strips_better": 8,
+        "strips_worse": 9
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6505,
+        "satisfied": 3085,
+        "mean_abs_deviation": 0.41609760250778327,
+        "median_abs_deviation": 0.32585644721984863,
+        "gained": 1368,
+        "lost": 1328,
+        "strips_better": 1,
+        "strips_worse": 2
+      }
+    },
+    {
+      "arm": "base",
+      "center": 10604,
+      "seed": 1,
+      "steps": 1200,
+      "proposed_strips": 0,
+      "proposed_points": 0,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "6c8fc24b5eccf1aaebf90b133dc4bd86d4d935b4c919903644372713b8bd5fab",
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 233,
+        "mean_abs_deviation": 0.21006401547550416,
+        "median_abs_deviation": 0.1564401388168335
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 3298,
+        "mean_abs_deviation": 0.3369582630661382,
+        "median_abs_deviation": 0.2902030050754547
+      }
+    },
+    {
+      "arm": "joins",
+      "center": 10604,
+      "seed": 1,
+      "steps": 1200,
+      "proposed_strips": 25,
+      "proposed_points": 291,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "9e174a5aff0a133e7483dd02bceaed5d0ebbb219fd25e99dd7b44adf9a7b6a30",
+      "human_points_within_64": 12,
+      "human_gains_within_64": 7,
+      "human_losses_within_64": 0,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 256,
+        "mean_abs_deviation": 0.22780919240425546,
+        "median_abs_deviation": 0.19258588552474976,
+        "gained": 106,
+        "lost": 83,
+        "strips_better": 10,
+        "strips_worse": 6
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2752,
+        "mean_abs_deviation": 0.41097621242452204,
+        "median_abs_deviation": 0.3469991981983185,
+        "gained": 517,
+        "lost": 1063,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "links",
+      "center": 10604,
+      "seed": 1,
+      "steps": 1200,
+      "proposed_strips": 85,
+      "proposed_points": 1732,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "aefc7681221adc742f976e1f1bbdeacbc410357b8e7acdd7c3f60546fa668bc5",
+      "human_points_within_64": 25,
+      "human_gains_within_64": 7,
+      "human_losses_within_64": 2,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 325,
+        "mean_abs_deviation": 0.23374641136193333,
+        "median_abs_deviation": 0.17712895572185516,
+        "gained": 174,
+        "lost": 82,
+        "strips_better": 12,
+        "strips_worse": 5
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2396,
+        "mean_abs_deviation": 0.41206505695677303,
+        "median_abs_deviation": 0.3536078631877899,
+        "gained": 827,
+        "lost": 1729,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "ctrl",
+      "center": 10604,
+      "seed": 1,
+      "steps": 1200,
+      "proposed_strips": 22,
+      "proposed_points": 104,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "a014af655186eeffeae062b4baa6b3e37bb515f3d6ef5db6d395749ec30b75c6",
+      "human_points_within_64": 0,
+      "human_gains_within_64": 0,
+      "human_losses_within_64": 0,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 261,
+        "mean_abs_deviation": 0.23047495415593044,
+        "median_abs_deviation": 0.16819283366203308,
+        "gained": 105,
+        "lost": 77,
+        "strips_better": 10,
+        "strips_worse": 8
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 3182,
+        "mean_abs_deviation": 0.3715268033284348,
+        "median_abs_deviation": 0.3155316710472107,
+        "gained": 600,
+        "lost": 716,
+        "strips_better": 1,
+        "strips_worse": 2
+      }
+    },
+    {
+      "arm": "base",
+      "center": 10604,
+      "seed": 2,
+      "steps": 1200,
+      "proposed_strips": 0,
+      "proposed_points": 0,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "2d7792b7abebf3fc0a0bd72713678228b7b45ea94197ff7efeadd308890094b5",
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 314,
+        "mean_abs_deviation": 0.20968596199445336,
+        "median_abs_deviation": 0.1503114551305771
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2906,
+        "mean_abs_deviation": 0.334726601848442,
+        "median_abs_deviation": 0.2824082672595978
+      }
+    },
+    {
+      "arm": "joins",
+      "center": 10604,
+      "seed": 2,
+      "steps": 1200,
+      "proposed_strips": 25,
+      "proposed_points": 291,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "06769d81feb29b3f24e6d348c3e7485c238c3a079f74c3fe1e2377017e4de2c8",
+      "human_points_within_64": 12,
+      "human_gains_within_64": 0,
+      "human_losses_within_64": 11,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 286,
+        "mean_abs_deviation": 0.19544703442273695,
+        "median_abs_deviation": 0.14084148406982422,
+        "gained": 110,
+        "lost": 138,
+        "strips_better": 7,
+        "strips_worse": 10
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2411,
+        "mean_abs_deviation": 0.33149930627874175,
+        "median_abs_deviation": 0.266861230134964,
+        "gained": 1630,
+        "lost": 2125,
+        "strips_better": 1,
+        "strips_worse": 2
+      }
+    },
+    {
+      "arm": "links",
+      "center": 10604,
+      "seed": 2,
+      "steps": 1200,
+      "proposed_strips": 85,
+      "proposed_points": 1732,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "c56f674b2de0c575cb9b2c07a1093cc66b1e3ead7d64556e88b214cec5b2c342",
+      "human_points_within_64": 25,
+      "human_gains_within_64": 1,
+      "human_losses_within_64": 0,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 328,
+        "mean_abs_deviation": 0.20823747823978603,
+        "median_abs_deviation": 0.1597633957862854,
+        "gained": 79,
+        "lost": 65,
+        "strips_better": 9,
+        "strips_worse": 6
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2527,
+        "mean_abs_deviation": 0.3354057646298326,
+        "median_abs_deviation": 0.29471975564956665,
+        "gained": 947,
+        "lost": 1326,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "ctrl",
+      "center": 10604,
+      "seed": 2,
+      "steps": 1200,
+      "proposed_strips": 22,
+      "proposed_points": 104,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "8d55d326d60f3e130c4aa984abdd9a71c11e6e6fc80b908e3b3125da5ebc31a0",
+      "human_points_within_64": 0,
+      "human_gains_within_64": 0,
+      "human_losses_within_64": 0,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 319,
+        "mean_abs_deviation": 0.23291129507969816,
+        "median_abs_deviation": 0.1722862273454666,
+        "gained": 44,
+        "lost": 39,
+        "strips_better": 9,
+        "strips_worse": 7
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2888,
+        "mean_abs_deviation": 0.3518686304975748,
+        "median_abs_deviation": 0.2942087650299072,
+        "gained": 431,
+        "lost": 449,
+        "strips_better": 1,
+        "strips_worse": 2
+      }
+    },
+    {
+      "arm": "base",
+      "center": 10604,
+      "seed": 3,
+      "steps": 1200,
+      "proposed_strips": 0,
+      "proposed_points": 0,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "4e2fd2007a22c261eca88e5007a44d2dcd46fa336ab5b32b3ee4e73144368362",
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 233,
+        "mean_abs_deviation": 0.21491475516267758,
+        "median_abs_deviation": 0.1714497208595276
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2813,
+        "mean_abs_deviation": 0.3923055235149611,
+        "median_abs_deviation": 0.36212655901908875
+      }
+    },
+    {
+      "arm": "joins",
+      "center": 10604,
+      "seed": 3,
+      "steps": 1200,
+      "proposed_strips": 25,
+      "proposed_points": 291,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "061479dc7c49537702e34c7fb9ba2460b2ff7252f5d71808b6a2e73168bff975",
+      "human_points_within_64": 12,
+      "human_gains_within_64": 6,
+      "human_losses_within_64": 0,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 333,
+        "mean_abs_deviation": 0.2092305326838149,
+        "median_abs_deviation": 0.175592839717865,
+        "gained": 180,
+        "lost": 80,
+        "strips_better": 13,
+        "strips_worse": 4
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2372,
+        "mean_abs_deviation": 0.4314680817224433,
+        "median_abs_deviation": 0.3848634660243988,
+        "gained": 1467,
+        "lost": 1908,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "links",
+      "center": 10604,
+      "seed": 3,
+      "steps": 1200,
+      "proposed_strips": 85,
+      "proposed_points": 1732,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "59433d6bc8034724deaf5e8bf3e890a3d8f0b3f7fd1b13c7388e7d4002c37ddb",
+      "human_points_within_64": 25,
+      "human_gains_within_64": 1,
+      "human_losses_within_64": 20,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 321,
+        "mean_abs_deviation": 0.22345252728767015,
+        "median_abs_deviation": 0.1723332703113556,
+        "gained": 144,
+        "lost": 56,
+        "strips_better": 12,
+        "strips_worse": 4
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2672,
+        "mean_abs_deviation": 0.36762667547436734,
+        "median_abs_deviation": 0.3342139720916748,
+        "gained": 1756,
+        "lost": 1897,
+        "strips_better": 1,
+        "strips_worse": 2
+      }
+    },
+    {
+      "arm": "ctrl",
+      "center": 10604,
+      "seed": 3,
+      "steps": 1200,
+      "proposed_strips": 22,
+      "proposed_points": 104,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "d203a1bcc4781f27e4ab9986f56ed3f8a7b2a755c62d1ebc67be96832a325dcd",
+      "human_points_within_64": 0,
+      "human_gains_within_64": 0,
+      "human_losses_within_64": 0,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 237,
+        "mean_abs_deviation": 0.19792985772729557,
+        "median_abs_deviation": 0.1704106479883194,
+        "gained": 107,
+        "lost": 103,
+        "strips_better": 8,
+        "strips_worse": 9
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 3115,
+        "mean_abs_deviation": 0.37997431126839154,
+        "median_abs_deviation": 0.3330797851085663,
+        "gained": 932,
+        "lost": 630,
+        "strips_better": 3,
+        "strips_worse": 0
+      }
+    },
+    {
+      "arm": "base",
+      "center": 10604,
+      "seed": 4,
+      "steps": 1200,
+      "proposed_strips": 0,
+      "proposed_points": 0,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "4e34e1ba18f20b941626018bc8cc3b5b3dfee17fcc8a0d6cf02806672645cdb5",
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 241,
+        "mean_abs_deviation": 0.21849168516500497,
+        "median_abs_deviation": 0.16609269380569458
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 3403,
+        "mean_abs_deviation": 0.3586386669592156,
+        "median_abs_deviation": 0.3064934015274048
+      }
+    },
+    {
+      "arm": "joins",
+      "center": 10604,
+      "seed": 4,
+      "steps": 1200,
+      "proposed_strips": 25,
+      "proposed_points": 291,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "11e872229b19f3e45fcb62a087abeaef0dd4d1e71d32beb9d896979530cb1611",
+      "human_points_within_64": 12,
+      "human_gains_within_64": 4,
+      "human_losses_within_64": 6,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 307,
+        "mean_abs_deviation": 0.24608580885220324,
+        "median_abs_deviation": 0.170999675989151,
+        "gained": 171,
+        "lost": 105,
+        "strips_better": 10,
+        "strips_worse": 7
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2342,
+        "mean_abs_deviation": 0.40997854287789676,
+        "median_abs_deviation": 0.35142555832862854,
+        "gained": 1308,
+        "lost": 2369,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "links",
+      "center": 10604,
+      "seed": 4,
+      "steps": 1200,
+      "proposed_strips": 85,
+      "proposed_points": 1732,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "e58b6e3854ad137fefbf9da43bb6205b2d575826db66221f24bcd1d0d0a92515",
+      "human_points_within_64": 25,
+      "human_gains_within_64": 8,
+      "human_losses_within_64": 3,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 310,
+        "mean_abs_deviation": 0.23501085165711422,
+        "median_abs_deviation": 0.1932457685470581,
+        "gained": 162,
+        "lost": 93,
+        "strips_better": 11,
+        "strips_worse": 7
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2272,
+        "mean_abs_deviation": 0.37275741271849294,
+        "median_abs_deviation": 0.3174871504306793,
+        "gained": 615,
+        "lost": 1746,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    },
+    {
+      "arm": "ctrl",
+      "center": 10604,
+      "seed": 4,
+      "steps": 1200,
+      "proposed_strips": 22,
+      "proposed_points": 104,
+      "fibers": 110,
+      "fiber_points": 246,
+      "eligible_rays": 16551,
+      "train_tracks": 28773,
+      "train_points": 1731107,
+      "model_sha256": "6e27bfe641d01877ad4b6de1741ae2b1736e00922991ddbff2f835af051d9405",
+      "human_points_within_64": 0,
+      "human_gains_within_64": 0,
+      "human_losses_within_64": 0,
+      "human": {
+        "strips": 18,
+        "points": 517,
+        "satisfied": 328,
+        "mean_abs_deviation": 0.21329450363379307,
+        "median_abs_deviation": 0.15598756074905396,
+        "gained": 183,
+        "lost": 96,
+        "strips_better": 11,
+        "strips_worse": 6
+      },
+      "mesh": {
+        "strips": 3,
+        "points": 6540,
+        "satisfied": 2872,
+        "mean_abs_deviation": 0.3526053154260737,
+        "median_abs_deviation": 0.30013352632522583,
+        "gained": 753,
+        "lost": 1284,
+        "strips_better": 0,
+        "strips_worse": 3
+      }
+    }
+  ]
+}

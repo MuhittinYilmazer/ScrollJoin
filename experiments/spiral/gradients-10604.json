@@ -1,0 +1,83 @@
+{
+  "center": 10604,
+  "draws_per_state": 8,
+  "summary": "Medians of 8 common batches. Compare weighted gradients at the same model state.",
+  "initial": {
+    "fiber": {
+      "all_norm_ratio": 0.15620654821395874,
+      "all_cosine": 0.1551780179142952,
+      "flow_and_gap_norm_ratio": 0.10437886789441109,
+      "flow_and_gap_cosine": 0.11039832979440689
+    },
+    "joins": {
+      "all_norm_ratio": 0.04728575050830841,
+      "all_cosine": 0.5786544978618622,
+      "flow_and_gap_norm_ratio": 0.11597931385040283,
+      "flow_and_gap_cosine": 0.09351417422294617
+    },
+    "links": {
+      "all_norm_ratio": 0.03728415630757809,
+      "all_cosine": 0.3982269912958145,
+      "flow_and_gap_norm_ratio": 0.12564237043261528,
+      "flow_and_gap_cosine": 0.003071070183068514
+    },
+    "ctrl": {
+      "all_norm_ratio": 0.02775968797504902,
+      "all_cosine": 0.3912409394979477,
+      "flow_and_gap_norm_ratio": 0.08546381816267967,
+      "flow_and_gap_cosine": 0.025099449325352907
+    }
+  },
+  "base_seed_1": {
+    "fiber": {
+      "all_norm_ratio": 0.5270597636699677,
+      "all_cosine": 0.6586241722106934,
+      "flow_and_gap_norm_ratio": 0.48266075551509857,
+      "flow_and_gap_cosine": 0.526008278131485
+    },
+    "joins": {
+      "all_norm_ratio": 0.31692665815353394,
+      "all_cosine": -0.16779045388102531,
+      "flow_and_gap_norm_ratio": 0.3143696188926697,
+      "flow_and_gap_cosine": 0.05515774525702
+    },
+    "links": {
+      "all_norm_ratio": 0.3248650133609772,
+      "all_cosine": 0.08975714072585106,
+      "flow_and_gap_norm_ratio": 0.3200538605451584,
+      "flow_and_gap_cosine": 0.026540103368461132
+    },
+    "ctrl": {
+      "all_norm_ratio": 0.27925415337085724,
+      "all_cosine": -0.3214317411184311,
+      "flow_and_gap_norm_ratio": 0.33089692890644073,
+      "flow_and_gap_cosine": -0.07355446740984917
+    }
+  },
+  "base_seed_2": {
+    "fiber": {
+      "all_norm_ratio": 0.5315182507038116,
+      "all_cosine": 0.6668122708797455,
+      "flow_and_gap_norm_ratio": 0.467027872800827,
+      "flow_and_gap_cosine": 0.4595358371734619
+    },
+    "joins": {
+      "all_norm_ratio": 0.31743092834949493,
+      "all_cosine": -0.31724004447460175,
+      "flow_and_gap_norm_ratio": 0.2770356982946396,
+      "flow_and_gap_cosine": -0.036083903163671494
+    },
+    "links": {
+      "all_norm_ratio": 0.24857263267040253,
+      "all_cosine": -0.027569931000471115,
+      "flow_and_gap_norm_ratio": 0.31287604570388794,
+      "flow_and_gap_cosine": 0.01711699180305004
+    },
+    "ctrl": {
+      "all_norm_ratio": 0.2654113918542862,
+      "all_cosine": -0.016847744584083557,
+      "flow_and_gap_norm_ratio": 0.2582898437976837,
+      "flow_and_gap_cosine": -0.008514951216056943
+    }
+  }
+}

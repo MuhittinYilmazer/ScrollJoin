@@ -1,18 +1,31 @@
 # ScrollJoin
 
-**Can you follow the same papyrus sheet after a machine trace ends?** ScrollJoin 0.4 proposes a continuation, shows it over a local CT slice and lets a reviewer export groups of measured points. Its CPU tracker estimates how the sheet changes across five XY slices. It can also flag a bad continuation that looks plausible in one slice.
+**Find the next piece of a papyrus sheet worth checking.** ScrollJoin 0.5 reads Vesuvius XY traces, suggests continuations and shows the evidence on five slices. It runs on CPU. A reviewer can check the original CT and export observed samples to VC point-collection JSON. Inferred gaps stay out of the export.
 
-[Download the offline demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) · [Inspect a scan](docs/review.md) · [Regenerate five real cases](docs/flow.md#see-five-contrasting-cases) · [Experiments and limits](docs/flow.md) · [Fixed protocol](docs/protocol.md)
+[Download the synthetic demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) · [Inspect a scan](docs/review.md) · [Check a link across a gap](docs/links.md) · [Compare with Windcon](experiments/windcon/README.md) · [Spiral experiment](experiments/spiral/README.md)
 
-On **31 additional PHercParis4 sections** we asked how often a 1,024-voxel continuation follows the right reference branch and reaches its intended end. At **132 review slots**, the new method raised strict matches from **57 to 92**. Reusing exactly the old starting locations gave 97. The primary count is 92 because we [specified the ranking before scoring](https://github.com/MuhittinYilmazer/ScrollJoin/commit/1788f586319463806d82ede9df798bfa791fac4c).
+## What changes for a reviewer?
 
-![Fixed-count selection and geometry on the new PHercParis4 depths](docs/flow.svg)
+Opposite ends of a broken machine trace can lead back over the same sheet. For exploration, try **`--rank coverage`**. It discounts proposed paths near those already selected. Use the default order when each wrong proposal is expensive. The viewer marks changes of source row and shared coordinates in pink.
 
-The region and direction for this test come from six reference surfaces. At **actual machine-trace ends**, we could check 3,810 of 302,044 tips on these sections. At equal review counts the methods scored 238 and 371 out of 465 on that subset. On PHerc0139, the same endpoint comparison **fell from 54 to 53 of 62**. See the [transfer checks and eligibility counts](docs/flow.md). These are measures of local geometry. Human review speed and downstream spiral-fit improvement remain untested.
+We measured how much **distinct reference length** a fixed number of proposals could cover on 42 additional sections. Credit requires agreement with the assigned branch and endpoint over a 1,024-voxel walk. Overlaps count once per reference curve per section. Both orders use the same Flow paths. The comparison order is the learned score alone.
 
-### Why it works
+| First quarter of slots | Slots | Strict hits before → after | Distinct length in voxels | Gain |
+| --- | ---: | ---: | ---: | ---: |
+| Paris 4 | 107 | 95 → 93 | 67,836 → 95,232 | **40.4%** |
+| PHerc0139 | 40 | 31 → 25 | 16,915 → 25,538 | **51.0%** |
 
-A path can stay on a sheet but arrive late. Summing small zigzags overestimates how far the tracker has advanced. Smoothing the path before measuring distance lifted the original walk from 111 to 208 strict matches across 728 short starts. The new **Flow** update takes direction cues from nearby layers while allowing only very close observations to pull the path sideways. With both changes we got 258 matches. The 470 misses include eight cases the old walk solved.
+The tradeoff grows with the budget. Over all 144 PHerc0139 slots the hit count falls from 99 to 54, despite a 31.9% increase in distinct length. Only four of 17 depths gain length there. References define which tips can be scored. On real queues without that preselection we measured a drop in overlap only. Human time, recovered area and transcription remain unmeasured. [Protocol, all budgets and reproduction](docs/diversity.md)
+
+## What changes for a reconstruction?
+
+| Question | Finding |
+| --- | --- |
+| Can neighboring planes complement a CT tracer? | On 28 public Paris 4 arcs, adding paired neighbors to machine tracks plus Windcon lifted coverage from 78.46% to 81.50%. This exploratory arm proposed 10% more length. [Same scorer, controls and ATLAS transfer](experiments/windcon/README.md) |
+| Does the neighbor selection transfer? | On 80 PHerc0841 intersections, paired traces added 724 covered pixels and 78 scored wrong pixels. A length-limited alternative added 121 and 284. The entire difference in errors came from one depth. [Fixed repeat](experiments/windcon/README.md#fixed-repeat-on-pherc0841) |
+| Should automatic proposals enter a spiral fit? | We advise against routine insertion. In 40 reduced villa fits with fibers and neural winding predictions, much of the human-point gain also appeared with repeated existing traces. Flow lost on both surface diagnostics against that control. [All seeds and code](experiments/spiral/README.md) |
+| Does progress correction apply outside ScrollJoin? | In Villa-style interpolation with ideal anchors at actual crossing candidates, median worst error fell from 1.185 to 0.282 voxels on Paris 4. Simple projection reached 0.385. [Track geometry and limits](docs/stations.md) |
+| Why did PHerc0139 lose a match in 0.4? | The original slots already covered many easy cases. Changing paths added one hit on those slots. Changing the order lost two. [Additional sections and threshold sensitivity](docs/transfer_audit.md) |
 
 ## Try it locally
 
@@ -29,12 +42,24 @@ Open the local HTML, choose **Inspect**, and toggle the old walk and known refer
 
 ```bash
 python -m pip install '.[ct]'
-python -m scrolljoin.ribbon_review queue slab.npz --ct scan.zarr/2 --limit 512 --count 6 -o review.html
+python -m scrolljoin.ribbon_review queue slab.npz --ct scan.zarr/2 --flanks --limit 512 --count 6 -o review.html
 ```
 
-Leave off `--ct` to view extracted traces alone. The optional `--adaptive` mode keeps shorter continuations when the full path fails its checks. The experimental `--rank learned` orders full paths using a [small fitted model](docs/confidence.md). A passing score cannot rule out a jump between layers.
+Leave off `--ct` to view extracted traces alone. The optional `--adaptive` mode keeps shorter continuations when the full path fails its checks. For exploration use `--rank coverage`. The experimental `--rank learned` orders full paths using a [small fitted model](docs/confidence.md). A passing score cannot rule out a jump between layers.
 
-[Review instructions](docs/review.md) cover local `.vctracks` input, choosing a start, comparing the five planes and exporting a checked group of observed points in VC point-collection JSON. The tool never changes a source trace. Check the corresponding CT and coordinate frame before using any group. Unobserved positions are excluded from export. A live VC3D import and a spiral-fit comparison are still outstanding.
+[Review instructions](docs/review.md) cover local `.vctracks` input, choosing a start, comparing the five planes and exporting a checked group of observed points in VC point-collection JSON. The tool never changes a source trace. Check the corresponding CT and coordinate frame before using any group. Unobserved positions are excluded from export. Live VC3D ingestion remains untested.
+
+## How the 0.4 tracker works
+
+On **31 additional PHercParis4 sections** we asked how often a 1,024-voxel continuation follows the right reference branch and reaches its intended end. At **132 review slots**, Flow raised strict matches from **57 to 92**. Reusing exactly the old starting locations gave 97. The primary count is 92 because we [specified the ranking before scoring](https://github.com/MuhittinYilmazer/ScrollJoin/commit/1788f586319463806d82ede9df798bfa791fac4c).
+
+![Fixed-count selection and geometry on the new PHercParis4 depths](docs/flow.svg)
+
+The region and direction for this test come from six reference surfaces. At **actual machine-trace ends**, we could check 3,810 of 302,044 tips on these sections. At equal review counts the methods scored 238 and 371 out of 465 on that subset. On PHerc0139, the same endpoint comparison **fell from 54 to 53 of 62**. See the [transfer checks and eligibility counts](docs/flow.md). These are measures of local geometry. [Regenerate five examples](docs/flow.md#see-five-contrasting-cases).
+
+### Measuring distance
+
+A path can stay on a sheet but arrive late. Summing small zigzags overestimates how far the tracker has advanced. Smoothing the path before measuring distance lifted the original walk from 111 to 208 strict matches across 728 short starts. The **Flow** update takes direction cues from nearby layers while allowing only very close observations to pull the path sideways. With both changes we got 258 matches. The 470 misses include eight cases the old walk solved.
 
 ## Earlier experiments
 
@@ -94,4 +119,4 @@ The Node tests run the embedded viewers against small DOM test doubles. No scan 
 
 Muhittin Yılmazer · MIT · Independent work on [Vesuvius Challenge winding annotations](https://scrollprize.org/open_problems/winding_annotations). OpenAI Codex assisted with algorithm design, implementation, experiments and documentation. No official endorsement is implied.
 
-Measurements use [Vesuvius Challenge spiral datasets](https://dl.ash2txt.org/datasets/spiral_datasets/), including [PHercParis4](https://scrollprize.org/data/datasets/spiral-input-PHercParis4-README.md) and the M7 L0 tracks in [source.py](scrolljoin/source.py). Data used in this work were obtained in part from EduceLab-Scrolls. See [Parsons et al. (2023)](https://doi.org/10.48550/arXiv.2304.02084). MIT covers the software. Original data remain subject to the source terms. The repository includes aggregate counts and synthetic examples only.
+Measurements use [Vesuvius Challenge spiral datasets](https://dl.ash2txt.org/datasets/spiral_datasets/), including [PHercParis4](https://scrollprize.org/data/datasets/spiral-input-PHercParis4-README.md) and the M7 L0 tracks in [source.py](scrolljoin/source.py). Data used in this work were obtained in part from EduceLab-Scrolls. See [Parsons et al. (2023)](https://doi.org/10.48550/arXiv.2304.02084). MIT covers the software. Original data remain subject to the source terms. See the [Windcon and ATLAS study](experiments/windcon/README.md) for additional credit. This repository distributes only code, documentation, aggregate measurements and synthetic examples.

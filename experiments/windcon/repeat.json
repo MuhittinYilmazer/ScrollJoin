@@ -1,0 +1,518 @@
+{
+  "patches": 72,
+  "all": {
+    "paired": {
+      "arcs": 80,
+      "claims": 107,
+      "precision": 0.6777364589926571,
+      "coverage": 0.6726658898494753,
+      "departure_rate": 0.7663551401869159,
+      "correct_px": 24477.022654165914,
+      "wrong_px": 11638.81902645866,
+      "traced_px": 985587.4162745835,
+      "total_arc_px": 34457.17556483402
+    },
+    "lower": {
+      "arcs": 80,
+      "claims": 108,
+      "precision": 0.6781778137598133,
+      "coverage": 0.6733806961199549,
+      "departure_rate": 0.7685185185185185,
+      "correct_px": 24632.001138396437,
+      "wrong_px": 11688.858433574494,
+      "traced_px": 987337.7879280205,
+      "total_arc_px": 34457.17556483402
+    },
+    "novel": {
+      "arcs": 80,
+      "claims": 99,
+      "precision": 0.6636355052070112,
+      "coverage": 0.6551507230944096,
+      "departure_rate": 0.8282828282828283,
+      "correct_px": 23368.634472580063,
+      "wrong_px": 11844.421925435534,
+      "traced_px": 984493.2597905967,
+      "total_arc_px": 34457.17556483402
+    },
+    "raw": {
+      "arcs": 80,
+      "claims": 98,
+      "precision": 0.6678198406608995,
+      "coverage": 0.6516492680215556,
+      "departure_rate": 0.826530612244898,
+      "correct_px": 23241.379638584123,
+      "wrong_px": 11560.490901206347,
+      "traced_px": 941092.902533682,
+      "total_arc_px": 34457.17556483402
+    },
+    "neighbors": {
+      "arcs": 80,
+      "claims": 104,
+      "precision": 0.6681657158041258,
+      "coverage": 0.6553827702862258,
+      "departure_rate": 0.8365384615384616,
+      "correct_px": 25198.975885227024,
+      "wrong_px": 12514.685994147461,
+      "traced_px": 984687.2597905967,
+      "total_arc_px": 34457.17556483402
+    }
+  },
+  "depths": {
+    "4788": {
+      "paired": {
+        "arcs": 4,
+        "claims": 5,
+        "precision": 0.9757541656208086,
+        "coverage": 0.9193523579079638,
+        "departure_rate": 0.4,
+        "correct_px": 1521.1900423072334,
+        "wrong_px": 37.798989873223334,
+        "traced_px": 38173.62987799442,
+        "total_arc_px": 1609.8035859121387
+      },
+      "lower": {
+        "arcs": 4,
+        "claims": 5,
+        "precision": 0.9757541656208086,
+        "coverage": 0.9193523579079638,
+        "departure_rate": 0.4,
+        "correct_px": 1521.1900423072334,
+        "wrong_px": 37.798989873223334,
+        "traced_px": 38231.07905152968,
+        "total_arc_px": 1609.8035859121387
+      },
+      "novel": {
+        "arcs": 4,
+        "claims": 5,
+        "precision": 0.9757541656208086,
+        "coverage": 0.9193523579079638,
+        "departure_rate": 0.4,
+        "correct_px": 1521.1900423072334,
+        "wrong_px": 37.798989873223334,
+        "traced_px": 38146.1084887812,
+        "total_arc_px": 1609.8035859121387
+      },
+      "raw": {
+        "arcs": 4,
+        "claims": 5,
+        "precision": 0.9757541656208086,
+        "coverage": 0.9193523579079638,
+        "departure_rate": 0.4,
+        "correct_px": 1521.1900423072334,
+        "wrong_px": 37.798989873223334,
+        "traced_px": 36893.71238571331,
+        "total_arc_px": 1609.8035859121387
+      },
+      "neighbors": {
+        "arcs": 4,
+        "claims": 5,
+        "precision": 0.9757541656208086,
+        "coverage": 0.9193523579079638,
+        "departure_rate": 0.4,
+        "correct_px": 1521.1900423072334,
+        "wrong_px": 37.798989873223334,
+        "traced_px": 38141.48107178323,
+        "total_arc_px": 1609.8035859121387
+      }
+    },
+    "5900": {
+      "paired": {
+        "arcs": 26,
+        "claims": 35,
+        "precision": 0.7220947409103557,
+        "coverage": 0.7245391478407341,
+        "departure_rate": 0.6857142857142857,
+        "correct_px": 8687.749886851325,
+        "wrong_px": 3343.565942839591,
+        "traced_px": 342331.4272401516,
+        "total_arc_px": 11191.99619498713
+      },
+      "lower": {
+        "arcs": 26,
+        "claims": 36,
+        "precision": 0.7247458560941027,
+        "coverage": 0.7245103957422588,
+        "departure_rate": 0.6666666666666666,
+        "correct_px": 8803.62971929974,
+        "wrong_px": 3343.565942839591,
+        "traced_px": 342784.9250006313,
+        "total_arc_px": 11191.99619498713
+      },
+      "novel": {
+        "arcs": 26,
+        "claims": 32,
+        "precision": 0.7063696547163903,
+        "coverage": 0.6904172464999943,
+        "departure_rate": 0.75,
+        "correct_px": 8043.424525090862,
+        "wrong_px": 3343.565942839591,
+        "traced_px": 342047.8770939478,
+        "total_arc_px": 11191.99619498713
+      },
+      "raw": {
+        "arcs": 26,
+        "claims": 32,
+        "precision": 0.7063696547163903,
+        "coverage": 0.6904172464999943,
+        "departure_rate": 0.75,
+        "correct_px": 8043.424525090862,
+        "wrong_px": 3343.565942839591,
+        "traced_px": 328126.6100050591,
+        "total_arc_px": 11191.99619498713
+      },
+      "neighbors": {
+        "arcs": 26,
+        "claims": 34,
+        "precision": 0.6944436581380697,
+        "coverage": 0.6904172464999943,
+        "departure_rate": 0.7941176470588235,
+        "correct_px": 8751.08556342246,
+        "wrong_px": 3850.4919164348958,
+        "traced_px": 342114.11259196,
+        "total_arc_px": 11191.99619498713
+      }
+    },
+    "7444": {
+      "paired": {
+        "arcs": 7,
+        "claims": 11,
+        "precision": 0.5793718231880167,
+        "coverage": 0.7803486542055974,
+        "departure_rate": 0.7272727272727273,
+        "correct_px": 2686.0831818849706,
+        "wrong_px": 1950.1160159025399,
+        "traced_px": 81125.09352286626,
+        "total_arc_px": 3216.4908817427036
+      },
+      "lower": {
+        "arcs": 7,
+        "claims": 11,
+        "precision": 0.5796654730607534,
+        "coverage": 0.7803486542055974,
+        "departure_rate": 0.7272727272727273,
+        "correct_px": 2689.3220766631975,
+        "wrong_px": 1950.1160159025399,
+        "traced_px": 81431.35507778081,
+        "total_arc_px": 3216.4908817427036
+      },
+      "novel": {
+        "arcs": 7,
+        "claims": 10,
+        "precision": 0.5711482088766516,
+        "coverage": 0.7803486542055974,
+        "departure_rate": 0.8,
+        "correct_px": 2597.179941039467,
+        "wrong_px": 1950.1160159025399,
+        "traced_px": 81007.92362027573,
+        "total_arc_px": 3216.4908817427036
+      },
+      "raw": {
+        "arcs": 7,
+        "claims": 10,
+        "precision": 0.5711482088766516,
+        "coverage": 0.7803486542055974,
+        "departure_rate": 0.8,
+        "correct_px": 2597.179941039467,
+        "wrong_px": 1950.1160159025399,
+        "traced_px": 74513.32997328817,
+        "total_arc_px": 3216.4908817427036
+      },
+      "neighbors": {
+        "arcs": 7,
+        "claims": 10,
+        "precision": 0.5711482088766516,
+        "coverage": 0.7803486542055974,
+        "departure_rate": 0.8,
+        "correct_px": 2597.179941039467,
+        "wrong_px": 1950.1160159025399,
+        "traced_px": 80985.12968103639,
+        "total_arc_px": 3216.4908817427036
+      }
+    },
+    "9812": {
+      "paired": {
+        "arcs": 6,
+        "claims": 9,
+        "precision": 0.6160578969984363,
+        "coverage": 0.6730793349684772,
+        "departure_rate": 1.1111111111111112,
+        "correct_px": 2057.4526118026038,
+        "wrong_px": 1282.2539674441618,
+        "traced_px": 88223.20087328745,
+        "total_arc_px": 2752.284882993677
+      },
+      "lower": {
+        "arcs": 6,
+        "claims": 9,
+        "precision": 0.6178089119538769,
+        "coverage": 0.6747307600601644,
+        "departure_rate": 1.1111111111111112,
+        "correct_px": 2072.7535341682733,
+        "wrong_px": 1282.2539674441618,
+        "traced_px": 88443.9964827751,
+        "total_arc_px": 2752.284882993677
+      },
+      "novel": {
+        "arcs": 6,
+        "claims": 7,
+        "precision": 0.5757318394600073,
+        "coverage": 0.6015136693276469,
+        "departure_rate": 1.4285714285714286,
+        "correct_px": 1740.0184694319796,
+        "wrong_px": 1282.2539674441618,
+        "traced_px": 88136.56502527001,
+        "total_arc_px": 2752.284882993677
+      },
+      "raw": {
+        "arcs": 6,
+        "claims": 7,
+        "precision": 0.5757318394600073,
+        "coverage": 0.6015136693276469,
+        "departure_rate": 1.4285714285714286,
+        "correct_px": 1740.0184694319796,
+        "wrong_px": 1282.2539674441618,
+        "traced_px": 83678.21524445884,
+        "total_arc_px": 2752.284882993677
+      },
+      "neighbors": {
+        "arcs": 6,
+        "claims": 8,
+        "precision": 0.591020243545798,
+        "coverage": 0.6035094356905173,
+        "departure_rate": 1.5,
+        "correct_px": 2089.037805415736,
+        "wrong_px": 1445.5920625607864,
+        "traced_px": 88108.01076812496,
+        "total_arc_px": 2752.284882993677
+      }
+    },
+    "10068": {
+      "paired": {
+        "arcs": 6,
+        "claims": 6,
+        "precision": 0.6971491101066757,
+        "coverage": 0.7451079674917714,
+        "departure_rate": 1.0,
+        "correct_px": 2129.9839815465743,
+        "wrong_px": 925.2935059634513,
+        "traced_px": 82090.52289620739,
+        "total_arc_px": 2796.088577027589
+      },
+      "lower": {
+        "arcs": 6,
+        "claims": 6,
+        "precision": 0.6971491101066757,
+        "coverage": 0.7451079674917714,
+        "departure_rate": 1.0,
+        "correct_px": 2129.9839815465743,
+        "wrong_px": 925.2935059634513,
+        "traced_px": 82258.86878117801,
+        "total_arc_px": 2796.088577027589
+      },
+      "novel": {
+        "arcs": 6,
+        "claims": 6,
+        "precision": 0.6971491101066757,
+        "coverage": 0.7451079674917714,
+        "departure_rate": 1.0,
+        "correct_px": 2129.9839815465743,
+        "wrong_px": 925.2935059634513,
+        "traced_px": 81975.05550595492,
+        "total_arc_px": 2796.088577027589
+      },
+      "raw": {
+        "arcs": 6,
+        "claims": 6,
+        "precision": 0.6971491101066757,
+        "coverage": 0.7451079674917714,
+        "departure_rate": 1.0,
+        "correct_px": 2129.9839815465743,
+        "wrong_px": 925.2935059634513,
+        "traced_px": 78246.94540723803,
+        "total_arc_px": 2796.088577027589
+      },
+      "neighbors": {
+        "arcs": 6,
+        "claims": 7,
+        "precision": 0.7359671325740899,
+        "coverage": 0.7454181538350023,
+        "departure_rate": 0.8571428571428571,
+        "correct_px": 2579.169839771702,
+        "wrong_px": 925.2935059634513,
+        "traced_px": 82022.25146544781,
+        "total_arc_px": 2796.088577027589
+      }
+    },
+    "11532": {
+      "paired": {
+        "arcs": 8,
+        "claims": 10,
+        "precision": 0.6975235536529626,
+        "coverage": 0.6127600078708074,
+        "departure_rate": 0.8,
+        "correct_px": 2273.439825669289,
+        "wrong_px": 985.8620484583749,
+        "traced_px": 94832.48676835337,
+        "total_arc_px": 3611.5532523164275
+      },
+      "lower": {
+        "arcs": 8,
+        "claims": 10,
+        "precision": 0.6975235536529626,
+        "coverage": 0.6127600078708074,
+        "departure_rate": 0.8,
+        "correct_px": 2273.439825669289,
+        "wrong_px": 985.8620484583749,
+        "traced_px": 94906.20167698397,
+        "total_arc_px": 3611.5532523164275
+      },
+      "novel": {
+        "arcs": 8,
+        "claims": 10,
+        "precision": 0.6975235536529626,
+        "coverage": 0.6127600078708074,
+        "departure_rate": 0.8,
+        "correct_px": 2273.439825669289,
+        "wrong_px": 985.8620484583749,
+        "traced_px": 94707.46661224768,
+        "total_arc_px": 3611.5532523164275
+      },
+      "raw": {
+        "arcs": 8,
+        "claims": 10,
+        "precision": 0.6975235536529626,
+        "coverage": 0.6127600078708074,
+        "departure_rate": 0.8,
+        "correct_px": 2273.439825669289,
+        "wrong_px": 985.8620484583749,
+        "traced_px": 92972.95276017369,
+        "total_arc_px": 3611.5532523164275
+      },
+      "neighbors": {
+        "arcs": 8,
+        "claims": 10,
+        "precision": 0.6975235536529626,
+        "coverage": 0.6127600078708074,
+        "departure_rate": 0.8,
+        "correct_px": 2273.439825669289,
+        "wrong_px": 985.8620484583749,
+        "traced_px": 94776.29503937243,
+        "total_arc_px": 3611.5532523164275
+      }
+    },
+    "11980": {
+      "paired": {
+        "arcs": 14,
+        "claims": 20,
+        "precision": 0.6190697203775088,
+        "coverage": 0.6280576234918157,
+        "departure_rate": 0.9,
+        "correct_px": 3682.32047835143,
+        "wrong_px": 2265.8310095067554,
+        "traced_px": 182797.46232107567,
+        "total_arc_px": 5709.267048435324
+      },
+      "lower": {
+        "arcs": 14,
+        "claims": 20,
+        "precision": 0.6149699671843322,
+        "coverage": 0.6314290602160382,
+        "departure_rate": 0.95,
+        "correct_px": 3698.9082220383225,
+        "wrong_px": 2315.8704166225884,
+        "traced_px": 183146.68296959408,
+        "total_arc_px": 5709.267048435324
+      },
+      "novel": {
+        "arcs": 14,
+        "claims": 19,
+        "precision": 0.598099760073781,
+        "coverage": 0.6263484835184275,
+        "departure_rate": 0.9473684210526315,
+        "correct_px": 3677.9376592898457,
+        "wrong_px": 2471.433908483629,
+        "traced_px": 182547.14386435068,
+        "total_arc_px": 5709.267048435324
+      },
+      "raw": {
+        "arcs": 14,
+        "claims": 18,
+        "precision": 0.6187814415601025,
+        "coverage": 0.6052161295482674,
+        "departure_rate": 0.9444444444444444,
+        "correct_px": 3550.6828252939067,
+        "wrong_px": 2187.502884254441,
+        "traced_px": 173414.868258621,
+        "total_arc_px": 5709.267048435324
+      },
+      "neighbors": {
+        "arcs": 14,
+        "claims": 19,
+        "precision": 0.598099760073781,
+        "coverage": 0.6263484835184275,
+        "departure_rate": 0.9473684210526315,
+        "correct_px": 3677.9376592898457,
+        "wrong_px": 2471.433908483629,
+        "traced_px": 182632.91846760624,
+        "total_arc_px": 5709.267048435324
+      }
+    },
+    "12236": {
+      "paired": {
+        "arcs": 9,
+        "claims": 11,
+        "precision": 0.6291497331826535,
+        "coverage": 0.37664551968524934,
+        "departure_rate": 0.5454545454545454,
+        "correct_px": 1438.8026457524893,
+        "wrong_px": 848.0975464705582,
+        "traced_px": 76013.59277464742,
+        "total_arc_px": 3569.691141419028
+      },
+      "lower": {
+        "arcs": 9,
+        "claims": 11,
+        "precision": 0.6297925803603488,
+        "coverage": 0.376970022163719,
+        "departure_rate": 0.5454545454545454,
+        "correct_px": 1442.7737367038067,
+        "wrong_px": 848.0975464705582,
+        "traced_px": 76134.67888754756,
+        "total_arc_px": 3569.691141419028
+      },
+      "novel": {
+        "arcs": 9,
+        "claims": 10,
+        "precision": 0.6202929550209518,
+        "coverage": 0.3724703826358392,
+        "departure_rate": 0.6,
+        "correct_px": 1385.4600282048218,
+        "wrong_px": 848.0975464705582,
+        "traced_px": 75925.11957976862,
+        "total_arc_px": 3569.691141419028
+      },
+      "raw": {
+        "arcs": 9,
+        "claims": 10,
+        "precision": 0.6202929550209518,
+        "coverage": 0.3724703826358392,
+        "departure_rate": 0.6,
+        "correct_px": 1385.4600282048218,
+        "wrong_px": 848.0975464705582,
+        "traced_px": 73246.26849912979,
+        "total_arc_px": 3569.691141419028
+      },
+      "neighbors": {
+        "arcs": 9,
+        "claims": 11,
+        "precision": 0.6684571200719892,
+        "coverage": 0.3729285356472266,
+        "departure_rate": 0.5454545454545454,
+        "correct_px": 1709.9352083112935,
+        "wrong_px": 848.0975464705582,
+        "traced_px": 75907.06070526558,
+        "total_arc_px": 3569.691141419028
+      }
+    }
+  }
+}
