@@ -1,0 +1,168 @@
+{
+  "center": 10604,
+  "mode": "flow_only",
+  "paired_steps": 10,
+  "timing_warmups": 2,
+  "counts": {
+    "sample_count_winding_model_relative_pairs": 2000,
+    "sample_count_winding_model_density_pairs": 2000,
+    "sample_count_tracks_per_step": 750,
+    "sample_count_shell_samples": 384,
+    "sample_count_regularisation_points": 70,
+    "sample_count_minimum_spacing_independent_samples": 31,
+    "sample_count_unattached_pcls_per_step": 1
+  },
+  "stages": 2,
+  "rk4_steps": 3,
+  "flow_resolution": 64,
+  "gap_resolution": 64,
+  "dt_from_step": 8,
+  "terms": [
+    "track_radius",
+    "track_dt",
+    "fiber",
+    "relative",
+    "density",
+    "shell",
+    "regulariser",
+    "minimum",
+    "axis"
+  ],
+  "torch_equal_checks": [
+    "sampled",
+    "metrics",
+    "loss",
+    "params",
+    "grad",
+    "optimizer",
+    "scheduler",
+    "rng"
+  ],
+  "summary": {
+    "process_ms": {
+      "original_median": 392.5054704999997,
+      "screened_median": 226.80982650000027,
+      "median_paired_speedup": 1.7283981654126306,
+      "faster": 8
+    },
+    "wall_ms": {
+      "original_median": 392.8531715000645,
+      "screened_median": 226.9726914992134,
+      "median_paired_speedup": 1.7282513910321204,
+      "faster": 8
+    }
+  },
+  "pairs": [
+    {
+      "step": 2,
+      "first": "original",
+      "track_points": 4752,
+      "original": {
+        "process_ms": 344.7067499999985,
+        "wall_ms": 344.73527499903867
+      },
+      "screened": {
+        "process_ms": 200.551162,
+        "wall_ms": 200.58360299844935
+      }
+    },
+    {
+      "step": 3,
+      "first": "screened",
+      "track_points": 4695,
+      "screened": {
+        "process_ms": 225.1132060000014,
+        "wall_ms": 225.12103999906685
+      },
+      "original": {
+        "process_ms": 479.6111079999985,
+        "wall_ms": 495.65880699992704
+      }
+    },
+    {
+      "step": 4,
+      "first": "original",
+      "track_points": 4614,
+      "original": {
+        "process_ms": 339.65533900000014,
+        "wall_ms": 339.9666050008818
+      },
+      "screened": {
+        "process_ms": 195.42893200000043,
+        "wall_ms": 195.62578499972005
+      }
+    },
+    {
+      "step": 5,
+      "first": "screened",
+      "track_points": 4749,
+      "screened": {
+        "process_ms": 207.94059199999992,
+        "wall_ms": 207.95782200002577
+      },
+      "original": {
+        "process_ms": 391.6556359999994,
+        "wall_ms": 391.752274999817
+      }
+    },
+    {
+      "step": 6,
+      "first": "original",
+      "track_points": 4885,
+      "original": {
+        "process_ms": 561.8793429999993,
+        "wall_ms": 565.2011950005544
+      },
+      "screened": {
+        "process_ms": 228.50644699999913,
+        "wall_ms": 228.82434299935994
+      }
+    },
+    {
+      "step": 7,
+      "first": "screened",
+      "track_points": 4687,
+      "screened": {
+        "process_ms": 247.0930239999998,
+        "wall_ms": 247.53617500027758
+      },
+      "original": {
+        "process_ms": 314.36949999999973,
+        "wall_ms": 315.36953000068024
+      }
+    },
+    {
+      "step": 8,
+      "first": "original",
+      "track_points": 4616,
+      "original": {
+        "process_ms": 444.174361,
+        "wall_ms": 455.0381870012643
+      },
+      "screened": {
+        "process_ms": 316.7329219999999,
+        "wall_ms": 317.04904900107067
+      }
+    },
+    {
+      "step": 9,
+      "first": "screened",
+      "track_points": 4791,
+      "screened": {
+        "process_ms": 333.7249380000014,
+        "wall_ms": 334.21244700002717
+      },
+      "original": {
+        "process_ms": 393.35530500000004,
+        "wall_ms": 393.95406800031196
+      }
+    }
+  ],
+  "protocol_sha256": "a30428d829a4c02d3fd55791b78b049df882e56285c8f02fb159e0c352449f52",
+  "python": "3.12.16",
+  "cpu": "x86_64",
+  "torch": "2.12.1+cpu",
+  "numpy": "2.3.5",
+  "threads": 1,
+  "peak_rss_kib_linux": 1059748
+}

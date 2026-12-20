@@ -1,0 +1,1201 @@
+{
+  "PHerc0846A": {
+    "raw": {
+      "paths": 27304,
+      "claims": 832,
+      "submitted_px": 4727476.196,
+      "correct_px": 131657.261,
+      "wrong_px": 45587.852,
+      "covered_px": 126692.381,
+      "scored_px": 177245.113,
+      "crops_claimed": 497,
+      "crops_gaining": 497,
+      "crops_with_error": 322,
+      "crops": 545,
+      "reference_px": 228461.342
+    },
+    "additions": {
+      "paired": {
+        "paths": 2115,
+        "claims": 43,
+        "submitted_px": 181928.458,
+        "correct_px": 3710.816,
+        "wrong_px": 627.323,
+        "covered_px": 3217.356,
+        "scored_px": 4338.139,
+        "crops_claimed": 39,
+        "crops_gaining": 33,
+        "crops_with_error": 12
+      },
+      "novel": {
+        "paths": 656,
+        "claims": 35,
+        "submitted_px": 175630.29,
+        "correct_px": 6812.267,
+        "wrong_px": 4164.248,
+        "covered_px": 2391.837,
+        "scored_px": 10976.515,
+        "crops_claimed": 35,
+        "crops_gaining": 26,
+        "crops_with_error": 28
+      },
+      "clipped": {
+        "paths": 1014,
+        "claims": 40,
+        "submitted_px": 175645.271,
+        "correct_px": 4646.193,
+        "wrong_px": 2538.185,
+        "covered_px": 4164.011,
+        "scored_px": 7184.378,
+        "crops_claimed": 38,
+        "crops_gaining": 35,
+        "crops_with_error": 25
+      }
+    },
+    "split_additions": {
+      "128": {
+        "paired": {
+          "paths": 2246,
+          "claims": 48,
+          "submitted_px": 181928.458,
+          "correct_px": 3712.344,
+          "wrong_px": 500.019,
+          "covered_px": 3218.365,
+          "scored_px": 4212.363,
+          "crops_claimed": 39,
+          "crops_gaining": 33,
+          "crops_with_error": 11
+        },
+        "novel": {
+          "paths": 1432,
+          "claims": 72,
+          "submitted_px": 175630.29,
+          "correct_px": 7375.487,
+          "wrong_px": 1118.382,
+          "covered_px": 2858.645,
+          "scored_px": 8493.869,
+          "crops_claimed": 35,
+          "crops_gaining": 27,
+          "crops_with_error": 22
+        },
+        "clipped": {
+          "paths": 1486,
+          "claims": 55,
+          "submitted_px": 175645.271,
+          "correct_px": 4530.287,
+          "wrong_px": 1550.23,
+          "covered_px": 4046.737,
+          "scored_px": 6080.516,
+          "crops_claimed": 38,
+          "crops_gaining": 35,
+          "crops_with_error": 23
+        }
+      },
+      "96": {
+        "paired": {
+          "paths": 2453,
+          "claims": 54,
+          "submitted_px": 181928.458,
+          "correct_px": 3723.851,
+          "wrong_px": 412.514,
+          "covered_px": 3257.256,
+          "scored_px": 4136.366,
+          "crops_claimed": 39,
+          "crops_gaining": 33,
+          "crops_with_error": 12
+        },
+        "novel": {
+          "paths": 1877,
+          "claims": 92,
+          "submitted_px": 175630.29,
+          "correct_px": 6947.438,
+          "wrong_px": 1110.725,
+          "covered_px": 2813.224,
+          "scored_px": 8058.163,
+          "crops_claimed": 35,
+          "crops_gaining": 27,
+          "crops_with_error": 26
+        },
+        "clipped": {
+          "paths": 1897,
+          "claims": 62,
+          "submitted_px": 175645.271,
+          "correct_px": 4546.973,
+          "wrong_px": 1038.867,
+          "covered_px": 4059.508,
+          "scored_px": 5585.84,
+          "crops_claimed": 38,
+          "crops_gaining": 35,
+          "crops_with_error": 23
+        }
+      },
+      "64": {
+        "paired": {
+          "paths": 3044,
+          "claims": 68,
+          "submitted_px": 181928.458,
+          "correct_px": 3634.956,
+          "wrong_px": 281.973,
+          "covered_px": 3189.953,
+          "scored_px": 3916.929,
+          "crops_claimed": 39,
+          "crops_gaining": 33,
+          "crops_with_error": 8
+        },
+        "novel": {
+          "paths": 2741,
+          "claims": 116,
+          "submitted_px": 175630.29,
+          "correct_px": 6701.639,
+          "wrong_px": 351.823,
+          "covered_px": 2710.7,
+          "scored_px": 7053.462,
+          "crops_claimed": 35,
+          "crops_gaining": 26,
+          "crops_with_error": 14
+        },
+        "clipped": {
+          "paths": 2762,
+          "claims": 74,
+          "submitted_px": 175645.271,
+          "correct_px": 4163.066,
+          "wrong_px": 415.22,
+          "covered_px": 3763.061,
+          "scored_px": 4578.287,
+          "crops_claimed": 38,
+          "crops_gaining": 35,
+          "crops_with_error": 14
+        }
+      },
+      "48": {
+        "paired": {
+          "paths": 3519,
+          "claims": 78,
+          "submitted_px": 181928.458,
+          "correct_px": 3617.583,
+          "wrong_px": 250.555,
+          "covered_px": 3139.404,
+          "scored_px": 3868.138,
+          "crops_claimed": 39,
+          "crops_gaining": 33,
+          "crops_with_error": 8
+        },
+        "novel": {
+          "paths": 3644,
+          "claims": 141,
+          "submitted_px": 175630.29,
+          "correct_px": 6299.105,
+          "wrong_px": 283.338,
+          "covered_px": 2621.593,
+          "scored_px": 6582.443,
+          "crops_claimed": 35,
+          "crops_gaining": 25,
+          "crops_with_error": 13
+        },
+        "clipped": {
+          "paths": 3594,
+          "claims": 93,
+          "submitted_px": 175645.271,
+          "correct_px": 4061.042,
+          "wrong_px": 320.652,
+          "covered_px": 3628.701,
+          "scored_px": 4381.694,
+          "crops_claimed": 38,
+          "crops_gaining": 35,
+          "crops_with_error": 12
+        }
+      }
+    },
+    "unsplit_by_depth": {
+      "4556": {
+        "crops": 33,
+        "additions": {
+          "paired": {
+            "paths": 130,
+            "claims": 2,
+            "submitted_px": 13302.448,
+            "correct_px": 91.629,
+            "wrong_px": 0.0,
+            "covered_px": 91.558,
+            "scored_px": 91.629,
+            "crops_claimed": 2,
+            "crops_gaining": 2,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 40,
+            "claims": 1,
+            "submitted_px": 12851.898,
+            "correct_px": 67.799,
+            "wrong_px": 243.196,
+            "covered_px": 59.674,
+            "scored_px": 310.995,
+            "crops_claimed": 1,
+            "crops_gaining": 1,
+            "crops_with_error": 1
+          },
+          "clipped": {
+            "paths": 74,
+            "claims": 0,
+            "submitted_px": 12755.242,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          }
+        }
+      },
+      "5260": {
+        "crops": 33,
+        "additions": {
+          "paired": {
+            "paths": 98,
+            "claims": 1,
+            "submitted_px": 8537.256,
+            "correct_px": 169.553,
+            "wrong_px": 113.395,
+            "covered_px": 100.306,
+            "scored_px": 282.948,
+            "crops_claimed": 1,
+            "crops_gaining": 1,
+            "crops_with_error": 1
+          },
+          "novel": {
+            "paths": 27,
+            "claims": 3,
+            "submitted_px": 8129.524,
+            "correct_px": 408.451,
+            "wrong_px": 210.794,
+            "covered_px": 187.422,
+            "scored_px": 619.245,
+            "crops_claimed": 3,
+            "crops_gaining": 2,
+            "crops_with_error": 2
+          },
+          "clipped": {
+            "paths": 63,
+            "claims": 2,
+            "submitted_px": 8057.798,
+            "correct_px": 114.912,
+            "wrong_px": 0.0,
+            "covered_px": 54.715,
+            "scored_px": 114.912,
+            "crops_claimed": 1,
+            "crops_gaining": 1,
+            "crops_with_error": 0
+          }
+        }
+      },
+      "5868": {
+        "crops": 68,
+        "additions": {
+          "paired": {
+            "paths": 302,
+            "claims": 7,
+            "submitted_px": 26286.358,
+            "correct_px": 594.514,
+            "wrong_px": 161.331,
+            "covered_px": 453.051,
+            "scored_px": 755.845,
+            "crops_claimed": 6,
+            "crops_gaining": 4,
+            "crops_with_error": 2
+          },
+          "novel": {
+            "paths": 82,
+            "claims": 8,
+            "submitted_px": 25440.691,
+            "correct_px": 1632.205,
+            "wrong_px": 994.701,
+            "covered_px": 497.669,
+            "scored_px": 2626.906,
+            "crops_claimed": 8,
+            "crops_gaining": 4,
+            "crops_with_error": 7
+          },
+          "clipped": {
+            "paths": 128,
+            "claims": 8,
+            "submitted_px": 25656.175,
+            "correct_px": 1005.068,
+            "wrong_px": 722.818,
+            "covered_px": 975.212,
+            "scored_px": 1727.886,
+            "crops_claimed": 7,
+            "crops_gaining": 7,
+            "crops_with_error": 6
+          }
+        }
+      },
+      "6100": {
+        "crops": 43,
+        "additions": {
+          "paired": {
+            "paths": 235,
+            "claims": 1,
+            "submitted_px": 18729.323,
+            "correct_px": 55.301,
+            "wrong_px": 55.634,
+            "covered_px": 53.597,
+            "scored_px": 110.935,
+            "crops_claimed": 1,
+            "crops_gaining": 1,
+            "crops_with_error": 1
+          },
+          "novel": {
+            "paths": 58,
+            "claims": 2,
+            "submitted_px": 18135.53,
+            "correct_px": 405.22,
+            "wrong_px": 352.569,
+            "covered_px": 45.719,
+            "scored_px": 757.789,
+            "crops_claimed": 2,
+            "crops_gaining": 1,
+            "crops_with_error": 2
+          },
+          "clipped": {
+            "paths": 103,
+            "claims": 2,
+            "submitted_px": 18279.378,
+            "correct_px": 112.77,
+            "wrong_px": 88.828,
+            "covered_px": 97.215,
+            "scored_px": 201.598,
+            "crops_claimed": 2,
+            "crops_gaining": 2,
+            "crops_with_error": 2
+          }
+        }
+      },
+      "6340": {
+        "crops": 30,
+        "additions": {
+          "paired": {
+            "paths": 134,
+            "claims": 3,
+            "submitted_px": 10016.469,
+            "correct_px": 177.143,
+            "wrong_px": 0.0,
+            "covered_px": 122.337,
+            "scored_px": 177.143,
+            "crops_claimed": 3,
+            "crops_gaining": 2,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 34,
+            "claims": 1,
+            "submitted_px": 9751.485,
+            "correct_px": 171.456,
+            "wrong_px": 299.966,
+            "covered_px": 0.0,
+            "scored_px": 471.421,
+            "crops_claimed": 1,
+            "crops_gaining": 0,
+            "crops_with_error": 1
+          },
+          "clipped": {
+            "paths": 49,
+            "claims": 3,
+            "submitted_px": 9685.964,
+            "correct_px": 479.789,
+            "wrong_px": 140.711,
+            "covered_px": 470.892,
+            "scored_px": 620.5,
+            "crops_claimed": 3,
+            "crops_gaining": 3,
+            "crops_with_error": 1
+          }
+        }
+      },
+      "6948": {
+        "crops": 59,
+        "additions": {
+          "paired": {
+            "paths": 223,
+            "claims": 4,
+            "submitted_px": 21650.19,
+            "correct_px": 472.808,
+            "wrong_px": 0.0,
+            "covered_px": 475.47,
+            "scored_px": 472.808,
+            "crops_claimed": 3,
+            "crops_gaining": 3,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 81,
+            "claims": 3,
+            "submitted_px": 20978.832,
+            "correct_px": 819.505,
+            "wrong_px": 667.47,
+            "covered_px": 466.106,
+            "scored_px": 1486.975,
+            "crops_claimed": 3,
+            "crops_gaining": 3,
+            "crops_with_error": 3
+          },
+          "clipped": {
+            "paths": 115,
+            "claims": 5,
+            "submitted_px": 20932.654,
+            "correct_px": 665.789,
+            "wrong_px": 379.446,
+            "covered_px": 639.411,
+            "scored_px": 1045.235,
+            "crops_claimed": 5,
+            "crops_gaining": 5,
+            "crops_with_error": 3
+          }
+        }
+      },
+      "7044": {
+        "crops": 67,
+        "additions": {
+          "paired": {
+            "paths": 280,
+            "claims": 6,
+            "submitted_px": 23732.82,
+            "correct_px": 546.993,
+            "wrong_px": 29.708,
+            "covered_px": 530.349,
+            "scored_px": 576.702,
+            "crops_claimed": 5,
+            "crops_gaining": 5,
+            "crops_with_error": 1
+          },
+          "novel": {
+            "paths": 91,
+            "claims": 4,
+            "submitted_px": 23009.889,
+            "correct_px": 1241.411,
+            "wrong_px": 350.995,
+            "covered_px": 230.594,
+            "scored_px": 1592.406,
+            "crops_claimed": 4,
+            "crops_gaining": 3,
+            "crops_with_error": 4
+          },
+          "clipped": {
+            "paths": 127,
+            "claims": 3,
+            "submitted_px": 22969.212,
+            "correct_px": 267.255,
+            "wrong_px": 319.882,
+            "covered_px": 205.7,
+            "scored_px": 587.137,
+            "crops_claimed": 3,
+            "crops_gaining": 2,
+            "crops_with_error": 2
+          }
+        }
+      },
+      "7156": {
+        "crops": 68,
+        "additions": {
+          "paired": {
+            "paths": 256,
+            "claims": 6,
+            "submitted_px": 21982.724,
+            "correct_px": 419.951,
+            "wrong_px": 70.927,
+            "covered_px": 399.421,
+            "scored_px": 490.878,
+            "crops_claimed": 5,
+            "crops_gaining": 5,
+            "crops_with_error": 2
+          },
+          "novel": {
+            "paths": 82,
+            "claims": 4,
+            "submitted_px": 21261.793,
+            "correct_px": 654.475,
+            "wrong_px": 430.877,
+            "covered_px": 188.22,
+            "scored_px": 1085.352,
+            "crops_claimed": 4,
+            "crops_gaining": 3,
+            "crops_with_error": 3
+          },
+          "clipped": {
+            "paths": 117,
+            "claims": 5,
+            "submitted_px": 21175.603,
+            "correct_px": 506.985,
+            "wrong_px": 151.539,
+            "covered_px": 477.196,
+            "scored_px": 658.524,
+            "crops_claimed": 5,
+            "crops_gaining": 5,
+            "crops_with_error": 4
+          }
+        }
+      },
+      "7212": {
+        "crops": 68,
+        "additions": {
+          "paired": {
+            "paths": 202,
+            "claims": 7,
+            "submitted_px": 19858.01,
+            "correct_px": 781.904,
+            "wrong_px": 142.195,
+            "covered_px": 717.144,
+            "scored_px": 924.099,
+            "crops_claimed": 7,
+            "crops_gaining": 7,
+            "crops_with_error": 2
+          },
+          "novel": {
+            "paths": 85,
+            "claims": 5,
+            "submitted_px": 19042.17,
+            "correct_px": 973.495,
+            "wrong_px": 266.083,
+            "covered_px": 559.12,
+            "scored_px": 1239.578,
+            "crops_claimed": 5,
+            "crops_gaining": 5,
+            "crops_with_error": 3
+          },
+          "clipped": {
+            "paths": 118,
+            "claims": 7,
+            "submitted_px": 19103.592,
+            "correct_px": 1125.436,
+            "wrong_px": 320.995,
+            "covered_px": 1068.704,
+            "scored_px": 1446.431,
+            "crops_claimed": 7,
+            "crops_gaining": 7,
+            "crops_with_error": 3
+          }
+        }
+      },
+      "8172": {
+        "crops": 45,
+        "additions": {
+          "paired": {
+            "paths": 163,
+            "claims": 4,
+            "submitted_px": 11859.162,
+            "correct_px": 244.716,
+            "wrong_px": 26.365,
+            "covered_px": 168.907,
+            "scored_px": 271.081,
+            "crops_claimed": 4,
+            "crops_gaining": 2,
+            "crops_with_error": 2
+          },
+          "novel": {
+            "paths": 44,
+            "claims": 2,
+            "submitted_px": 11300.186,
+            "correct_px": 247.054,
+            "wrong_px": 321.113,
+            "covered_px": 143.699,
+            "scored_px": 568.167,
+            "crops_claimed": 2,
+            "crops_gaining": 2,
+            "crops_with_error": 1
+          },
+          "clipped": {
+            "paths": 72,
+            "claims": 5,
+            "submitted_px": 11399.538,
+            "correct_px": 368.191,
+            "wrong_px": 413.966,
+            "covered_px": 174.965,
+            "scored_px": 782.156,
+            "crops_claimed": 5,
+            "crops_gaining": 3,
+            "crops_with_error": 4
+          }
+        }
+      },
+      "8852": {
+        "crops": 31,
+        "additions": {
+          "paired": {
+            "paths": 92,
+            "claims": 2,
+            "submitted_px": 5973.699,
+            "correct_px": 156.305,
+            "wrong_px": 27.768,
+            "covered_px": 105.215,
+            "scored_px": 184.073,
+            "crops_claimed": 2,
+            "crops_gaining": 1,
+            "crops_with_error": 1
+          },
+          "novel": {
+            "paths": 32,
+            "claims": 2,
+            "submitted_px": 5728.291,
+            "correct_px": 191.196,
+            "wrong_px": 26.485,
+            "covered_px": 13.615,
+            "scored_px": 217.681,
+            "crops_claimed": 2,
+            "crops_gaining": 2,
+            "crops_with_error": 1
+          },
+          "clipped": {
+            "paths": 48,
+            "claims": 0,
+            "submitted_px": 5630.114,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          }
+        }
+      }
+    }
+  },
+  "PHerc0841": {
+    "raw": {
+      "paths": 4121,
+      "claims": 98,
+      "submitted_px": 941092.903,
+      "correct_px": 23241.38,
+      "wrong_px": 11560.491,
+      "covered_px": 22453.993,
+      "scored_px": 34801.871,
+      "crops_claimed": 74,
+      "crops_gaining": 74,
+      "crops_with_error": 54,
+      "crops": 80,
+      "reference_px": 34457.176
+    },
+    "additions": {
+      "paired": {
+        "paths": 462,
+        "claims": 9,
+        "submitted_px": 44494.514,
+        "correct_px": 1235.643,
+        "wrong_px": 78.328,
+        "covered_px": 724.173,
+        "scored_px": 1313.971,
+        "crops_claimed": 9,
+        "crops_gaining": 8,
+        "crops_with_error": 1
+      },
+      "novel": {
+        "paths": 116,
+        "claims": 1,
+        "submitted_px": 43400.357,
+        "correct_px": 127.255,
+        "wrong_px": 283.931,
+        "covered_px": 120.65,
+        "scored_px": 411.186,
+        "crops_claimed": 1,
+        "crops_gaining": 1,
+        "crops_with_error": 1
+      },
+      "clipped": {
+        "paths": 189,
+        "claims": 7,
+        "submitted_px": 43381.476,
+        "correct_px": 1176.479,
+        "wrong_px": 672.617,
+        "covered_px": 1061.516,
+        "scored_px": 1849.097,
+        "crops_claimed": 7,
+        "crops_gaining": 7,
+        "crops_with_error": 5
+      }
+    },
+    "split_additions": {
+      "128": {
+        "paired": {
+          "paths": 509,
+          "claims": 12,
+          "submitted_px": 44494.514,
+          "correct_px": 1235.643,
+          "wrong_px": 78.328,
+          "covered_px": 724.173,
+          "scored_px": 1313.971,
+          "crops_claimed": 9,
+          "crops_gaining": 8,
+          "crops_with_error": 1
+        },
+        "novel": {
+          "paths": 343,
+          "claims": 4,
+          "submitted_px": 43400.357,
+          "correct_px": 323.789,
+          "wrong_px": 87.397,
+          "covered_px": 120.65,
+          "scored_px": 411.186,
+          "crops_claimed": 1,
+          "crops_gaining": 1,
+          "crops_with_error": 1
+        },
+        "clipped": {
+          "paths": 345,
+          "claims": 12,
+          "submitted_px": 43381.476,
+          "correct_px": 1160.823,
+          "wrong_px": 323.966,
+          "covered_px": 1056.066,
+          "scored_px": 1484.788,
+          "crops_claimed": 7,
+          "crops_gaining": 7,
+          "crops_with_error": 4
+        }
+      },
+      "96": {
+        "paired": {
+          "paths": 578,
+          "claims": 16,
+          "submitted_px": 44494.514,
+          "correct_px": 1212.693,
+          "wrong_px": 78.328,
+          "covered_px": 724.173,
+          "scored_px": 1291.021,
+          "crops_claimed": 9,
+          "crops_gaining": 8,
+          "crops_with_error": 1
+        },
+        "novel": {
+          "paths": 456,
+          "claims": 5,
+          "submitted_px": 43400.357,
+          "correct_px": 323.789,
+          "wrong_px": 87.397,
+          "covered_px": 120.65,
+          "scored_px": 411.186,
+          "crops_claimed": 1,
+          "crops_gaining": 1,
+          "crops_with_error": 1
+        },
+        "clipped": {
+          "paths": 470,
+          "claims": 15,
+          "submitted_px": 43381.476,
+          "correct_px": 1160.337,
+          "wrong_px": 138.426,
+          "covered_px": 1047.394,
+          "scored_px": 1298.764,
+          "crops_claimed": 7,
+          "crops_gaining": 7,
+          "crops_with_error": 4
+        }
+      },
+      "64": {
+        "paired": {
+          "paths": 734,
+          "claims": 21,
+          "submitted_px": 44494.514,
+          "correct_px": 1235.643,
+          "wrong_px": 21.447,
+          "covered_px": 724.173,
+          "scored_px": 1257.09,
+          "crops_claimed": 9,
+          "crops_gaining": 8,
+          "crops_with_error": 1
+        },
+        "novel": {
+          "paths": 681,
+          "claims": 7,
+          "submitted_px": 43400.357,
+          "correct_px": 380.215,
+          "wrong_px": 30.971,
+          "covered_px": 125.284,
+          "scored_px": 411.186,
+          "crops_claimed": 1,
+          "crops_gaining": 1,
+          "crops_with_error": 1
+        },
+        "clipped": {
+          "paths": 682,
+          "claims": 19,
+          "submitted_px": 43381.476,
+          "correct_px": 1102.881,
+          "wrong_px": 94.627,
+          "covered_px": 1002.852,
+          "scored_px": 1197.509,
+          "crops_claimed": 7,
+          "crops_gaining": 7,
+          "crops_with_error": 3
+        }
+      },
+      "48": {
+        "paired": {
+          "paths": 888,
+          "claims": 23,
+          "submitted_px": 44494.514,
+          "correct_px": 1044.057,
+          "wrong_px": 21.447,
+          "covered_px": 618.842,
+          "scored_px": 1065.504,
+          "crops_claimed": 9,
+          "crops_gaining": 8,
+          "crops_with_error": 1
+        },
+        "novel": {
+          "paths": 904,
+          "claims": 9,
+          "submitted_px": 43400.357,
+          "correct_px": 360.902,
+          "wrong_px": 40.627,
+          "covered_px": 115.75,
+          "scored_px": 401.529,
+          "crops_claimed": 1,
+          "crops_gaining": 1,
+          "crops_with_error": 1
+        },
+        "clipped": {
+          "paths": 891,
+          "claims": 24,
+          "submitted_px": 43381.476,
+          "correct_px": 1097.225,
+          "wrong_px": 34.485,
+          "covered_px": 996.982,
+          "scored_px": 1131.71,
+          "crops_claimed": 7,
+          "crops_gaining": 7,
+          "crops_with_error": 3
+        }
+      }
+    },
+    "unsplit_by_depth": {
+      "4788": {
+        "crops": 4,
+        "additions": {
+          "paired": {
+            "paths": 13,
+            "claims": 0,
+            "submitted_px": 1279.917,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 5,
+            "claims": 0,
+            "submitted_px": 1252.396,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "clipped": {
+            "paths": 6,
+            "claims": 0,
+            "submitted_px": 1181.283,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          }
+        }
+      },
+      "5900": {
+        "crops": 26,
+        "additions": {
+          "paired": {
+            "paths": 140,
+            "claims": 3,
+            "submitted_px": 14204.817,
+            "correct_px": 644.325,
+            "wrong_px": 0.0,
+            "covered_px": 381.892,
+            "scored_px": 644.325,
+            "crops_claimed": 3,
+            "crops_gaining": 3,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 41,
+            "claims": 0,
+            "submitted_px": 13921.267,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "clipped": {
+            "paths": 53,
+            "claims": 3,
+            "submitted_px": 13841.929,
+            "correct_px": 880.171,
+            "wrong_px": 181.882,
+            "covered_px": 834.849,
+            "scored_px": 1062.053,
+            "crops_claimed": 3,
+            "crops_gaining": 3,
+            "crops_with_error": 1
+          }
+        }
+      },
+      "7444": {
+        "crops": 7,
+        "additions": {
+          "paired": {
+            "paths": 75,
+            "claims": 1,
+            "submitted_px": 6611.764,
+            "correct_px": 88.903,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 88.903,
+            "crops_claimed": 1,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 12,
+            "claims": 0,
+            "submitted_px": 6494.594,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "clipped": {
+            "paths": 31,
+            "claims": 2,
+            "submitted_px": 6559.172,
+            "correct_px": 83.113,
+            "wrong_px": 285.681,
+            "covered_px": 29.031,
+            "scored_px": 368.794,
+            "crops_claimed": 2,
+            "crops_gaining": 2,
+            "crops_with_error": 2
+          }
+        }
+      },
+      "9812": {
+        "crops": 6,
+        "additions": {
+          "paired": {
+            "paths": 41,
+            "claims": 2,
+            "submitted_px": 4544.986,
+            "correct_px": 317.434,
+            "wrong_px": 0.0,
+            "covered_px": 196.969,
+            "scored_px": 317.434,
+            "crops_claimed": 2,
+            "crops_gaining": 2,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 10,
+            "claims": 0,
+            "submitted_px": 4458.35,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "clipped": {
+            "paths": 20,
+            "claims": 1,
+            "submitted_px": 4459.095,
+            "correct_px": 171.882,
+            "wrong_px": 95.799,
+            "covered_px": 157.949,
+            "scored_px": 267.681,
+            "crops_claimed": 1,
+            "crops_gaining": 1,
+            "crops_with_error": 1
+          }
+        }
+      },
+      "10068": {
+        "crops": 6,
+        "additions": {
+          "paired": {
+            "paths": 38,
+            "claims": 0,
+            "submitted_px": 3843.577,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 7,
+            "claims": 0,
+            "submitted_px": 3728.11,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "clipped": {
+            "paths": 16,
+            "claims": 0,
+            "submitted_px": 3796.581,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          }
+        }
+      },
+      "11532": {
+        "crops": 8,
+        "additions": {
+          "paired": {
+            "paths": 33,
+            "claims": 0,
+            "submitted_px": 1859.534,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 8,
+            "claims": 0,
+            "submitted_px": 1734.514,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "clipped": {
+            "paths": 9,
+            "claims": 0,
+            "submitted_px": 1705.141,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          }
+        }
+      },
+      "11980": {
+        "crops": 14,
+        "additions": {
+          "paired": {
+            "paths": 85,
+            "claims": 2,
+            "submitted_px": 9382.594,
+            "correct_px": 131.638,
+            "wrong_px": 78.328,
+            "covered_px": 130.408,
+            "scored_px": 209.966,
+            "crops_claimed": 2,
+            "crops_gaining": 2,
+            "crops_with_error": 1
+          },
+          "novel": {
+            "paths": 22,
+            "claims": 1,
+            "submitted_px": 9132.276,
+            "correct_px": 127.255,
+            "wrong_px": 283.931,
+            "covered_px": 120.65,
+            "scored_px": 411.186,
+            "crops_claimed": 1,
+            "crops_gaining": 1,
+            "crops_with_error": 1
+          },
+          "clipped": {
+            "paths": 40,
+            "claims": 1,
+            "submitted_px": 9155.403,
+            "correct_px": 41.314,
+            "wrong_px": 109.255,
+            "covered_px": 39.688,
+            "scored_px": 150.569,
+            "crops_claimed": 1,
+            "crops_gaining": 1,
+            "crops_with_error": 1
+          }
+        }
+      },
+      "12236": {
+        "crops": 9,
+        "additions": {
+          "paired": {
+            "paths": 37,
+            "claims": 1,
+            "submitted_px": 2767.324,
+            "correct_px": 53.343,
+            "wrong_px": 0.0,
+            "covered_px": 14.904,
+            "scored_px": 53.343,
+            "crops_claimed": 1,
+            "crops_gaining": 1,
+            "crops_with_error": 0
+          },
+          "novel": {
+            "paths": 11,
+            "claims": 0,
+            "submitted_px": 2678.851,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          },
+          "clipped": {
+            "paths": 14,
+            "claims": 0,
+            "submitted_px": 2682.871,
+            "correct_px": 0.0,
+            "wrong_px": 0.0,
+            "covered_px": 0.0,
+            "scored_px": 0.0,
+            "crops_claimed": 0,
+            "crops_gaining": 0,
+            "crops_with_error": 0
+          }
+        }
+      }
+    }
+  }
+}

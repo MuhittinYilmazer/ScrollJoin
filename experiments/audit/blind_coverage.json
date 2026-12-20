@@ -1,0 +1,48 @@
+{
+  "Paris4": {
+    "depths": 25,
+    "sampled": 12800,
+    "sampled_evaluable": 215,
+    "eligible": 3046,
+    "all_tips": 225872,
+    "learned": {
+      "slots": 286,
+      "overlap_probes": 883,
+      "total_probes": 18590,
+      "evaluable": 17,
+      "hits": 16,
+      "length": 15688.017
+    },
+    "coverage": {
+      "slots": 286,
+      "overlap_probes": 24,
+      "total_probes": 18590,
+      "evaluable": 16,
+      "hits": 15,
+      "length": 15360.0
+    }
+  },
+  "PHerc0139": {
+    "depths": 17,
+    "sampled": 8704,
+    "sampled_evaluable": 178,
+    "eligible": 703,
+    "all_tips": 54206,
+    "learned": {
+      "slots": 204,
+      "overlap_probes": 1468,
+      "total_probes": 13260,
+      "evaluable": 18,
+      "hits": 15,
+      "length": 10669.225
+    },
+    "coverage": {
+      "slots": 204,
+      "overlap_probes": 33,
+      "total_probes": 13260,
+      "evaluable": 13,
+      "hits": 9,
+      "length": 9216.0
+    }
+  }
+}

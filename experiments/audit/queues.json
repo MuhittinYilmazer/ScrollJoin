@@ -1,0 +1,142 @@
+{
+  "Paris4": {
+    "depths": 25,
+    "all_tips": 225872,
+    "eligible": 3046,
+    "depths_with_budget": 19,
+    "early": {
+      "learned_fill": 106,
+      "discounted_fill": 106,
+      "learned": {
+        "slots": 107,
+        "passing": 88,
+        "usable": 68,
+        "hits": 95,
+        "length": 67836.25
+      },
+      "discounted": {
+        "slots": 107,
+        "passing": 96,
+        "usable": 81,
+        "hits": 93,
+        "length": 95232.0
+      },
+      "filtered_learned": {
+        "slots": 106,
+        "passing": 106,
+        "usable": 106,
+        "hits": 94,
+        "length": 79492.342
+      },
+      "filtered_discounted": {
+        "slots": 106,
+        "passing": 106,
+        "usable": 106,
+        "hits": 91,
+        "length": 93184.0
+      }
+    },
+    "full": {
+      "learned_fill": 309,
+      "discounted_fill": 309,
+      "learned": {
+        "slots": 405,
+        "passing": 303,
+        "usable": 225,
+        "hits": 354,
+        "length": 201054.076
+      },
+      "discounted": {
+        "slots": 405,
+        "passing": 254,
+        "usable": 215,
+        "hits": 286,
+        "length": 278904.949
+      },
+      "filtered_learned": {
+        "slots": 309,
+        "passing": 309,
+        "usable": 309,
+        "hits": 235,
+        "length": 177691.087
+      },
+      "filtered_discounted": {
+        "slots": 309,
+        "passing": 309,
+        "usable": 309,
+        "hits": 231,
+        "length": 181316.272
+      }
+    }
+  },
+  "PHerc0139": {
+    "depths": 17,
+    "all_tips": 54206,
+    "eligible": 703,
+    "depths_with_budget": 7,
+    "early": {
+      "learned_fill": 39,
+      "discounted_fill": 39,
+      "learned": {
+        "slots": 40,
+        "passing": 35,
+        "usable": 31,
+        "hits": 31,
+        "length": 16914.542
+      },
+      "discounted": {
+        "slots": 40,
+        "passing": 28,
+        "usable": 25,
+        "hits": 25,
+        "length": 25537.969
+      },
+      "filtered_learned": {
+        "slots": 39,
+        "passing": 39,
+        "usable": 39,
+        "hits": 27,
+        "length": 13055.944
+      },
+      "filtered_discounted": {
+        "slots": 39,
+        "passing": 39,
+        "usable": 39,
+        "hits": 21,
+        "length": 17832.914
+      }
+    },
+    "full": {
+      "learned_fill": 75,
+      "discounted_fill": 77,
+      "learned": {
+        "slots": 144,
+        "passing": 119,
+        "usable": 87,
+        "hits": 99,
+        "length": 37679.547
+      },
+      "discounted": {
+        "slots": 144,
+        "passing": 51,
+        "usable": 46,
+        "hits": 54,
+        "length": 49703.392
+      },
+      "filtered_learned": {
+        "slots": 75,
+        "passing": 75,
+        "usable": 75,
+        "hits": 47,
+        "length": 25057.594
+      },
+      "filtered_discounted": {
+        "slots": 75,
+        "passing": 75,
+        "usable": 75,
+        "hits": 45,
+        "length": 25186.539
+      }
+    }
+  }
+}

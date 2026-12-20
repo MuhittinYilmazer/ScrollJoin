@@ -1,0 +1,9 @@
+# CPU winding experiment
+
+Fixed before measuring times, using Villa `728f25be9a086c530cfaed82836b3da0036dc1db` on the existing Paris 4 inputs. This is an exploratory engineering test. The narrow windows and earlier sampled-pair counts are known.
+
+The primary test uses Villa's default Z range [4000, 17000), its full 720-bin polar map with 160-voxel margins, all seven neural ray shards, 4,096 draws per component, two flow stages and three RK4 steps. Flow and gap resolution are both 128 voxels to bound host memory. Use one CPU thread, deterministic nonzero model state, two warm-up batches per variant and eight measured pairs, seeds 6000 through 6007, alternating which arm runs first. Reuse the same model weights and reset the random stream for each arm. Measure the two official weighted losses together including drawing, transform, backward and application of accumulated flow gradients. Exclude setup, resets, parity checks and optimizer updates.
+
+Pass if median paired process-time speedup is at least 1.10, median paired wall-time speedup exceeds 1.00, and at least six of eight wall-time pairs improve. Require the same ending random states, identical draw order and masks, finite losses and gradients, and FP32 agreement for both losses, metrics and each parameter gradient using absolute tolerance 1e-5 and relative tolerance 1e-5. Report any departures from bitwise equality. Never infer exact long-run training trajectories from tolerance tests. Logging and diagnostic sample collection must preserve their original semantics. Run the original implementation on non-CPU devices.
+
+Report the default 128,000 + 128,000 draw counts for static mask survival separately. Additional timings at the existing 40-voxel windows centered on 10340 and 10604 and a multi-loss optimizer-step check are secondary. No production-scale training, CUDA or reconstruction-quality claim follows from these tests.

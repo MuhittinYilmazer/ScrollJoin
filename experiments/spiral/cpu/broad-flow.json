@@ -1,0 +1,189 @@
+{
+  "case": "broad",
+  "z_range": [
+    4000,
+    17000
+  ],
+  "model_state": "initialization plus iid N(0, 1e-4 std) perturbation",
+  "stages": 2,
+  "steps": 3,
+  "flow_resolution": 128,
+  "gap_resolution": 128,
+  "shell": {
+    "mesh_z_range": [
+      563.498779296875,
+      17880.6328125
+    ],
+    "valid_vertices": 468046,
+    "map_z_range_inclusive": [
+      3840,
+      17160
+    ],
+    "theta_bins": 720,
+    "map_rows": 13321,
+    "map_rows_passing_some_angle": 8657
+  },
+  "mask_audit": {
+    "eligible_rays": 1115982,
+    "relative": {
+      "count": 128000,
+      "in_z": 127512,
+      "in_z_and_confident": 24796,
+      "inside": 24796,
+      "eligible": 24796
+    },
+    "adjacent": {
+      "count": 128000,
+      "in_z": 127692,
+      "in_z_and_confident": 29349,
+      "inside": 29349,
+      "eligible": 29349
+    }
+  },
+  "draws_per_component": 4096,
+  "max_abs_diff": {
+    "loss": {
+      "dense_spacing_winding_model_relative": 0.0,
+      "dense_spacing_winding_model_density": 0.0
+    },
+    "grad": {
+      "dr_per_winding_logit": 0.0,
+      "linear_logits": 0.0,
+      "flow_field.flows.0": 0.0,
+      "flow_field.flows.1": 0.0,
+      "gap_expander_params.logits": 0.0
+    },
+    "metrics": {
+      "dense_spacing_winding_model_relative_valid_fraction": 0.0,
+      "dense_spacing_winding_model_relative_residual_abs_mean": 0.0,
+      "dense_spacing_winding_model_relative_residual_abs_p50": 0.0,
+      "dense_spacing_winding_model_relative_residual_abs_p95": 0.0,
+      "dense_spacing_winding_model_density_valid_fraction": 0.0,
+      "dense_spacing_winding_model_density_residual_abs_mean": 0.0,
+      "dense_spacing_winding_model_density_residual_abs_p50": 0.0,
+      "dense_spacing_winding_model_density_residual_abs_p95": 0.0
+    }
+  },
+  "equal_draws_masks_rng": true,
+  "summary": {
+    "process_ms": {
+      "original_median": 541.0020639999998,
+      "screened_median": 207.1935120000008,
+      "median_paired_speedup": 2.3174322047106237,
+      "faster": 8
+    },
+    "wall_ms": {
+      "original_median": 541.4102499989895,
+      "screened_median": 207.25947199935035,
+      "median_paired_speedup": 2.3227900401012223,
+      "faster": 8
+    }
+  },
+  "pairs": [
+    {
+      "seed": 6000,
+      "first": "original",
+      "original": {
+        "process_ms": 628.807285999999,
+        "wall_ms": 628.8343050000549
+      },
+      "screened": {
+        "process_ms": 327.673386999999,
+        "wall_ms": 327.68134199977794
+      }
+    },
+    {
+      "seed": 6001,
+      "first": "screened",
+      "screened": {
+        "process_ms": 254.60933100000105,
+        "wall_ms": 254.63193299947307
+      },
+      "original": {
+        "process_ms": 559.482771999999,
+        "wall_ms": 559.4928929986054
+      }
+    },
+    {
+      "seed": 6002,
+      "first": "original",
+      "original": {
+        "process_ms": 495.93564699999956,
+        "wall_ms": 496.0042439997778
+      },
+      "screened": {
+        "process_ms": 299.34337399999936,
+        "wall_ms": 299.37901599987526
+      }
+    },
+    {
+      "seed": 6003,
+      "first": "screened",
+      "screened": {
+        "process_ms": 205.3214400000005,
+        "wall_ms": 205.33895699918503
+      },
+      "original": {
+        "process_ms": 562.0433760000001,
+        "wall_ms": 562.0807109989983
+      }
+    },
+    {
+      "seed": 6004,
+      "first": "original",
+      "original": {
+        "process_ms": 522.5213560000004,
+        "wall_ms": 523.3276069993735
+      },
+      "screened": {
+        "process_ms": 209.06558400000108,
+        "wall_ms": 209.17998699951568
+      }
+    },
+    {
+      "seed": 6005,
+      "first": "screened",
+      "screened": {
+        "process_ms": 180.37668899999915,
+        "wall_ms": 180.39578500065545
+      },
+      "original": {
+        "process_ms": 423.36284000000114,
+        "wall_ms": 424.4278629994369
+      }
+    },
+    {
+      "seed": 6006,
+      "first": "original",
+      "original": {
+        "process_ms": 445.5123490000012,
+        "wall_ms": 446.52918099927774
+      },
+      "screened": {
+        "process_ms": 194.73732400000011,
+        "wall_ms": 194.75101900025038
+      }
+    },
+    {
+      "seed": 6007,
+      "first": "screened",
+      "screened": {
+        "process_ms": 186.3234939999998,
+        "wall_ms": 186.3484530003916
+      },
+      "original": {
+        "process_ms": 623.208110000002,
+        "wall_ms": 623.7761360007426
+      }
+    }
+  ],
+  "primary_gate": null,
+  "mode": "flow_only",
+  "protocol_sha256": "a30428d829a4c02d3fd55791b78b049df882e56285c8f02fb159e0c352449f52",
+  "python": "3.12.16",
+  "cpu": "x86_64",
+  "torch": "2.12.1+cpu",
+  "numpy": "2.3.5",
+  "threads": 1,
+  "peak_rss_kib_linux": 1299296
+}
