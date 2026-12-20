@@ -1,28 +1,33 @@
 # ScrollJoin
 
-**Find the next piece of a papyrus sheet worth checking.** ScrollJoin 0.5 reads Vesuvius XY traces, suggests continuations and shows the evidence on five slices. It runs on CPU. A reviewer can check the original CT and export observed samples to VC point-collection JSON. Inferred gaps stay out of the export.
+**CPU tools for Vesuvius spiral fitting and surface reconstruction.** We tested where ScrollJoin can save work for someone already using [Villa](https://github.com/ScrollPrize/villa). We found three narrow uses. We have no evidence yet of additional readable text or saved human review time.
+
+| Task | Tested change | Limits |
+| --- | --- | --- |
+| [Train a spiral on CPU](experiments/spiral/cpu/) | Skip the flow calculation for pairs the existing loss discards. Two reduced Paris 4 runs were 1.50× and 1.73× faster per optimizer step. | All 20 paired updates matched exactly. Two short windows, one CPU thread, no GPU timing. |
+| [Inspect a published PHerc0332 fit](experiments/fr20/) | A C++ CPU kernel made complete point transforms 5.58–6.33× faster for 32,768 samples. | Two specific FR20 models. Use PyTorch for exact scoring. |
+| [Fill only holes meeting a chosen edge limit](experiments/holes/) | Skip infeasible Ceres solves before interpolation. The 1.5-pitch experiment retained identical output to solving everything then applying the same rule. | This is an optional rejection policy. It leaves gaps and cannot identify the correct sheet. |
+
+We stopped recommending automatic trace insertion. Simple repeated traces beat Flow on both surface measures in the [controlled comparison](experiments/spiral/README.md). A [reversible radial correction](experiments/radial/) improved some local diagnostics but **hurt both published PHerc0332 fits**. See [the transfer results](experiments/fr20/README.md#a-failed-transfer). The [sparse mesh interpolator](experiments/holes/recovery.md) also failed a real-hole quality check.
+
+## Review an XY trace
+
+ScrollJoin 0.5 proposes continuations on five sections. A reviewer can check the original CT and export observed samples to VC point-collection JSON. Inferred gaps stay out of that export.
 
 [Download the synthetic demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) · [Inspect a scan](docs/review.md) · [Recreate four CT comparisons](experiments/windcon/README.md#see-the-same-region-side-by-side) · [Check a link across a gap](docs/links.md) · [Compare with Windcon](experiments/windcon/README.md) · [Spiral experiment](experiments/spiral/README.md)
 
 ## What changes for a reviewer?
 
-Opposite ends of a broken machine trace can lead back over the same sheet. For exploration, try **`--rank coverage`**. It discounts proposed paths near those already selected. Use the default order when each wrong proposal is expensive. The viewer marks changes of source row and shared coordinates in pink.
+The optional `--rank coverage` order discounts paths close to earlier selections. It substantially reduced spatial overlap. **Which queue yields more usable surface remains unknown.** Of 490 real queue entries in each order, only 35 in the learned order and 29 in the discounted order had enough reference data to evaluate. The subsets differ.
 
-We measured how much **distinct reference length** a fixed number of proposals could cover on 42 additional sections. Credit requires agreement with the assigned branch and endpoint over a 1,024-voxel walk. Overlaps count once per reference curve per section. Both orders use the same Flow paths. The comparison order is the learned score alone.
-
-| First quarter of slots | Slots | Strict hits before → after | Distinct length in voxels | Gain |
-| --- | ---: | ---: | ---: | ---: |
-| Paris 4 | 107 | 95 → 93 | 67,836 → 95,232 | **40.4%** |
-| PHerc0139 | 40 | 31 → 25 | 16,915 → 25,538 | **51.0%** |
-
-The tradeoff grows with the budget. Over all 144 PHerc0139 slots the hit count falls from 99 to 54, despite a 31.9% increase in distinct length. Only four of 17 depths gain length there. References define which tips can be scored. On real queues without that preselection we measured a drop in overlap only. Human time, recovered area and transcription remain unmeasured. [Protocol, all budgets and reproduction](docs/diversity.md)
+Earlier gains of 38.7% and 31.9% in full-budget distinct length used reference-selected endpoints before review filters. After the filters, still restricted to endpoints with references, the full-budget changes were **+2.0%** on Paris 4 and **+0.5%** on PHerc0139. Strict hits fell from 235 to 231 and 47 to 45. The filtered queues had fewer slots. Early-budget gains were larger but also exchanged hits for length. [Original study](docs/diversity.md) · [Recomputed budgets and actual queues](experiments/audit/)
 
 ## What changes for a reconstruction?
 
 | Question | Finding |
 | --- | --- |
 | Can neighboring planes complement a CT tracer? | On 28 public Paris 4 arcs, adding paired neighbors to machine tracks plus Windcon lifted coverage from 78.46% to 81.50%. This exploratory arm proposed 10% more length. [Same scorer, controls and ATLAS transfer](experiments/windcon/README.md) |
-| Does the neighbor selection transfer? | On 80 PHerc0841 intersections, paired traces added 724 covered pixels and 78 scored wrong pixels. A length-limited alternative added 121 and 284. The entire difference in errors came from one depth. [Fixed repeat](experiments/windcon/README.md#fixed-repeat-on-pherc0841) |
+| Does the neighbor selection transfer? | On PHerc0841 only 3% of the paired additions received a score. A simple clipped control added more covered length with more errors. Splitting paths without changing any edges also moved error totals. [Sensitivity and coverage](experiments/audit/) |
 | Should automatic proposals enter a spiral fit? | We advise against routine insertion. In 40 reduced villa fits with fibers and neural winding predictions, much of the human-point gain also appeared with repeated existing traces. Flow lost on both surface diagnostics against that control. [All seeds and code](experiments/spiral/README.md) |
 | Does progress correction apply outside ScrollJoin? | In Villa-style interpolation with ideal anchors at actual crossing candidates, median worst error fell from 1.185 to 0.282 voxels on Paris 4. Simple projection reached 0.385. [Track geometry and limits](docs/stations.md) |
 | Why did PHerc0139 lose a match in 0.4? | The original slots already covered many easy cases. Changing paths added one hit on those slots. Changing the order lost two. [Additional sections and threshold sensitivity](docs/transfer_audit.md) |

@@ -9,7 +9,6 @@ from pathlib import Path
 
 import numpy as np
 
-
 _HERE = Path(__file__).resolve().parent
 _LIB = _HERE / "libvilla_inpaint.so"
 _native = None
@@ -21,6 +20,9 @@ def _load_native():
         if not _LIB.exists():
             subprocess.run(["sh", str(_HERE / "build_native.sh")], check=True)
         _native = ctypes.CDLL(str(_LIB))
+        _native.scrolljoin_cpu_setup.argtypes = []
+        _native.scrolljoin_cpu_setup.restype = ctypes.c_int
+        _native.previous_threads = _native.scrolljoin_cpu_setup()
         _native.villa_inpaint_xyz.argtypes = [
             # XYZ, mask, dimensions and an optional iteration limit.
             ctypes.POINTER(ctypes.c_float),
@@ -72,30 +74,42 @@ run.last_runtime_seconds = 0.0
 run.last_filled_cells = 0
 
 
-
 def biharmonic(xyz):
-    x = np.array(xyz, dtype='f4', order='C',copy=True)
-    if x.ndim!=3 or x.shape[2]!=3:
+    x = np.array(xyz, dtype="f4", order="C", copy=True)
+    if x.ndim != 3 or x.shape[2] != 3:
         raise ValueError("Expect H x W x 3 float XYZ")
-    func=_load_native().scrolljoin_biharmonic
-    func.argtypes=[ctypes.POINTER(ctypes.c_float),ctypes.c_int,ctypes.c_int]
-    func.restype=ctypes.c_int
-    n=func(x.ctypes.data_as(ctypes.POINTER(ctypes.c_float)),*x.shape[:2])
-    if n<0:
+    func = _load_native().scrolljoin_biharmonic
+    func.argtypes = [ctypes.POINTER(ctypes.c_float), ctypes.c_int, ctypes.c_int]
+    func.restype = ctypes.c_int
+    n = func(x.ctypes.data_as(ctypes.POINTER(ctypes.c_float)), *x.shape[:2])
+    if n < 0:
         raise ValueError("Invalid or underconstrained mesh")
-    return x,n
+    return x, n
 
 
-def screened(xyz, limit):
+def screened(xyz, limit, steps=2000):
     """Skip only certified components. Caller must still check solved components."""
-    x = np.array(xyz, dtype='f4', order='C',copy=True)
-    if x.ndim!=3 or x.shape[2]!=3 or not np.isfinite(limit) or limit<=0:
+    x = np.array(xyz, dtype="f4", order="C", copy=True)
+    if x.ndim != 3 or x.shape[2] != 3 or not np.isfinite(limit) or limit <= 0:
         raise ValueError("Expect H x W x 3 float XYZ, positive finite limit")
-    proof=np.zeros(x.shape[0]*x.shape[1]+1,'i4')
-    func=_load_native().scrolljoin_screen
-    func.argtypes=[ctypes.POINTER(ctypes.c_float),ctypes.c_int,ctypes.c_int,ctypes.c_double,ctypes.POINTER(ctypes.c_int)]
-    func.restype=ctypes.c_int
-    n=func(x.ctypes.data_as(ctypes.POINTER(ctypes.c_float)),*x.shape[:2],limit,proof.ctypes.data_as(ctypes.POINTER(ctypes.c_int)))
-    if n<0:
+    proof = np.zeros(x.shape[0] * x.shape[1] + 1, "i4")
+    func = _load_native().scrolljoin_screen
+    func.argtypes = [
+        ctypes.POINTER(ctypes.c_float),
+        ctypes.c_int,
+        ctypes.c_int,
+        ctypes.c_double,
+        ctypes.POINTER(ctypes.c_int),
+        ctypes.c_int,
+    ]
+    func.restype = ctypes.c_int
+    n = func(
+        x.ctypes.data_as(ctypes.POINTER(ctypes.c_float)),
+        *x.shape[:2],
+        limit,
+        proof.ctypes.data_as(ctypes.POINTER(ctypes.c_int)),
+        steps,
+    )
+    if n < 0:
         raise ValueError("Screened solver failed")
-    return x,n,proof[proof>0]
+    return x, n, proof[proof > 0]

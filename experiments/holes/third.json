@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "rows": [
+    {"file":"third","early_first":false,"holes":35,"fail":1,"skip":1,"parity":true,"base":{"cpu":16.425662043,"wall":16.45377854599974,"solved":4880,"forced_edges":0,"bad_edges":12,"retained":3197},"trial":{"cpu":3.973972306999997,"wall":3.9821555329999683,"solved":3197,"forced_edges":1,"bad_edges":0,"retained":3197},"cap":1.5,"recall":1.0,"speed_cpu":4.133310645891225,"speed_wall":4.131877424085502},
+    {"file":"third","early_first":true,"holes":35,"fail":0,"skip":0,"parity":true,"base":{"cpu":19.784382881000006,"wall":19.861722014000406,"solved":4880,"forced_edges":0,"bad_edges":0,"retained":4880},"trial":{"cpu":16.466575675,"wall":16.57970169500004,"solved":4880,"forced_edges":0,"bad_edges":0,"retained":4880},"cap":2.0,"recall":null,"speed_cpu":1.2014873809517779,"speed_wall":1.1979541236251632},
+    {"file":"third","early_first":false,"holes":35,"fail":0,"skip":0,"parity":true,"base":{"cpu":19.159868184999993,"wall":19.188336896999317,"solved":4880,"forced_edges":0,"bad_edges":0,"retained":4880},"trial":{"cpu":17.823817491,"wall":17.903079910998713,"solved":4880,"forced_edges":0,"bad_edges":0,"retained":4880},"cap":3.0,"recall":null,"speed_cpu":1.0749587283798558,"speed_wall":1.0717897139704442}
+  ]
+}

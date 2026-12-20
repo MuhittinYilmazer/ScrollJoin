@@ -48,13 +48,21 @@ extern "C" int scrolljoin_biharmonic(float* xyz, int rows, int cols)
 namespace vc::core::util {
     int screenedHoles(cv::Mat_<cv::Vec3f>&,double,int,double,int*);
 }
-extern "C" int scrolljoin_screen(float* xyz, int rows, int cols, double limit, int* proof)
+extern "C" int scrolljoin_screen(float* xyz, int rows, int cols, double limit, int* proof, int steps)
 {
     if (!xyz || rows<=0 || cols<=0 || !proof || !(limit>0)) return -1;
     try {
         cv::Mat_<cv::Vec3f> points(rows, cols, reinterpret_cast<cv::Vec3f*>(xyz));
-        return vc::core::util::screenedHoles(points,0.,2000,limit,proof);
+        return vc::core::util::screenedHoles(points,0.,steps,limit,proof);
     } catch (...) {
         return -1;
     }
+}
+
+// The OpenMP setting alone may not constrain OpenCV's TBB worker pool.
+extern "C" int scrolljoin_cpu_setup()
+{
+    const int previous = cv::getNumThreads();
+    cv::setNumThreads(1);
+    return previous;
 }
