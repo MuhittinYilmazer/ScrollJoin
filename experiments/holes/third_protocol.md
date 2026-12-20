@@ -1,0 +1,3 @@
+# Repeat on PHerc0009B and challenge the threshold
+
+A different scroll is needed because the 23-file result is dominated by one file. Take the public PHerc0009B example in Villa PR 1884 (35 holes according to the PR). Repeat the same experiment at 1.5 pitch and stress it at 2 and 3 pitch. Run the same solve once per method and cap, alternating order. Require parity in all cases and, at 1.5, the same 75% pre-rejection recall and 1.25x process and wall gates as the main test. At the other thresholds, record recall and cost with no selection. If nothing violates a cap, report recall as undefined. This is one additional file, not an estimate for the whole scan.
