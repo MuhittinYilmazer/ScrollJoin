@@ -1,0 +1,558 @@
+{
+  "batch_1": {
+    "arc": {
+      "seeds": 1198,
+      "eligible": 878,
+      "long": 300,
+      "short": 578,
+      "overall": {
+        "raw": {
+          "attempts": 300,
+          "within6": 3,
+          "within4": 1,
+          "landed": 0
+        },
+        "ribbon": {
+          "attempts": 878,
+          "within6": 357,
+          "within4": 187,
+          "landed": 239
+        },
+        "gate": {
+          "attempts": 368,
+          "within6": 267,
+          "within4": 148,
+          "landed": 179
+        },
+        "raw_on_gate": {
+          "attempts": 247,
+          "within6": 3,
+          "within4": 1,
+          "landed": 0
+        },
+        "within6": {
+          "both": 3,
+          "raw_only": 0,
+          "ribbon_only": 217,
+          "neither": 80
+        },
+        "within4": {
+          "both": 1,
+          "raw_only": 0,
+          "ribbon_only": 121,
+          "neither": 178
+        },
+        "landed": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 147,
+          "neither": 153
+        }
+      },
+      "enough": {
+        "raw": {
+          "attempts": 300,
+          "within6": 3,
+          "within4": 1,
+          "landed": 0
+        },
+        "ribbon": {
+          "attempts": 300,
+          "within6": 220,
+          "within4": 122,
+          "landed": 147
+        },
+        "gate": {
+          "attempts": 247,
+          "within6": 195,
+          "within4": 108,
+          "landed": 131
+        },
+        "raw_on_gate": {
+          "attempts": 247,
+          "within6": 3,
+          "within4": 1,
+          "landed": 0
+        },
+        "within6": {
+          "both": 3,
+          "raw_only": 0,
+          "ribbon_only": 217,
+          "neither": 80
+        },
+        "within4": {
+          "both": 1,
+          "raw_only": 0,
+          "ribbon_only": 121,
+          "neither": 178
+        },
+        "landed": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 147,
+          "neither": 153
+        }
+      },
+      "too_short": {
+        "raw": {
+          "attempts": 0,
+          "within6": 0,
+          "within4": 0,
+          "landed": 0
+        },
+        "ribbon": {
+          "attempts": 578,
+          "within6": 137,
+          "within4": 65,
+          "landed": 92
+        },
+        "gate": {
+          "attempts": 121,
+          "within6": 72,
+          "within4": 40,
+          "landed": 48
+        },
+        "raw_on_gate": {
+          "attempts": 0,
+          "within6": 0,
+          "within4": 0,
+          "landed": 0
+        },
+        "within6": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        },
+        "within4": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        },
+        "landed": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        }
+      }
+    },
+    "calibrated": {
+      "seeds": 1198,
+      "eligible": 878,
+      "long": 288,
+      "short": 590,
+      "overall": {
+        "raw": {
+          "attempts": 288,
+          "within6": 205,
+          "within4": 91,
+          "landed": 166
+        },
+        "ribbon": {
+          "attempts": 878,
+          "within6": 357,
+          "within4": 187,
+          "landed": 239
+        },
+        "gate": {
+          "attempts": 368,
+          "within6": 267,
+          "within4": 148,
+          "landed": 179
+        },
+        "raw_on_gate": {
+          "attempts": 243,
+          "within6": 182,
+          "within4": 83,
+          "landed": 148
+        },
+        "within6": {
+          "both": 201,
+          "raw_only": 4,
+          "ribbon_only": 16,
+          "neither": 67
+        },
+        "within4": {
+          "both": 87,
+          "raw_only": 4,
+          "ribbon_only": 33,
+          "neither": 164
+        },
+        "landed": {
+          "both": 138,
+          "raw_only": 28,
+          "ribbon_only": 7,
+          "neither": 115
+        }
+      },
+      "enough": {
+        "raw": {
+          "attempts": 288,
+          "within6": 205,
+          "within4": 91,
+          "landed": 166
+        },
+        "ribbon": {
+          "attempts": 288,
+          "within6": 217,
+          "within4": 120,
+          "landed": 145
+        },
+        "gate": {
+          "attempts": 243,
+          "within6": 194,
+          "within4": 107,
+          "landed": 130
+        },
+        "raw_on_gate": {
+          "attempts": 243,
+          "within6": 182,
+          "within4": 83,
+          "landed": 148
+        },
+        "within6": {
+          "both": 201,
+          "raw_only": 4,
+          "ribbon_only": 16,
+          "neither": 67
+        },
+        "within4": {
+          "both": 87,
+          "raw_only": 4,
+          "ribbon_only": 33,
+          "neither": 164
+        },
+        "landed": {
+          "both": 138,
+          "raw_only": 28,
+          "ribbon_only": 7,
+          "neither": 115
+        }
+      },
+      "too_short": {
+        "raw": {
+          "attempts": 0,
+          "within6": 0,
+          "within4": 0,
+          "landed": 0
+        },
+        "ribbon": {
+          "attempts": 590,
+          "within6": 140,
+          "within4": 67,
+          "landed": 94
+        },
+        "gate": {
+          "attempts": 125,
+          "within6": 73,
+          "within4": 41,
+          "landed": 49
+        },
+        "raw_on_gate": {
+          "attempts": 0,
+          "within6": 0,
+          "within4": 0,
+          "landed": 0
+        },
+        "within6": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        },
+        "within4": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        },
+        "landed": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        }
+      }
+    }
+  },
+  "all": {
+    "arc": {
+      "seeds": 1198,
+      "eligible": 878,
+      "long": 300,
+      "short": 578,
+      "overall": {
+        "raw": {
+          "attempts": 300,
+          "within6": 3,
+          "within4": 1,
+          "landed": 0
+        },
+        "ribbon": {
+          "attempts": 878,
+          "within6": 357,
+          "within4": 187,
+          "landed": 239
+        },
+        "gate": {
+          "attempts": 368,
+          "within6": 267,
+          "within4": 148,
+          "landed": 179
+        },
+        "raw_on_gate": {
+          "attempts": 247,
+          "within6": 3,
+          "within4": 1,
+          "landed": 0
+        },
+        "within6": {
+          "both": 3,
+          "raw_only": 0,
+          "ribbon_only": 217,
+          "neither": 80
+        },
+        "within4": {
+          "both": 1,
+          "raw_only": 0,
+          "ribbon_only": 121,
+          "neither": 178
+        },
+        "landed": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 147,
+          "neither": 153
+        }
+      },
+      "enough": {
+        "raw": {
+          "attempts": 300,
+          "within6": 3,
+          "within4": 1,
+          "landed": 0
+        },
+        "ribbon": {
+          "attempts": 300,
+          "within6": 220,
+          "within4": 122,
+          "landed": 147
+        },
+        "gate": {
+          "attempts": 247,
+          "within6": 195,
+          "within4": 108,
+          "landed": 131
+        },
+        "raw_on_gate": {
+          "attempts": 247,
+          "within6": 3,
+          "within4": 1,
+          "landed": 0
+        },
+        "within6": {
+          "both": 3,
+          "raw_only": 0,
+          "ribbon_only": 217,
+          "neither": 80
+        },
+        "within4": {
+          "both": 1,
+          "raw_only": 0,
+          "ribbon_only": 121,
+          "neither": 178
+        },
+        "landed": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 147,
+          "neither": 153
+        }
+      },
+      "too_short": {
+        "raw": {
+          "attempts": 0,
+          "within6": 0,
+          "within4": 0,
+          "landed": 0
+        },
+        "ribbon": {
+          "attempts": 578,
+          "within6": 137,
+          "within4": 65,
+          "landed": 92
+        },
+        "gate": {
+          "attempts": 121,
+          "within6": 72,
+          "within4": 40,
+          "landed": 48
+        },
+        "raw_on_gate": {
+          "attempts": 0,
+          "within6": 0,
+          "within4": 0,
+          "landed": 0
+        },
+        "within6": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        },
+        "within4": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        },
+        "landed": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        }
+      }
+    },
+    "calibrated": {
+      "seeds": 1198,
+      "eligible": 878,
+      "long": 288,
+      "short": 590,
+      "overall": {
+        "raw": {
+          "attempts": 288,
+          "within6": 205,
+          "within4": 91,
+          "landed": 166
+        },
+        "ribbon": {
+          "attempts": 878,
+          "within6": 357,
+          "within4": 187,
+          "landed": 239
+        },
+        "gate": {
+          "attempts": 368,
+          "within6": 267,
+          "within4": 148,
+          "landed": 179
+        },
+        "raw_on_gate": {
+          "attempts": 243,
+          "within6": 182,
+          "within4": 83,
+          "landed": 148
+        },
+        "within6": {
+          "both": 201,
+          "raw_only": 4,
+          "ribbon_only": 16,
+          "neither": 67
+        },
+        "within4": {
+          "both": 87,
+          "raw_only": 4,
+          "ribbon_only": 33,
+          "neither": 164
+        },
+        "landed": {
+          "both": 138,
+          "raw_only": 28,
+          "ribbon_only": 7,
+          "neither": 115
+        }
+      },
+      "enough": {
+        "raw": {
+          "attempts": 288,
+          "within6": 205,
+          "within4": 91,
+          "landed": 166
+        },
+        "ribbon": {
+          "attempts": 288,
+          "within6": 217,
+          "within4": 120,
+          "landed": 145
+        },
+        "gate": {
+          "attempts": 243,
+          "within6": 194,
+          "within4": 107,
+          "landed": 130
+        },
+        "raw_on_gate": {
+          "attempts": 243,
+          "within6": 182,
+          "within4": 83,
+          "landed": 148
+        },
+        "within6": {
+          "both": 201,
+          "raw_only": 4,
+          "ribbon_only": 16,
+          "neither": 67
+        },
+        "within4": {
+          "both": 87,
+          "raw_only": 4,
+          "ribbon_only": 33,
+          "neither": 164
+        },
+        "landed": {
+          "both": 138,
+          "raw_only": 28,
+          "ribbon_only": 7,
+          "neither": 115
+        }
+      },
+      "too_short": {
+        "raw": {
+          "attempts": 0,
+          "within6": 0,
+          "within4": 0,
+          "landed": 0
+        },
+        "ribbon": {
+          "attempts": 590,
+          "within6": 140,
+          "within4": 67,
+          "landed": 94
+        },
+        "gate": {
+          "attempts": 125,
+          "within6": 73,
+          "within4": 41,
+          "landed": 49
+        },
+        "raw_on_gate": {
+          "attempts": 0,
+          "within6": 0,
+          "within4": 0,
+          "landed": 0
+        },
+        "within6": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        },
+        "within4": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        },
+        "landed": {
+          "both": 0,
+          "raw_only": 0,
+          "ribbon_only": 0,
+          "neither": 0
+        }
+      }
+    }
+  }
+}

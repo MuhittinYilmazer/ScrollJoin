@@ -17,6 +17,11 @@ PILOT = (10340, 10604, 14068, 12420, 7884, 8748, 8452, 15332, 8876, 16916,
 REPEAT = (7524, 7732, 8132, 9156, 9364, 9772, 10004, 10852, 11204, 11556,
           13460, 13764, 14628, 14980, 15700, 16052, 16404, 17268)
 
+# New depths selected before acquiring the 24 slabs. See docs/ribbon.md.
+HOLDOUT = (7412, 7836, 8260, 8684, 9116, 9524, 9964, 10444, 10812,
+           11276, 11660, 12084, 12468, 12940, 13364, 13804, 14220,
+           14668, 15108, 15572, 15924, 16340, 16764, 17188)
+
 
 def fetch(folder, centers, *, meshes=True):
     folder = Path(folder)
@@ -46,6 +51,9 @@ def fetch(folder, centers, *, meshes=True):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', type=Path)
-    parser.add_argument('--repeat', action='store_true', help='Read the 18 additional centers only')
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument('--holdout', action='store_true', help='Read the 24 fresh centers only')
+    choice.add_argument('--repeat', action='store_true', help='Read the 18 additional centers only')
     args = parser.parse_args()
-    fetch(args.directory, REPEAT if args.repeat else PILOT, meshes=not args.repeat)
+    centers = HOLDOUT if args.holdout else REPEAT if args.repeat else PILOT
+    fetch(args.directory, centers, meshes=not (args.repeat or args.holdout))

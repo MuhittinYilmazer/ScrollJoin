@@ -1,0 +1,95 @@
+{
+  "slabs": 32,
+  "planes": 160,
+  "cut_planes": 96,
+  "total": {
+    "within_4": {
+      "tracks": {
+        "measurable": 9254,
+        "distant": 305,
+        "slabs_with_distant": 20
+      },
+      "local": {
+        "cuts": 4635,
+        "exact": 4365,
+        "one_or_more": 3456,
+        "both": 2221,
+        "wrong_both": 0
+      },
+      "distant": {
+        "cuts": 118,
+        "exact": 94,
+        "one_or_more": 69,
+        "both": 29,
+        "wrong_both": 0,
+        "slabs_with_cuts": 16
+      }
+    },
+    "within_3": {
+      "tracks": {
+        "measurable": 8652,
+        "distant": 183,
+        "slabs_with_distant": 18
+      },
+      "local": {
+        "cuts": 4412,
+        "exact": 4156,
+        "one_or_more": 3314,
+        "both": 2141,
+        "wrong_both": 0
+      },
+      "distant": {
+        "cuts": 79,
+        "exact": 61,
+        "one_or_more": 45,
+        "both": 17,
+        "wrong_both": 0,
+        "slabs_with_cuts": 15
+      }
+    },
+    "within_3_other_ge_4": {
+      "tracks": {
+        "measurable": 8588,
+        "distant": 136,
+        "slabs_with_distant": 18
+      },
+      "local": {
+        "cuts": 4391,
+        "exact": 4137,
+        "one_or_more": 3301,
+        "both": 2134,
+        "wrong_both": 0
+      },
+      "distant": {
+        "cuts": 56,
+        "exact": 39,
+        "one_or_more": 28,
+        "both": 12,
+        "wrong_both": 0,
+        "slabs_with_cuts": 13
+      }
+    },
+    "within_3_other_ge_6": {
+      "tracks": {
+        "measurable": 8392,
+        "distant": 63,
+        "slabs_with_distant": 15
+      },
+      "local": {
+        "cuts": 4347,
+        "exact": 4095,
+        "one_or_more": 3271,
+        "both": 2119,
+        "wrong_both": 0
+      },
+      "distant": {
+        "cuts": 30,
+        "exact": 18,
+        "one_or_more": 12,
+        "both": 5,
+        "wrong_both": 0,
+        "slabs_with_cuts": 9
+      }
+    }
+  }
+}

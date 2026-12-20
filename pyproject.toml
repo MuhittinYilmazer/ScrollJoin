@@ -4,9 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "scrolljoin"
-version = "0.2.0"
+version = "0.3.0"
 authors = [{name = "Muhittin Yılmazer"}]
-description = "Prioritize broken papyrus traces for human review with support from adjacent XY sections"
+description = "Extend and review papyrus surface traces with five adjacent XY sections"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 license = "MIT"
@@ -21,4 +21,4 @@ scrolljoin = "scrolljoin.__main__:main"
 packages = ["scrolljoin"]
 
 [tool.setuptools.package-data]
-scrolljoin = ["viewer.html"]
+scrolljoin = ["viewer.html", "ribbon_view.html"]

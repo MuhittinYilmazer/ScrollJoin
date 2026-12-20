@@ -1,49 +1,48 @@
 # ScrollJoin
 
-**Which two broken papyrus traces should a reviewer check next?** On an XY slice, one trace can end beside several turns of a tightly rolled sheet. ScrollJoin proposes a short connection, looks for a continuous trace above and below it, and gives the reviewer the two observed endpoints. It never edits the input.
+**How far can we follow one papyrus sheet after a machine trace stops?** ScrollJoin works on cross-sections of carbonized scrolls. Pick a point and a direction on an existing trace. If the trace is long enough, the viewer keeps it. Otherwise it estimates the next 1,024 voxels from five adjacent slices and shows the reviewer where to check the scan.
 
-[Try the offline demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/demo.html) · [Experiments and limitations](docs/paris.md) · [Learned ranking](docs/transfer.md) · [Original protocol](docs/methods.md) · [Sensitivity checks](docs/sensitivity.md)
+[Download the offline demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) · [Review a real trace](docs/review.md) · [Reproduce the measurements](docs/ribbon.md) · [Earlier gap experiments](docs/gaps.md)
 
-Save the demo as HTML and open it locally. The five examples are synthetic. The white dots are observed endpoints. The orange path is a hypothesis. Toggle the neighboring lines, make a decision and save it.
+![A synthetic gap above a separate chart of strict mesh agreement on 24 PHercParis4 depths](docs/ribbon.svg)
 
-## What we found in 0.2
+Save the HTML and open it in a browser. **Inspect** magnifies the part of the path under the slider. Switch the gray traces between depths to see what evidence remains at the gap. The demo contains only synthetic geometry.
 
-**A learned ranker did not improve the queue.** We trained a small logistic model on 5,739 labeled proposals from four other scrolls. We then cut individual traces at random positions in PHercParis4. With a 30% chance of losing one of the two fragments, each method selected 13,954 proposals.
+## Results on PHercParis4
 
-| Method | Exact hidden interval | Wrong mate | Unknown |
-| --- | ---: | ---: | ---: |
-| Geometry cost | 9,197 | 18 | 4,739 |
-| At least one neighbor first, then cost | 11,902 | 11 | 2,041 |
-| Learned ranking with neighbors | 13,573 | 5 | 376 |
-| Both neighbors required | 13,618 | 3 | 333 |
+**Can the method follow a known surface?** Given a short starting chord from a verified mesh, the walk estimates how the sheet shifts sideways across depth. On 24 new sections it reached the intended endpoint and followed the reference in both directions of the distance check **293 times in 1,198 trials**. Using the same five slices without estimating that shift gave 228. The single-plane walk gave 154. The moving fit beat the flat fit on 14 depths and tied on ten. The full [test and per-depth results](docs/ribbon.md) include stricter distance thresholds and failures.
 
-The default requires both neighbors. It recovered 42.6% of 31,964 surviving pairs. The model and the rule tied on known failures in 28 of 32 sections. These artificial cuts leave neighboring sections intact. [Training, controls and limitations](docs/transfer.md) · [Counts](transfer.json)
+**Is it better than keeping the original line?** This requires a separate test. We could place an oriented start on a machine trace for 878 of the 1,198 locations. The reference supplied the neighborhood and direction. The table uses the [calibrated length of the supplied trace](docs/raw_track.md).
 
-**A separate strip test.** We hid strips of varying width in machine-extracted traces on **32 sections of PHercParis4**. This makes it possible to check whether a proposed link recovers the original interval. We also ran the test after randomly removing fragments.
+| Available forward trace | Approach | Complete proposals | Strict matches |
+| --- | --- | ---: | ---: |
+| Long enough, 288 starts | Follow the supplied trace | 288 | **166** |
+| Same 288 starts | Five-plane walk | 288 | 145 |
+| Too short, 590 starts | Five-plane walk | 590 | 94 |
+| Same 590 starts | Walk with review filter | 125 | **49** |
 
-The table shows **failed reconnections at the same review budget**. Each method draws from the same pool of proposals touching at least one labeled cut. This restriction needs information available only in the experiment.
+The reviewer can examine 125 extra paths beyond what the original lines can supply. **76 of those 125 missed the strict target.** We keep this a review tool. There is no evidence yet of faster annotation or better global flattening. The 24 sections share six surfaces on one scroll. No official fiber or winding-inference baseline was run.
 
-| Artificial cuts | Slots per method | Shortest gap | Geometry | At least one neighbor first, then geometry | Both neighbors required |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| No further loss | 17,797 | 352 | 164 | 56 | **22** |
-| 30% fragment removal rule | 11,379 | 469 | 179 | 79 | **37** |
+[Regenerate four real overlays privately](docs/review.md#recreate-four-real-overlays-locally), including a case where the filter accepts a wrong path. An exploratory [observed-point check](docs/review.md#which-measured-points-reach-past-a-short-trace) found 102 eligible groups beyond the original track length. Both the measured group and its predicted approach agreed with the reference in 69 cases.
 
-Coverage matters. With no extra loss, the two-neighbor filter recovered **17,775 of 56,961** hidden pairs (31.2%). With the restriction removed, many slots go to natural gaps with unknown answers. Under fragment removal the unrestricted two-neighbor list had 37 known failures against 27 for geometry, with 790 versus 7,490 unknowns. The [full accounting](docs/paris.md) includes both comparisons.
+A path can follow a mistaken trace perfectly. In a [deliberately difficult control](docs/discrepancy.md), five restorations scored as exact even though their two sides appeared far apart along the verified surface. This is why we report agreement with the reference separately from artificial gap recovery.
 
-**Where the simple rule won.** On a different test built from six manually verified surfaces, geometry selected one distant decoy in 993 slots. Our two-neighbor filter selected nine. A separate diagnostic found a shortcut in our test design. Knowing the fixed cut length alone solved 2,835 of 2,860 paired choices. The code and negative results are included so that others can detect the same problem.
+## Try it locally
 
-**Natural breaks remain unresolved.** Of 399 two-neighbor suggestions, 389 had neither endpoint within six voxels of the six available reference surfaces. Nine of the remaining ten followed a short path on one surface. The sample is too sparse to estimate accuracy. Reviewer time savings and downstream unwrapping quality are unmeasured. No winding numbers or text are inferred.
-
-## Local use
-
-Python 3.10+, NumPy and SciPy. Mesh overlays also need an image reader. All review runs locally on CPU.
+Python 3.10+, NumPy and SciPy. The optional mesh extra adds Pillow.
 
 ```bash
 git clone https://github.com/MuhittinYilmazer/ScrollJoin.git
 cd ScrollJoin
 python -m pip install '.[mesh]'
-python -m scrolljoin demo demo.html
+python -m scrolljoin.ribbon_review demo -o local-demo.html
 ```
+
+[Review instructions](docs/review.md) cover local `.vctracks` input, choosing a start, comparing the five planes and exporting a checked group of observed points in VC point-collection JSON. The tool never changes a source trace. Check the corresponding CT and coordinate frame before using any group. Unobserved positions are excluded from export. A live VC3D import and a spiral-fit comparison are still outstanding.
+
+## Earlier gap review
+
+The [0.2 tool](docs/gaps.md) ranks pairs of broken traces. Its [trained ranker](docs/transfer.md) lost to a two-neighbor rule on the main artificial-cut comparison. The 0.3 five-plane walk uses geometry and requires no training.
 
 For a family-0 XY track directory, choose a distinct volume name and a center with at least two planes on either side. Verify the coordinate frame and sampling before use.
 
@@ -86,9 +85,10 @@ Use only `blind.html` during review. Compare the center traces to the original v
 ```bash
 python -m unittest discover -s tests -v
 node tests/viewer.cjs demo.html
+node tests/ribbon.cjs ribbon-demo.html
 ```
 
-The Node test runs the embedded viewer code against a small DOM test double. No scan downloads are required.
+The Node tests run the embedded viewers against small DOM test doubles. No scan downloads are required.
 
 ## Attribution
 

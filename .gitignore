@@ -40,3 +40,15 @@ paris-*/
 !/transfer.json
 !/strip.json
 !/strip_repeat.json
+!/ribbon.json
+!/ribbon_repeat.json
+!/ribbon_checks.json
+!/ribbon_holdout.json
+!/ribbon_holdout_checks.json
+!/seed_stability.json
+!/discrepancy.json
+!/raw_track.json
+!/raw_holdout.json
+!scrolljoin/ribbon_view.html
+!/ribbon-demo.html
+!/group_holdout.json

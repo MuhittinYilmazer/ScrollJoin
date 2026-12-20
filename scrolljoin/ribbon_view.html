@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScrollJoin · Surface review</title>
+<style>
+:root{color-scheme:dark;--mint:#78e0bf;--gold:#ffbb63;--sky:#81b7ff;--rule:#36434b;--muted:#bbc6cc}
+*{box-sizing:border-box}body{margin:0;background:#11191e;color:#f1f2ed;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:clamp(15px,4vw,44px)}header,.controls,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:13px}
+b,.tag,output,code{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.03em}.tag{color:var(--mint)}h1{font:normal clamp(28px,5vw,46px)/1.15 Georgia,serif;margin:.6em 0 .3em}
+p{max-width:76ch;margin:.5em 0 1em;color:var(--muted)}select,input,button{accent-color:var(--mint);font:inherit;max-width:100%}
+select,button{border:1px solid #526570;color:#f2f3ee;border-radius:5px;padding:7px 10px;background:#213039;cursor:pointer}
+label{cursor:pointer;display:inline-flex;align-items:center;gap:4px}input[type=checkbox]{width:17px;height:17px}
+svg{display:block;background:#091115;width:100%;height:clamp(220px,35vw,415px);border-radius:6px;border:1px solid var(--rule)}
+.controls{margin:12px 0;font-size:14px}.line{border-bottom:1px solid var(--rule);padding:12px 0}
+#progress{min-width:110px;flex:1}#status{font-size:14px}#pos{color:var(--gold)}#group{max-width:100%}
+code{display:block;overflow-wrap:anywhere;color:var(--mint);margin:14px 0}small{color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:560px){.controls,.line{gap:9px}select,button{padding:7px;font-size:14px}#progress{width:100%;flex-basis:100%}#pos{font-size:12px}svg{height:260px}}
+</style></head>
+<body><main>
+<header><b>SCROLLJOIN &nbsp; / &nbsp; 03</b><span class="tag" id="mode"></span></header>
+<!-- intro -->
+<div class="line" id="chooser" hidden><select id="pages" aria-label="Case"></select></div>
+<h1 id="headline"></h1><p id="explain"></p>
+<div class="controls">
+<label style="color:var(--sky)"><input type="checkbox" id="track" checked>Supplied track</label>
+<label style="color:var(--gold)"><input type="checkbox" id="ribbon" checked>Ribbon</label>
+<label id="reference" style="color:var(--mint)"><input type="checkbox" id="mesh" checked>Reference</label>
+<label><input type="checkbox" id="measure" checked>Samples</label>
+<label>Traces <select id="plane"><option value="-1">Off</option><option value="0">Z − 16</option><option value="1">Z − 8</option><option value="2" selected>Center</option><option value="3">Z + 8</option><option value="4">Z + 16</option></select></label></div>
+<svg id="map" role="img" aria-label="Center XY paths over a selected plane of machine traces" preserveAspectRatio="xMidYMid meet"></svg>
+<div class="line"><button id="zoom">Inspect</button><input aria-label="Position on path" id="progress" type="range" min="0" max="256" value="128"><output id="pos"></output></div>
+<div class="line" id="status"></div>
+<div class="controls"><label>Sample group <select id="group"></select></label><small id="size"></small></div>
+<p id="rule"></p><code id="cmd"></code>
+<small id="note">The gray lines show nearby machine traces, cropped to the selected path. Changing Z switches the gray layer only. The other overlays stay at the center depth. This view contains no CT intensities.</small>
+</main>
+<script>
+const data=__REVIEW_PAYLOAD__;
+const el=id=>document.getElementById(id),v=el('map');
+const stories={
+ added:['Across a broken trace','The supplied line stops early. The proposed continuation passes the filter and the strict mesh check.'],
+ false:['A convincing mistake','The proposal passes the review filter but fails the arc check. Hide the reference, inspect the prediction, then bring the reference back.'],
+ rejected:['An unstable path','The proposal fails both the filter and the arc check. It is excluded from export.'],
+ preserved:['Keep the original','The supplied track passes the strict check. The ribbon alternative misses it. We keep the supplied track.']
+};
+let c,detail=false;
+function option(node,value,text){
+ const op=document.createElement('option');op.value=String(value);op.textContent=text;node.appendChild(op)
+}
+function elsvg(tag,props){
+ const n=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ for(const [k,v] of Object.entries(props))n.setAttribute(k,v);
+ v.appendChild(n)
+}
+function line(path,color,width,dash='none'){
+ if(!path||path.length<2)return;
+ elsvg('polyline',{points:path.map(([y,x])=>x+','+y).join(' '),stroke:color,fill:'none','stroke-width':width,'vector-effect':'non-scaling-stroke','stroke-linejoin':'round','stroke-dasharray':dash})
+}
+function dot(y,x,r,fill){elsvg('circle',{cy:y,cx:x,r,fill,stroke:'#091115','stroke-width':1,'vector-effect':'non-scaling-stroke'})}
+function draw(){
+ v.replaceChildren();
+ const i=Number(el('progress').value),[y,x]=c.path[i],plane=Number(el('plane').value),g=c.groups[Number(el('group').value)];
+ const sides=c.path.concat(c.target||[],c.ribbon);
+ const ys=sides.map(p=>p[0]),xs=sides.map(p=>p[1]);
+ const y0=Math.min(...ys)-18,x0=Math.min(...xs)-18,h=Math.max(...ys)-y0+18,w=Math.max(...xs)-x0+18;
+ v.setAttribute('viewBox',(detail?[x-72,y-49,144,98]:[x0,y0,w,h]).join(' '));
+ if(plane>=0)for(const l of c.planes[plane])line(l,'#46535e',1.15);
+ if(el('mesh').checked)line(c.target,'#78e0bf',6);
+ if(el('track').checked)line(c.raw,'#81b7ff',3.8);
+ if(el('ribbon').checked)line(c.ribbon,'#ffbb63',2.2,'7 3');
+ if(g&&el('measure').checked)for(const p of g)dot(p.y,p.x,detail?1.55:3.2,'#fff');
+ dot(...c.path[0],detail?2:5,'#81b7ff');dot(y,x,detail?1.95:5.2,'#ffbb63');
+ el('pos').textContent='X '+x.toFixed(1)+'  Y '+y.toFixed(1)+'  Z '+c.z+'  ·  '+i*4+' / 1024';
+ el('zoom').textContent=detail?'Overview':'Inspect';
+ el('size').textContent=g?g.length+' samples · '+(g[g.length-1].index-g[0].index)*4+' voxels':'';
+ el('cmd').textContent='';
+ if(data.kind==='review'&&g&&(c.source==='track'||c.passes)){
+   el('cmd').textContent='--row '+c.row+' --index '+c.index+' --sign '+c.sign+' --group '+g[0].index+' '+g[g.length-1].index+' --match '+c.stamp;
+ }
+}
+function choose(k){
+ c=data.cases[k];detail=false;el('progress').value='128';
+ const story=stories[c.category]||(data.kind==='demo'?['Following a curved sheet','The synthetic center line breaks near the bend. Move the slider and switch Z to inspect the neighboring planes. White dots mark a group of measured samples.']:[c.source==='track'?'Keep the supplied track':c.passes?'Review this continuation':'Extension withheld','The blue line follows the input from the seed. The dashed path estimates the next 1,024 voxels. Use the slider to inspect the selected path.']);
+ el('headline').textContent=story[0];el('explain').textContent=story[1];
+ el('reference').hidden=!c.target;
+ el('status').textContent=(c.source==='track'?'Supplied path':'Ribbon path')+'  ·  Ribbon filter '+(c.passes?'passed':'failed')+'  ·  Reverse error '+c.reverse.toFixed(2)+' vx  ·  Minimum support '+c.support.toFixed(2);
+ const box=el('group');box.replaceChildren();
+ c.groups.forEach((g,i)=>option(box,i,(i+1)+'  /  '+g[0].index*4+' – '+g[g.length-1].index*4+' vx'));
+ if(!c.groups.length)option(box,0,'None');
+ box.value=String(c.preferred??0);box.disabled=!c.groups.length;
+ if(c.preferred!=null){
+   const g=c.groups[c.preferred];el('progress').value=String(Math.round((g[0].index+g[g.length-1].index)/2))
+ }
+ el('rule').textContent=data.kind!=='review'?'Inspection only. Sample groups cannot establish winding identity.':c.groups.length&&(c.source==='track'||c.passes)?'White dots are observed center samples. Check the entire interval, depth and coordinate scale on the original CT. Use these arguments only for a group you verified.':'No group available for export. Check the source CT directly.';
+ draw()
+}
+el('mode').textContent=({demo:'SYNTHETIC EXAMPLE',comparison:'PRIVATE  /  PARIS 4',review:'PRIVATE REVIEW'})[data.kind];
+el('chooser').hidden=data.cases.length<2;
+data.cases.forEach((a,i)=>option(el('pages'),i,(i+1)+'  /  '+(stories[a.category]||['XY'])[0]+'   ·   Z '+a.z));
+el('pages').onchange=()=>choose(Number(el('pages').value));
+el('zoom').onclick=()=>{detail=!detail;draw()};
+el('group').onchange=()=>{
+ const g=c.groups[Number(el('group').value)];
+ if(g)el('progress').value=String(Math.round((g[0].index+g[g.length-1].index)/2)); draw()
+};
+for(const id of ['plane','ribbon','track','mesh','measure','progress'])el(id).oninput=draw;
+choose(0)
+</script></body></html>
