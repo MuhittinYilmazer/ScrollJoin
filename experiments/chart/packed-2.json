@@ -1,0 +1,133 @@
+{
+  "villa": [
+    {
+      "rotation": 0,
+      "eligible": 37,
+      "veto_pass": 37,
+      "changed_eligibility": 0,
+      "changed_targets": 0,
+      "strict": 47157,
+      "changed_flags": 0,
+      "written": 35352,
+      "changed_coverage": 0,
+      "changed_positions": 0
+    },
+    {
+      "rotation": 90,
+      "eligible": 36,
+      "veto_pass": 36,
+      "changed_eligibility": 1,
+      "changed_targets": 2174,
+      "strict": 47110,
+      "changed_flags": 1433,
+      "written": 33902,
+      "changed_coverage": 1450,
+      "changed_positions": 1450
+    },
+    {
+      "rotation": 180,
+      "eligible": 37,
+      "veto_pass": 37,
+      "changed_eligibility": 0,
+      "changed_targets": 1796,
+      "strict": 47221,
+      "changed_flags": 846,
+      "written": 35352,
+      "changed_coverage": 0,
+      "changed_positions": 0
+    },
+    {
+      "rotation": 270,
+      "eligible": 36,
+      "veto_pass": 36,
+      "changed_eligibility": 1,
+      "changed_targets": 2174,
+      "strict": 47114,
+      "changed_flags": 1437,
+      "written": 33902,
+      "changed_coverage": 1450,
+      "changed_positions": 1450
+    }
+  ],
+  "angular": [
+    {
+      "rotation": 0,
+      "eligible": 37,
+      "veto_pass": 37,
+      "changed_eligibility": 0,
+      "changed_targets": 0,
+      "strict": 47815,
+      "changed_flags": 0,
+      "written": 35377,
+      "changed_coverage": 0,
+      "changed_positions": 0
+    },
+    {
+      "rotation": 90,
+      "eligible": 37,
+      "veto_pass": 37,
+      "changed_eligibility": 0,
+      "changed_targets": 0,
+      "strict": 47815,
+      "changed_flags": 0,
+      "written": 35377,
+      "changed_coverage": 0,
+      "changed_positions": 0
+    },
+    {
+      "rotation": 180,
+      "eligible": 37,
+      "veto_pass": 37,
+      "changed_eligibility": 0,
+      "changed_targets": 0,
+      "strict": 47815,
+      "changed_flags": 0,
+      "written": 35377,
+      "changed_coverage": 0,
+      "changed_positions": 0
+    },
+    {
+      "rotation": 270,
+      "eligible": 37,
+      "veto_pass": 37,
+      "changed_eligibility": 0,
+      "changed_targets": 0,
+      "strict": 47815,
+      "changed_flags": 0,
+      "written": 35377,
+      "changed_coverage": 0,
+      "changed_positions": 0
+    }
+  ],
+  "common": 37,
+  "corruption": [
+    {
+      "axis": 0,
+      "side": 0,
+      "villa": 17,
+      "veto": 0,
+      "angular": 0
+    },
+    {
+      "axis": 0,
+      "side": 1,
+      "villa": 20,
+      "veto": 0,
+      "angular": 0
+    },
+    {
+      "axis": 1,
+      "side": 0,
+      "villa": 0,
+      "veto": 0,
+      "angular": 0
+    },
+    {
+      "axis": 1,
+      "side": 1,
+      "villa": 2,
+      "veto": 2,
+      "angular": 2
+    }
+  ]
+}

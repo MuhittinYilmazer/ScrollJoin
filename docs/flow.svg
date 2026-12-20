@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="656" viewBox="0 0 800 656" role="img" aria-labelledby="chart-title chart-desc">
-<title id="chart-title">More strict path hits with Flow at the same review count</title>
-<desc id="chart-desc">Across 31 prospective PHercParis4 depths, Flow ranking finds 92 strict hits in 132 review slots compared with 57 for the old gate. On the same 728 short starts, the original walk has 111 hits, smoothed Ribbon has 208, the contour graph has 172 with 63 abstentions counted as misses, and Flow has 258. Paired gains and losses are shown below.</desc>
+<title id="chart-title">Corrected Ribbon and Flow at equal review counts</title>
+<desc id="chart-desc">Across 31 PHercParis4 depths, Flow ranking finds 92 strict hits in 132 review slots compared with 94 for corrected Ribbon by reverse error. On the same 728 short starts, the original walk has 111 hits, smoothed Ribbon has 208, the contour graph has 172 with 63 abstentions counted as misses, and Flow has 258. Paired gains and losses are shown below.</desc>
 <style>
 :root { color-scheme: light dark; --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --line:#d0d7de; --track:#eaeef2; --card:#f6f8fa; --old:#6e7781; --ribbon:#8250df; --graph:#bf8700; --flow:#07847c; --select:#1f6feb; }
 @media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#30363d; --track:#21262d; --card:#161b22; --old:#8b949e; --ribbon:#bc8cff; --graph:#e3b341; --flow:#39c5bb; --select:#58a6ff; } }
 text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
 </style>
 <rect width="800" height="656" fill="var(--bg)"/>
-<text x="40" y="48" font-size="25" font-weight="700" fill="var(--fg)">Strict path hits across 31 prospective depths</text>
+<text x="40" y="48" font-size="25" font-weight="700" fill="var(--fg)">Strict path hits across 31 depths</text>
 <text x="40" y="75" font-size="14" font-weight="400" fill="var(--muted)">PHercParis4 · 1,024-voxel target · short starts only</text>
 <rect x="32" y="96" width="736" height="151" rx="12" fill="var(--card)" stroke="var(--line)"/>
-<text x="52" y="122" font-size="12" font-weight="700" fill="var(--muted)">SELECTION  ·  same 132-review budget</text>
-<text x="52" y="145" font-size="15" font-weight="700" fill="var(--old)">57 / 132</text>
+<text x="52" y="122" font-size="12" font-weight="700" fill="var(--muted)">REVERSE ERROR  ·  same 132-review budget</text>
+<text x="52" y="145" font-size="15" font-weight="700" fill="var(--old)">94 / 132</text>
 <rect x="155" y="134" width="348.00" height="12" rx="6" fill="var(--track)"/>
-<rect x="155" y="134" width="150.27" height="12" rx="6" fill="var(--old)"/>
+<rect x="155" y="134" width="247.82" height="12" rx="6" fill="var(--old)"/>
 <text x="52" y="181" font-size="15" font-weight="700" fill="var(--select)">92 / 132</text>
 <rect x="155" y="170" width="348.00" height="12" rx="6" fill="var(--track)"/>
 <rect x="155" y="170" width="242.55" height="12" rx="6" fill="var(--select)"/>
 <text x="155" y="205" font-size="12" font-weight="400" fill="var(--muted)">strict hits among reviewed starts</text>
-<text x="577" y="159" font-size="34" font-weight="750" fill="var(--flow)">+35</text>
+<text x="577" y="159" font-size="34" font-weight="750" fill="var(--flow)">-2</text>
 <text x="578" y="182" font-size="13" font-weight="600" fill="var(--muted)">strict hits</text>
-<text x="578" y="203" font-size="14" font-weight="650" fill="var(--fg)">43% → 70%</text>
-<text x="52" y="229" font-size="12" font-weight="400" fill="var(--muted)">Old gate  →  Flow-ranked starts. The two lists can differ.</text>
+<text x="578" y="203" font-size="14" font-weight="650" fill="var(--fg)">71% → 70%</text>
+<text x="52" y="229" font-size="12" font-weight="400" fill="var(--muted)">Corrected Ribbon → corrected Flow, each ranked by its own reverse error.</text>
 <text x="40" y="280" font-size="16" font-weight="700" fill="var(--fg)">GEOMETRY  ·  same 728 short starts</text>
 <text x="40" y="301" font-size="12" font-weight="400" fill="var(--muted)">All methods share a denominator. Graph abstentions count as misses.</text>
 <text x="637" y="301" font-size="10" font-weight="700" fill="var(--muted)">paired gains / losses</text>

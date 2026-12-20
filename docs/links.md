@@ -24,7 +24,7 @@ The command recomputes the link and verifies a review code tied to the slab and 
 
 ## What was measured
 
-The [protocol](link_protocol.md) was committed before scoring the [additional depths](extension_protocol.md). A **residual tip** failed the Flow 0.4 reverse and support gate at each of 1,024, 512 and 256 voxels. We asked how many such tips could yield a short link. The budget control uses the same starting points and possible destinations, picks the lowest measured return error for each tip and takes the same number of tips per depth. It does not require a witness.
+The [protocol](link_protocol.md) describes the [additional depths](extension_protocol.md). A **residual tip** failed the Flow 0.4 reverse and support gate at each of 1,024, 512 and 256 voxels. We asked how many such tips could yield a short link. The budget control uses the same starting points and possible destinations, picks the lowest measured return error for each tip and takes the same number of tips per depth. It does not require a witness.
 
 Both methods start with exactly the same corrected 512-voxel Flow walk. We examine five prefixes from 128 through 512 voxels. A destination must be a measured interval, with ordered samples from one row, in a different component. Rows sharing any exact center sample are joined transitively before proposing links. One neighboring row must stay within six voxels of the incoming samples and forward walk throughout. A fresh return from the measured destination chord must stay within three voxels of the reversed walk throughout. We accept the first passing prefix. A witness and Flow share machine observations, so their errors can be correlated.
 

@@ -10,7 +10,7 @@ Follow the [review instructions](review.md). Prefer the usual ranking when a fai
 
 ## Registered comparison
 
-[Fixed before scoring](https://github.com/MuhittinYilmazer/ScrollJoin/commit/8f25219688b863665277443ea271a4382d090d7b) · [Scorer](../scrolljoin/diversity.py) · [Totals](../diversity.json)
+[Project protocol](https://github.com/MuhittinYilmazer/ScrollJoin/commit/8f25219688b863665277443ea271a4382d090d7b) · [Scorer](../scrolljoin/diversity.py) · [Totals](../diversity.json)
 
 A strict success must follow the assigned branch for the full 1,024 voxels, reach the intended end and cover the target in reverse. Each successful interval earns credit **once per reference line and depth**, regardless of direction or overlap. A failure earns zero. Compare the learned Flow order with the same paths reordered. K is the old gate count at each depth. Early uses the ceiling of K/4 per depth.
 

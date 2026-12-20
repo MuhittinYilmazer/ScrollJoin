@@ -1,0 +1,3 @@
+# Exploratory checks after the primary results
+
+The primary result already showed the single-fit margin leading competing policies on these 22 fibers. Use the same orders and the same half budgets. Swap the fit supplying the margin. Compare records within 64 L2 voxels of any training anchor and those farther away under the original allocation. Compare two replacement costs, measured L2 polyline length and that length plus a setup penalty equal to one median fiber length. This is a sensitivity analysis, with no known labor conversion. Enumerate all subsets of 22 fibers to check the record-budget oracle independently and bound the cost to cover 90% or 100% of both seeds' errors without propagation.

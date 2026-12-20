@@ -1,0 +1,482 @@
+{
+  "large": {
+    "1": {
+      "quads": 43195,
+      "frozen_area_mismatches": 0,
+      "published_count_mismatches": 0,
+      "published_satisfied": 35462,
+      "max_count_difference": 0,
+      "disconnected": 4,
+      "patches_with_turn_break": 1,
+      "edges_with_turn_break": 76,
+      "acquisition": {
+        "size": {
+          "failed": 4205,
+          "covered": 22142
+        },
+        "disagreement": {
+          "failed": 5540,
+          "covered": 21469
+        },
+        "margin": {
+          "failed": 6720,
+          "covered": 21623
+        }
+      },
+      "failed": 7733,
+      "villa": [
+        {
+          "satisfied": 35462,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 41,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35268,
+          "flipped": 1220,
+          "target_changes": 1511,
+          "missing": 41,
+          "patches_changed": 2,
+          "largest_change": 774,
+          "after_dropping_largest": 0.01075631873432375
+        },
+        {
+          "satisfied": 35484,
+          "flipped": 22,
+          "target_changes": 646,
+          "missing": 41,
+          "patches_changed": 1,
+          "largest_change": 22,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35268,
+          "flipped": 1220,
+          "target_changes": 1511,
+          "missing": 41,
+          "patches_changed": 2,
+          "largest_change": 774,
+          "after_dropping_largest": 0.01075631873432375
+        }
+      ],
+      "lift": [
+        {
+          "satisfied": 35937,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35937,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35936,
+          "flipped": 1,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 1,
+          "largest_change": 1,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35937,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        }
+      ],
+      "chain": {
+        "satisfied": 39068,
+        "won": 20,
+        "lost": 3,
+        "net_minus_largest_gain": 2893
+      },
+      "joint": {
+        "satisfied": 38569,
+        "won": 19,
+        "lost": 4,
+        "net_minus_largest_gain": 2430
+      },
+      "joint_no_m7": {
+        "satisfied": 35153,
+        "won": 1,
+        "lost": 15,
+        "net_minus_largest_gain": -313
+      }
+    },
+    "2": {
+      "quads": 43195,
+      "frozen_area_mismatches": 0,
+      "published_count_mismatches": 1,
+      "published_satisfied": 35725,
+      "max_count_difference": 1,
+      "disconnected": 4,
+      "patches_with_turn_break": 1,
+      "edges_with_turn_break": 152,
+      "acquisition": {
+        "size": {
+          "failed": 3989,
+          "covered": 22142
+        },
+        "disagreement": {
+          "failed": 5218,
+          "covered": 21469
+        },
+        "margin": {
+          "failed": 6489,
+          "covered": 21623
+        }
+      },
+      "failed": 7469,
+      "villa": [
+        {
+          "satisfied": 35726,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 41,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35128,
+          "flipped": 850,
+          "target_changes": 942,
+          "missing": 41,
+          "patches_changed": 2,
+          "largest_change": 784,
+          "after_dropping_largest": 0.0015917422342272814
+        },
+        {
+          "satisfied": 35422,
+          "flipped": 416,
+          "target_changes": 646,
+          "missing": 41,
+          "patches_changed": 1,
+          "largest_change": 416,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35128,
+          "flipped": 850,
+          "target_changes": 942,
+          "missing": 41,
+          "patches_changed": 2,
+          "largest_change": 784,
+          "after_dropping_largest": 0.0015917422342272814
+        }
+      ],
+      "lift": [
+        {
+          "satisfied": 35800,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35800,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35800,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 35800,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        }
+      ],
+      "chain": {
+        "satisfied": 38749,
+        "won": 18,
+        "lost": 6,
+        "net_minus_largest_gain": 2297
+      },
+      "joint": {
+        "satisfied": 39063,
+        "won": 17,
+        "lost": 5,
+        "net_minus_largest_gain": 2620
+      },
+      "joint_no_m7": {
+        "satisfied": 35416,
+        "won": 1,
+        "lost": 15,
+        "net_minus_largest_gain": -312
+      }
+    }
+  },
+  "other": {
+    "1": {
+      "quads": 14411,
+      "frozen_area_mismatches": 0,
+      "published_count_mismatches": 0,
+      "published_satisfied": 11914,
+      "max_count_difference": 0,
+      "disconnected": 1,
+      "patches_with_turn_break": 2,
+      "edges_with_turn_break": 63,
+      "acquisition": {
+        "size": {
+          "failed": 1959,
+          "covered": 12330
+        },
+        "disagreement": {
+          "failed": 1297,
+          "covered": 3588
+        },
+        "margin": {
+          "failed": 2083,
+          "covered": 5865
+        }
+      },
+      "failed": 2497,
+      "villa": [
+        {
+          "satisfied": 11914,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 26,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 12090,
+          "flipped": 282,
+          "target_changes": 620,
+          "missing": 26,
+          "patches_changed": 4,
+          "largest_change": 157,
+          "after_dropping_largest": 0.009436098739337208
+        },
+        {
+          "satisfied": 11959,
+          "flipped": 81,
+          "target_changes": 220,
+          "missing": 26,
+          "patches_changed": 1,
+          "largest_change": 81,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 12114,
+          "flipped": 276,
+          "target_changes": 558,
+          "missing": 26,
+          "patches_changed": 5,
+          "largest_change": 146,
+          "after_dropping_largest": 0.009813542688910697
+        }
+      ],
+      "lift": [
+        {
+          "satisfied": 12149,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 12149,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 12149,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 12149,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        }
+      ],
+      "chain": {
+        "satisfied": 12413,
+        "won": 15,
+        "lost": 7,
+        "net_minus_largest_gain": 357
+      },
+      "joint": {
+        "satisfied": 12406,
+        "won": 16,
+        "lost": 4,
+        "net_minus_largest_gain": 341
+      },
+      "joint_no_m7": {
+        "satisfied": 11785,
+        "won": 3,
+        "lost": 5,
+        "net_minus_largest_gain": -145
+      }
+    },
+    "2": {
+      "quads": 14411,
+      "frozen_area_mismatches": 0,
+      "published_count_mismatches": 0,
+      "published_satisfied": 11431,
+      "max_count_difference": 0,
+      "disconnected": 1,
+      "patches_with_turn_break": 1,
+      "edges_with_turn_break": 102,
+      "acquisition": {
+        "size": {
+          "failed": 2376,
+          "covered": 12330
+        },
+        "disagreement": {
+          "failed": 1753,
+          "covered": 3588
+        },
+        "margin": {
+          "failed": 2558,
+          "covered": 5865
+        }
+      },
+      "failed": 2980,
+      "villa": [
+        {
+          "satisfied": 11431,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 26,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 11982,
+          "flipped": 583,
+          "target_changes": 1232,
+          "missing": 26,
+          "patches_changed": 3,
+          "largest_change": 498,
+          "after_dropping_largest": 0.006416547142749302
+        },
+        {
+          "satisfied": 11799,
+          "flipped": 430,
+          "target_changes": 1150,
+          "missing": 26,
+          "patches_changed": 3,
+          "largest_change": 402,
+          "after_dropping_largest": 0.0021136861176115347
+        },
+        {
+          "satisfied": 11986,
+          "flipped": 587,
+          "target_changes": 1232,
+          "missing": 26,
+          "patches_changed": 3,
+          "largest_change": 501,
+          "after_dropping_largest": 0.006492035932663999
+        }
+      ],
+      "lift": [
+        {
+          "satisfied": 12015,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 12015,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 12015,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        },
+        {
+          "satisfied": 12015,
+          "flipped": 0,
+          "target_changes": 0,
+          "missing": 0,
+          "patches_changed": 0,
+          "largest_change": 0,
+          "after_dropping_largest": 0.0
+        }
+      ],
+      "chain": {
+        "satisfied": 12269,
+        "won": 16,
+        "lost": 5,
+        "net_minus_largest_gain": 396
+      },
+      "joint": {
+        "satisfied": 11959,
+        "won": 17,
+        "lost": 4,
+        "net_minus_largest_gain": 346
+      },
+      "joint_no_m7": {
+        "satisfied": 11335,
+        "won": 3,
+        "lost": 3,
+        "net_minus_largest_gain": -113
+      }
+    }
+  }
+}

@@ -1,24 +1,26 @@
 # ScrollJoin 0.4 experiments
 
-We fixed the [primary question and scoring code](https://github.com/MuhittinYilmazer/ScrollJoin/tree/1788f586319463806d82ede9df798bfa791fac4c) before scoring these 31 PHercParis4 depths. Acquisition was underway. This is a project record, without independent registration or a hidden test server. The [24-depth study](../flow_dev.json) informed development. The 31-depth sample shares its six reference surfaces, so outcomes can be strongly correlated. The new sections use separate XY planes.
+**Archived local experiment.** The [project protocol](protocol.md) describes the selection rules. Git history supplies no independent registration. The [24-depth study](../flow_dev.json) informed development. The 31-depth sample shares its six reference surfaces, so outcomes can be strongly correlated. The new sections use separate XY planes.
 
 ## Primary comparison
 
 Among 1,470 reference locations, 1,046 had a usable measured start. Of these, 318 already had a sufficiently long forward line and 728 needed an extension. The old filter on short starts set the budget for each depth. The Flow rank used only the maximum round-trip discrepancy of its own **unsmoothed** walk. Every strict hit had to follow the assigned branch, cover the reference in return and land within six voxels of the target after 1,024 voxels. Sample spacing, drift limits and eligibility are in the [protocol](protocol.md).
 
-| Selection among 728 short starts | Reviews | Strict hits | Strict fraction |
+| Selection and path, 132 slots each | Strict | Arc within 6 | Arc within 4 |
 | --- | ---: | ---: | ---: |
-| Original 0.3 filter | 132 | 57 | 43.2% |
-| **Flow ranked by reverse error** | **132** | **92** | **69.7%** |
-| Flow on the original 132 starts | 132 | 97 | 73.5% |
-| Flow ranked by [learned priority](confidence.md) | 132 | 102 | 77.3% |
-| Single-plane graph ranked by cost | 132 | 77 | 58.3% |
-| Flow, same absolute gates as 0.3 | 161 | 113 | 70.2% |
-| Flow at up to twice the original count | 262 | 164 | 62.6% |
+| Original gate, original Ribbon | 57 | 85 | 41 |
+| Same starts, corrected Ribbon | 95 | 97 | 80 |
+| Same starts, corrected Flow | 97 | 98 | 79 |
+| Corrected Ribbon, own reverse error | 94 | 96 | 79 |
+| Corrected Flow, own reverse error | 92 | 94 | 74 |
+| Corrected Ribbon, learned score | 99 | 100 | 80 |
+| Corrected Flow, learned score | 102 | 104 | 80 |
 
-The first two rows are primary. The rest are diagnostics. Flow won on 11 depths, tied on 19 and lost on one. Twelve ties had no slots, leaving 44 short starts unreviewed in those sections. Removing any single depth leaves a gain of 24 to 37. The four biggest positive contributions account for 25 of the 35 extra hits. These deletion checks describe concentration, without assuming independent starts.
+The historical comparison was the first row against the fifth. The strict difference breaks down as **+38 for correcting Ribbon, +2 for changing the corrected walker, −5 for changing selection** in that order. These are sequential count differences. The two corrected walkers have different reverse errors. Each independently selects among all short starts with the original per-depth quota. On that rule Flow loses two to corrected Ribbon. The learned order was secondary.
 
-**What changed?** On the old slots alone the path change gained 41 matches and lost one. Reordering those candidates by the Flow return error reduced the total from 97 to 92. Taking the better number after examining the data would change the question. The learned rank gained ten hits over the primary rule here, but it did not outperform the simple rank on every dataset. Its weights and fitting script are public. There is no measured human review time in these numbers.
+Under the original gate, 28 of 85 arc matches fail at least one additional requirement. The correction smooths the coordinates and changes the sampled extent as well as progress, so these counts cannot isolate a pure distance effect. Arc agreement is a proximity and branch test against machine-grown reference geometry. Neither a physical layer switch nor readable text is directly observed.
+
+Against the old gate Flow's reverse rank won on 11 depths, tied on 19 and lost on one. Twelve ties had no slots. Four depths supplied 25 of the 35 net extra strict hits. Against corrected Ribbon's reverse rank it won on three, tied on 23 and lost on five. The local graph control gave 77/132. Flow with the old absolute gates scored 113/161 and doubling the cap gave 164/262. The latter budgets differ. [Counts by depth](../flow_paris.json) · [Selection code](../scrolljoin/compare.py)
 
 ## Geometry at identical starts
 
@@ -31,6 +33,8 @@ The first two rows are primary. The rest are diagnostics. Flow won on 11 depths,
 | Flow before progress correction | 175 | 218 | 104 |
 | Ribbon after correction | 208 | 214 | 153 |
 | **Flow after correction** | **258** | **272** | **180** |
+
+We reran the original and corrected walkers over all 31 slabs. Relaxing the address tolerance from 32 to 200 voxels while retaining connected-line identity left the arc counts in the five historical comparison rows unchanged. The median distance to the first failing four-voxel sample was 600 for corrected Ribbon and 712 for corrected Flow over all 728 short starts. These are local geometric diagnostics.
 
 All rows use the same 728 attempts. Our [graph control](../scrolljoin/contour_graph.py) follows complete trace fragments and searches for low-cost cubic joins at endpoints. It completed 665 attempts. Its 63 abstentions count as misses here. Among completed graph attempts, Flow gained 91 hits and lost 22. Flow also succeeded on 17 graph abstentions. The graph is a local control written for this study. We did not benchmark an external global unwrapping system.
 
@@ -74,7 +78,7 @@ The primary test uses a requested position which may be inside a measured track.
 | [PHerc0814](../tips_814.json) | 17 / 15,864 | 2 → 2 | No slots | — |
 | [PHerc0211](../tips_211.json) | 41 / 36,168 | 18 → 18 | 9 → 9 of 9 | 9 |
 
-Only 1.26% of Paris 4 endpoints qualify. A reviewer facing arbitrary ends should not expect the same success rate. The [actual queue](review.md) samples without references and adds spacing and measured-group checks. We have not measured the precision of that queue on unlabeled regions.
+Only 1.26% of Paris 4 endpoints qualify, on 414 reference lines. At the same 465-slot budget the arc-only counts are 326 and 378. The strict improvement includes the change in progress measurement. A reviewer facing arbitrary ends should not expect the same success rate. The [actual queue](review.md) samples without references and adds spacing and measured-group checks. We have not measured the precision of that queue on unlabeled regions.
 
 ### When a shorter extension is useful
 

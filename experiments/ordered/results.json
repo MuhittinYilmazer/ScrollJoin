@@ -1,0 +1,440 @@
+[
+  {
+    "seed": 1,
+    "protocol_sha256": "3a5ce132bca2b53505e7c0b726930a7af438799715fcd25537f1a85ac5ddd027",
+    "train_anchors_accepted": 20930,
+    "m7_tracks_points": [
+      42752,
+      1353741
+    ],
+    "knots": 193440,
+    "threshold_nodes": 2321280,
+    "results": {
+      "base": {
+        "held": {
+          "evaluated": 3522,
+          "off": 498,
+          "rejected": 0,
+          "outside_z": 0,
+          "nonfinite": 0,
+          "n_fibers": 22,
+          "pooled_off_rate": 0.141396933560477,
+          "equal_fiber_off_rate": 0.18010181597458474,
+          "runs_at_least_three": 27,
+          "adjacent_label_changes": 742
+        },
+        "lines": {
+          "points": 152139,
+          "scored": 152097,
+          "off_model": 42,
+          "n025": 91239,
+          "n05": 133893,
+          "jumps": 161,
+          "lines": 51,
+          "f025": 0.5998737647685358,
+          "f05": 0.8803132211680704,
+          "f025_cens": 0.5997081616153649,
+          "f05_cens": 0.8800701989627906,
+          "jumps_per_1k": 1.0585350138398522
+        },
+        "line_distance": {
+          "n": 19035,
+          "p50": 3.390276842739176,
+          "p95": 10.12101101625563
+        },
+        "held_distance": {
+          "n": 3522,
+          "p50": 3.329000979078018,
+          "p95": 13.13249627432488
+        },
+        "joint_cost": -25461989,
+        "moved_knots": 0,
+        "gap_min": 1.0,
+        "gap_max": 1.0
+      },
+      "chain": {
+        "held": {
+          "evaluated": 3522,
+          "off": 516,
+          "rejected": 0,
+          "outside_z": 0,
+          "nonfinite": 0,
+          "n_fibers": 22,
+          "pooled_off_rate": 0.1465076660988075,
+          "equal_fiber_off_rate": 0.17996450702287012,
+          "runs_at_least_three": 24,
+          "adjacent_label_changes": 784,
+          "fibers_fewer": 8,
+          "fibers_more": 11,
+          "off_fixed": 88,
+          "off_added": 106
+        },
+        "lines": {
+          "points": 152139,
+          "scored": 152097,
+          "off_model": 42,
+          "n025": 89593,
+          "n05": 130803,
+          "jumps": 431,
+          "lines": 51,
+          "f025": 0.5890517235711421,
+          "f05": 0.8599972386043118,
+          "f025_cens": 0.5888891079867753,
+          "f05_cens": 0.8597598248969692,
+          "jumps_per_1k": 2.8337179563042008
+        },
+        "line_distance": {
+          "n": 19035,
+          "p50": 3.060546618830625,
+          "p95": 9.387335994595354
+        },
+        "held_distance": {
+          "n": 3522,
+          "p50": 3.7646608880521413,
+          "p95": 14.564731710182809
+        },
+        "joint_cost": -26088537,
+        "moved_knots": 84967,
+        "gap_min": 0.33333333333333337,
+        "gap_max": 1.6666666666666665
+      },
+      "joint": {
+        "held": {
+          "evaluated": 3522,
+          "off": 514,
+          "rejected": 0,
+          "outside_z": 0,
+          "nonfinite": 0,
+          "n_fibers": 22,
+          "pooled_off_rate": 0.1459398069278819,
+          "equal_fiber_off_rate": 0.1795361937073847,
+          "runs_at_least_three": 27,
+          "adjacent_label_changes": 768,
+          "fibers_fewer": 8,
+          "fibers_more": 10,
+          "off_fixed": 60,
+          "off_added": 76
+        },
+        "lines": {
+          "points": 152139,
+          "scored": 152097,
+          "off_model": 42,
+          "n025": 90998,
+          "n05": 131834,
+          "jumps": 309,
+          "lines": 51,
+          "f025": 0.5982892496235954,
+          "f05": 0.8667758075438701,
+          "f025_cens": 0.5981240838969627,
+          "f05_cens": 0.8665365225221672,
+          "jumps_per_1k": 2.031598256375865
+        },
+        "line_distance": {
+          "n": 19035,
+          "p50": 3.0797559336268225,
+          "p95": 9.37273067521898
+        },
+        "held_distance": {
+          "n": 3522,
+          "p50": 3.591761753223175,
+          "p95": 13.744935483667543
+        },
+        "joint_cost": -27555622,
+        "moved_knots": 62694,
+        "gap_min": 0.33333333333333337,
+        "gap_max": 1.6666666666666665
+      },
+      "joint_no_m7": {
+        "held": {
+          "evaluated": 3522,
+          "off": 497,
+          "rejected": 0,
+          "outside_z": 0,
+          "nonfinite": 0,
+          "n_fibers": 22,
+          "pooled_off_rate": 0.1411130039750142,
+          "equal_fiber_off_rate": 0.17732321519068675,
+          "runs_at_least_three": 28,
+          "adjacent_label_changes": 736,
+          "fibers_fewer": 6,
+          "fibers_more": 4,
+          "off_fixed": 8,
+          "off_added": 7
+        },
+        "lines": {
+          "points": 152139,
+          "scored": 152097,
+          "off_model": 42,
+          "n025": 91141,
+          "n05": 133880,
+          "jumps": 163,
+          "lines": 51,
+          "f025": 0.5992294391079377,
+          "f05": 0.8802277493967665,
+          "f025_cens": 0.5990640138294586,
+          "f05_cens": 0.8799847507871091,
+          "jumps_per_1k": 1.071684517117366
+        },
+        "line_distance": {
+          "n": 19035,
+          "p50": 3.404484061216866,
+          "p95": 10.190111214818586
+        },
+        "held_distance": {
+          "n": 3522,
+          "p50": 3.3739674388587897,
+          "p95": 13.384706651599975
+        },
+        "joint_cost": -25826410,
+        "moved_knots": 4355,
+        "gap_min": 0.33333333333333337,
+        "gap_max": 1.6666666666666665
+      }
+    },
+    "tests": {
+      "base": {
+        "pooled_30": false,
+        "equal_fiber_30": false,
+        "rejections": true,
+        "n025": false,
+        "n05": false,
+        "line_distance_p50": true,
+        "line_distance_p95": true,
+        "held_distance_p50": false,
+        "held_distance_p95": false
+      },
+      "chain": {
+        "pooled_30": false,
+        "equal_fiber_30": false,
+        "rejections": true,
+        "n025": true,
+        "n05": true,
+        "line_distance_p50": false,
+        "line_distance_p95": true,
+        "held_distance_p50": true,
+        "held_distance_p95": true
+      }
+    },
+    "passed_trace_screen": false,
+    "verified_3d_events": null
+  },
+  {
+    "seed": 2,
+    "protocol_sha256": "3a5ce132bca2b53505e7c0b726930a7af438799715fcd25537f1a85ac5ddd027",
+    "train_anchors_accepted": 20930,
+    "m7_tracks_points": [
+      42752,
+      1353741
+    ],
+    "knots": 193440,
+    "threshold_nodes": 2321280,
+    "results": {
+      "base": {
+        "held": {
+          "evaluated": 3522,
+          "off": 488,
+          "rejected": 0,
+          "outside_z": 0,
+          "nonfinite": 0,
+          "n_fibers": 22,
+          "pooled_off_rate": 0.13855763770584895,
+          "equal_fiber_off_rate": 0.17339312439979207,
+          "runs_at_least_three": 27,
+          "adjacent_label_changes": 725
+        },
+        "lines": {
+          "points": 152139,
+          "scored": 152103,
+          "off_model": 36,
+          "n025": 91316,
+          "n05": 133857,
+          "jumps": 169,
+          "lines": 51,
+          "f025": 0.6003563374818379,
+          "f05": 0.8800418137709315,
+          "f025_cens": 0.6002142777328627,
+          "f05_cens": 0.8798335732455189,
+          "jumps_per_1k": 1.1110891961368283
+        },
+        "line_distance": {
+          "n": 19035,
+          "p50": 3.3720753058438597,
+          "p95": 9.888096397497714
+        },
+        "held_distance": {
+          "n": 3522,
+          "p50": 3.2637933650414843,
+          "p95": 13.16761967229929
+        },
+        "joint_cost": -25510703,
+        "moved_knots": 0,
+        "gap_min": 1.0,
+        "gap_max": 1.0
+      },
+      "chain": {
+        "held": {
+          "evaluated": 3522,
+          "off": 520,
+          "rejected": 0,
+          "outside_z": 0,
+          "nonfinite": 0,
+          "n_fibers": 22,
+          "pooled_off_rate": 0.14764338444065872,
+          "equal_fiber_off_rate": 0.17890876984233764,
+          "runs_at_least_three": 26,
+          "adjacent_label_changes": 777,
+          "fibers_fewer": 9,
+          "fibers_more": 11,
+          "off_fixed": 75,
+          "off_added": 107
+        },
+        "lines": {
+          "points": 152139,
+          "scored": 152102,
+          "off_model": 37,
+          "n025": 89395,
+          "n05": 130666,
+          "jumps": 399,
+          "lines": 51,
+          "f025": 0.5877306018329805,
+          "f05": 0.8590682568276551,
+          "f025_cens": 0.5875876665417809,
+          "f05_cens": 0.8588593325840186,
+          "jumps_per_1k": 2.6232396681174475
+        },
+        "line_distance": {
+          "n": 19035,
+          "p50": 3.0450664159808696,
+          "p95": 9.320206704021325
+        },
+        "held_distance": {
+          "n": 3522,
+          "p50": 3.692621736741576,
+          "p95": 14.186864185958674
+        },
+        "joint_cost": -26127265,
+        "moved_knots": 85121,
+        "gap_min": 0.33333333333333337,
+        "gap_max": 1.6666666666666665
+      },
+      "joint": {
+        "held": {
+          "evaluated": 3522,
+          "off": 496,
+          "rejected": 0,
+          "outside_z": 0,
+          "nonfinite": 0,
+          "n_fibers": 22,
+          "pooled_off_rate": 0.1408290743895514,
+          "equal_fiber_off_rate": 0.17267402274783406,
+          "runs_at_least_three": 27,
+          "adjacent_label_changes": 742,
+          "fibers_fewer": 8,
+          "fibers_more": 9,
+          "off_fixed": 63,
+          "off_added": 71
+        },
+        "lines": {
+          "points": 152139,
+          "scored": 152103,
+          "off_model": 36,
+          "n025": 90915,
+          "n05": 131901,
+          "jumps": 332,
+          "lines": 51,
+          "f025": 0.5977199660756198,
+          "f05": 0.8671821068617976,
+          "f025_cens": 0.5975785301599196,
+          "f05_cens": 0.8669769092737563,
+          "jumps_per_1k": 2.182731438564657
+        },
+        "line_distance": {
+          "n": 19035,
+          "p50": 3.0398637573875225,
+          "p95": 9.31533908076888
+        },
+        "held_distance": {
+          "n": 3522,
+          "p50": 3.515945578098853,
+          "p95": 13.500177075488036
+        },
+        "joint_cost": -27596926,
+        "moved_knots": 63173,
+        "gap_min": 0.33333333333333337,
+        "gap_max": 1.6666666666666665
+      },
+      "joint_no_m7": {
+        "held": {
+          "evaluated": 3522,
+          "off": 488,
+          "rejected": 0,
+          "outside_z": 0,
+          "nonfinite": 0,
+          "n_fibers": 22,
+          "pooled_off_rate": 0.13855763770584895,
+          "equal_fiber_off_rate": 0.1743946872644788,
+          "runs_at_least_three": 28,
+          "adjacent_label_changes": 725,
+          "fibers_fewer": 3,
+          "fibers_more": 4,
+          "off_fixed": 6,
+          "off_added": 6
+        },
+        "lines": {
+          "points": 152139,
+          "scored": 152103,
+          "off_model": 36,
+          "n025": 91216,
+          "n05": 133881,
+          "jumps": 172,
+          "lines": 51,
+          "f025": 0.5996988882533546,
+          "f05": 0.8801996015857675,
+          "f025_cens": 0.5995569840737747,
+          "f05_cens": 0.8799913237237,
+          "jumps_per_1k": 1.1308126729913281
+        },
+        "line_distance": {
+          "n": 19035,
+          "p50": 3.384807908203047,
+          "p95": 9.970941072149799
+        },
+        "held_distance": {
+          "n": 3522,
+          "p50": 3.30543170586301,
+          "p95": 13.430002443157747
+        },
+        "joint_cost": -25878594,
+        "moved_knots": 4399,
+        "gap_min": 0.33333333333333337,
+        "gap_max": 1.6666666666666665
+      }
+    },
+    "tests": {
+      "base": {
+        "pooled_30": false,
+        "equal_fiber_30": false,
+        "rejections": true,
+        "n025": false,
+        "n05": false,
+        "line_distance_p50": true,
+        "line_distance_p95": true,
+        "held_distance_p50": false,
+        "held_distance_p95": false
+      },
+      "chain": {
+        "pooled_30": false,
+        "equal_fiber_30": false,
+        "rejections": true,
+        "n025": true,
+        "n05": true,
+        "line_distance_p50": true,
+        "line_distance_p95": true,
+        "held_distance_p50": true,
+        "held_distance_p95": true
+      }
+    },
+    "passed_trace_screen": false,
+    "verified_3d_events": null
+  }
+]

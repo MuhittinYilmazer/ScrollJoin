@@ -1,0 +1,1166 @@
+{
+  "protocol_sha256": "5aebaeb44240cfb30b3943edfd17243df1ad27867a2c09830a2bd91d16d44725",
+  "grid_lock_sha256": "e3093e3217282e61b6084bcaa75fd96a0d16258576664352b2fd81cd990a0078",
+  "training_sha256": "626893fe1cf4833b4decdaa4cd7b46e0d9439450f8f40a93a7c26f95832337f7",
+  "validated_all_official_counts": true,
+  "passed": false,
+  "held": {
+    "fibers": 22,
+    "agree": {
+      "records": 3522,
+      "wrong": [
+        498,
+        488
+      ],
+      "both_wrong": 453,
+      "both_wrong_same_nonzero_integer": 449,
+      "d_50_95_99_max": [
+        0.02607618994241001,
+        0.10804261751101016,
+        0.1895440532008986,
+        0.43471106281704763
+      ],
+      "d_at_least_half": 0,
+      "d_at_least_half_but_circular_below_tenth": 0,
+      "d_below_0.05": {
+        "records": 2627,
+        "wrong": [
+          322,
+          320
+        ],
+        "both_wrong": 307,
+        "same_wrong_integer": 307
+      },
+      "d_below_0.1": {
+        "records": 3303,
+        "wrong": [
+          435,
+          436
+        ],
+        "both_wrong": 408,
+        "same_wrong_integer": 407
+      }
+    },
+    "rejected": [
+      0,
+      0
+    ],
+    "plus_one_turn_wrong": [
+      3284,
+      3290
+    ],
+    "exposure": {
+      "nearest_train_le64": {
+        "records": 1378,
+        "wrong": [
+          232,
+          234
+        ]
+      },
+      "nearest_train_gt64": {
+        "records": 2144,
+        "wrong": [
+          266,
+          254
+        ]
+      }
+    },
+    "allocation": {
+      "sample_budget": {
+        "budget": 1761,
+        "oracle_pooled_count": 784,
+        "random_05_50_95": {
+          "capture": [
+            0.36004056795131845,
+            0.5141987829614605,
+            0.6673427991886409
+          ],
+          "records": [
+            1700.0,
+            1746.0,
+            1760.0
+          ],
+          "equal_fiber_capture": [
+            0.36376889465814727,
+            0.5751083724216357,
+            0.7691695796363062
+          ]
+        },
+        "policies": {
+          "disagreement": {
+            "by_seed": [
+              336,
+              323
+            ],
+            "capture": 0.6683569979716024,
+            "fibers": 13,
+            "records": 1654,
+            "equal_fiber_capture": 0.7620567839916854,
+            "random_at_least_as_high": 0.0498046875,
+            "leave_one_out_range": [
+              0.6068012752391073,
+              0.7471655328798186
+            ]
+          },
+          "circular": {
+            "by_seed": [
+              336,
+              323
+            ],
+            "capture": 0.6683569979716024,
+            "fibers": 13,
+            "records": 1654,
+            "equal_fiber_capture": 0.7620567839916854,
+            "random_at_least_as_high": 0.0498046875,
+            "leave_one_out_range": [
+              0.6068012752391073,
+              0.7471655328798186
+            ]
+          },
+          "different_turn": {
+            "by_seed": [
+              353,
+              345
+            ],
+            "capture": 0.7079107505070994,
+            "fibers": 12,
+            "records": 1754,
+            "equal_fiber_capture": 0.6604105561445663,
+            "random_at_least_as_high": 0.017852783203125,
+            "leave_one_out_range": [
+              0.6793103448275862,
+              0.7683673469387755
+            ]
+          },
+          "margin": {
+            "by_seed": [
+              390,
+              383
+            ],
+            "capture": 0.783975659229209,
+            "fibers": 14,
+            "records": 1731,
+            "equal_fiber_capture": 0.8789537520449353,
+            "random_at_least_as_high": 0.000213623046875,
+            "leave_one_out_range": [
+              0.7689655172413793,
+              0.8033648790746583
+            ]
+          },
+          "outer_radius": {
+            "by_seed": [
+              301,
+              295
+            ],
+            "capture": 0.6044624746450304,
+            "fibers": 13,
+            "records": 1732,
+            "equal_fiber_capture": 0.7038008833419591,
+            "random_at_least_as_high": 0.175262451171875,
+            "leave_one_out_range": [
+              0.5517241379310345,
+              0.7530186608122942
+            ]
+          },
+          "train_distance": {
+            "by_seed": [
+              138,
+              131
+            ],
+            "capture": 0.27281947261663286,
+            "fibers": 9,
+            "records": 1747,
+            "equal_fiber_capture": 0.26842273685400625,
+            "random_at_least_as_high": 0.9971923828125,
+            "leave_one_out_range": [
+              0.25792811839323465,
+              0.4247697031729785
+            ]
+          },
+          "train_8nn_off": {
+            "by_seed": [
+              324,
+              312
+            ],
+            "capture": 0.6450304259634888,
+            "fibers": 14,
+            "records": 1757,
+            "equal_fiber_capture": 0.6887428944599213,
+            "random_at_least_as_high": 0.085540771484375,
+            "leave_one_out_range": [
+              0.503448275862069,
+              0.6855670103092784
+            ]
+          },
+          "length": {
+            "by_seed": [
+              131,
+              127
+            ],
+            "capture": 0.2616632860040568,
+            "fibers": 6,
+            "records": 1745,
+            "equal_fiber_capture": 0.11362961214174444,
+            "random_at_least_as_high": 0.998291015625,
+            "leave_one_out_range": [
+              0.22185430463576158,
+              0.36414253897550114
+            ]
+          },
+          "spread": {
+            "by_seed": [
+              385,
+              379
+            ],
+            "capture": 0.7748478701825557,
+            "fibers": 13,
+            "records": 1724,
+            "equal_fiber_capture": 0.8466232719067891,
+            "random_at_least_as_high": 0.00048828125,
+            "leave_one_out_range": [
+              0.7585034013605442,
+              0.7950907150480256
+            ]
+          },
+          "timestamp": {
+            "by_seed": [
+              188,
+              182
+            ],
+            "capture": 0.3752535496957404,
+            "fibers": 12,
+            "records": 1754,
+            "equal_fiber_capture": 0.436393695242835,
+            "random_at_least_as_high": 0.930267333984375,
+            "leave_one_out_range": [
+              0.34011299435028247,
+              0.4759467758444217
+            ]
+          },
+          "diversity": {
+            "by_seed": [
+              215,
+              213
+            ],
+            "capture": 0.4340770791075051,
+            "fibers": 11,
+            "records": 1760,
+            "equal_fiber_capture": 0.49388080356894676,
+            "random_at_least_as_high": 0.80059814453125,
+            "leave_one_out_range": [
+              0.36976506639427986,
+              0.4834578441835646
+            ]
+          }
+        },
+        "passed": false
+      },
+      "item_budget": {
+        "budget": 11,
+        "oracle_pooled_count": 797,
+        "random_05_50_95": {
+          "capture": [
+            0.36511156186612576,
+            0.49949290060851925,
+            0.6369168356997972
+          ],
+          "records": [
+            1369.0,
+            1759.0,
+            2154.0
+          ],
+          "equal_fiber_capture": [
+            0.362593730951892,
+            0.5004306192027856,
+            0.637054192893304
+          ]
+        },
+        "policies": {
+          "disagreement": {
+            "by_seed": [
+              289,
+              276
+            ],
+            "capture": 0.5730223123732252,
+            "fibers": 11,
+            "records": 1507,
+            "equal_fiber_capture": 0.6339749158688631,
+            "random_at_least_as_high": 0.195831298828125,
+            "leave_one_out_range": [
+              0.5160919540229885,
+              0.6043083900226758
+            ]
+          },
+          "circular": {
+            "by_seed": [
+              289,
+              276
+            ],
+            "capture": 0.5730223123732252,
+            "fibers": 11,
+            "records": 1507,
+            "equal_fiber_capture": 0.6339749158688631,
+            "random_at_least_as_high": 0.195831298828125,
+            "leave_one_out_range": [
+              0.5160919540229885,
+              0.6043083900226758
+            ]
+          },
+          "different_turn": {
+            "by_seed": [
+              355,
+              346
+            ],
+            "capture": 0.7109533468559838,
+            "fibers": 11,
+            "records": 1784,
+            "equal_fiber_capture": 0.6397694776011215,
+            "random_at_least_as_high": 0.0037841796875,
+            "leave_one_out_range": [
+              0.6626016260162602,
+              0.7088866189989785
+            ]
+          },
+          "margin": {
+            "by_seed": [
+              371,
+              364
+            ],
+            "capture": 0.7454361054766734,
+            "fibers": 11,
+            "records": 1582,
+            "equal_fiber_capture": 0.7153636232384564,
+            "random_at_least_as_high": 0.000701904296875,
+            "leave_one_out_range": [
+              0.7114942528735633,
+              0.7513340448239061
+            ]
+          },
+          "outer_radius": {
+            "by_seed": [
+              266,
+              258
+            ],
+            "capture": 0.5314401622718052,
+            "fibers": 11,
+            "records": 1165,
+            "equal_fiber_capture": 0.6704907881400372,
+            "random_at_least_as_high": 0.35601806640625,
+            "leave_one_out_range": [
+              0.4146341463414634,
+              0.5285714285714286
+            ]
+          },
+          "train_distance": {
+            "by_seed": [
+              197,
+              188
+            ],
+            "capture": 0.39046653144016225,
+            "fibers": 11,
+            "records": 2007,
+            "equal_fiber_capture": 0.37172401906402697,
+            "random_at_least_as_high": 0.9068603515625,
+            "leave_one_out_range": [
+              0.32090395480225986,
+              0.42528735632183906
+            ]
+          },
+          "train_8nn_off": {
+            "by_seed": [
+              267,
+              255
+            ],
+            "capture": 0.5294117647058824,
+            "fibers": 11,
+            "records": 1506,
+            "equal_fiber_capture": 0.5305390108952537,
+            "random_at_least_as_high": 0.36456298828125,
+            "leave_one_out_range": [
+              0.4666666666666667,
+              0.546485260770975
+            ]
+          },
+          "length": {
+            "by_seed": [
+              243,
+              236
+            ],
+            "capture": 0.48580121703853957,
+            "fibers": 11,
+            "records": 2598,
+            "equal_fiber_capture": 0.28164344344582576,
+            "random_at_least_as_high": 0.568817138671875,
+            "leave_one_out_range": [
+              0.41724137931034483,
+              0.49206349206349204
+            ]
+          },
+          "spread": {
+            "by_seed": [
+              361,
+              357
+            ],
+            "capture": 0.7281947261663286,
+            "fibers": 11,
+            "records": 1408,
+            "equal_fiber_capture": 0.8104989527078981,
+            "random_at_least_as_high": 0.001678466796875,
+            "leave_one_out_range": [
+              0.6483739837398373,
+              0.7262512768130746
+            ]
+          },
+          "timestamp": {
+            "by_seed": [
+              167,
+              163
+            ],
+            "capture": 0.33468559837728196,
+            "fibers": 11,
+            "records": 1483,
+            "equal_fiber_capture": 0.41741419303676264,
+            "random_at_least_as_high": 0.979400634765625,
+            "leave_one_out_range": [
+              0.25875706214689265,
+              0.3333333333333333
+            ]
+          },
+          "diversity": {
+            "by_seed": [
+              231,
+              227
+            ],
+            "capture": 0.4645030425963489,
+            "fibers": 11,
+            "records": 1809,
+            "equal_fiber_capture": 0.5128775156031873,
+            "random_at_least_as_high": 0.662933349609375,
+            "leave_one_out_range": [
+              0.3283740701381509,
+              0.4796137339055794
+            ]
+          }
+        },
+        "passed": false
+      }
+    },
+    "exploratory": {
+      "exhaustive": {
+        "max_pooled_half_records": 784,
+        "min_records_90pct_each": 2461,
+        "min_records_all": 3522
+      },
+      "records": {
+        "disagreement": {
+          "cost_fraction": 0.4696195343554798,
+          "records": 1654,
+          "by_seed": [
+            336,
+            323
+          ],
+          "capture": 0.6683569979716024,
+          "near": {
+            "records": 511,
+            "by_seed": [
+              132,
+              128
+            ],
+            "capture": 0.5579399141630901
+          },
+          "far": {
+            "records": 1143,
+            "by_seed": [
+              204,
+              195
+            ],
+            "capture": 0.7673076923076924
+          }
+        },
+        "margin": {
+          "cost_fraction": 0.49148211243611584,
+          "records": 1731,
+          "by_seed": [
+            390,
+            383
+          ],
+          "capture": 0.783975659229209,
+          "near": {
+            "records": 680,
+            "by_seed": [
+              179,
+              179
+            ],
+            "capture": 0.7682403433476395
+          },
+          "far": {
+            "records": 1051,
+            "by_seed": [
+              211,
+              204
+            ],
+            "capture": 0.7980769230769231
+          }
+        },
+        "spread": {
+          "cost_fraction": 0.4894946053378762,
+          "records": 1724,
+          "by_seed": [
+            385,
+            379
+          ],
+          "capture": 0.7748478701825557,
+          "near": {
+            "records": 653,
+            "by_seed": [
+              179,
+              179
+            ],
+            "capture": 0.7682403433476395
+          },
+          "far": {
+            "records": 1071,
+            "by_seed": [
+              206,
+              200
+            ],
+            "capture": 0.7807692307692308
+          }
+        },
+        "diversity": {
+          "cost_fraction": 0.4997160704145372,
+          "records": 1760,
+          "by_seed": [
+            215,
+            213
+          ],
+          "capture": 0.4340770791075051,
+          "near": {
+            "records": 711,
+            "by_seed": [
+              105,
+              107
+            ],
+            "capture": 0.45493562231759654
+          },
+          "far": {
+            "records": 1049,
+            "by_seed": [
+              110,
+              106
+            ],
+            "capture": 0.4153846153846154
+          }
+        },
+        "timestamp": {
+          "cost_fraction": 0.49801249290176036,
+          "records": 1754,
+          "by_seed": [
+            188,
+            182
+          ],
+          "capture": 0.3752535496957404,
+          "near": {
+            "records": 753,
+            "by_seed": [
+              92,
+              92
+            ],
+            "capture": 0.3948497854077253
+          },
+          "far": {
+            "records": 1001,
+            "by_seed": [
+              96,
+              90
+            ],
+            "capture": 0.3576923076923077
+          }
+        },
+        "margin_s2": {
+          "cost_fraction": 0.49148211243611584,
+          "records": 1731,
+          "by_seed": [
+            390,
+            383
+          ],
+          "capture": 0.783975659229209,
+          "near": {
+            "records": 680,
+            "by_seed": [
+              179,
+              179
+            ],
+            "capture": 0.7682403433476395
+          },
+          "far": {
+            "records": 1051,
+            "by_seed": [
+              211,
+              204
+            ],
+            "capture": 0.7980769230769231
+          }
+        }
+      },
+      "length": {
+        "disagreement": {
+          "cost_fraction": 0.4972024058441068,
+          "records": 1762,
+          "by_seed": [
+            343,
+            331
+          ],
+          "capture": 0.6835699797160243
+        },
+        "margin": {
+          "cost_fraction": 0.49918490020044687,
+          "records": 1776,
+          "by_seed": [
+            393,
+            386
+          ],
+          "capture": 0.7900608519269777
+        },
+        "spread": {
+          "cost_fraction": 0.49601548228687037,
+          "records": 1766,
+          "by_seed": [
+            391,
+            382
+          ],
+          "capture": 0.783975659229209
+        },
+        "diversity": {
+          "cost_fraction": 0.49343091175181397,
+          "records": 1734,
+          "by_seed": [
+            224,
+            221
+          ],
+          "capture": 0.4513184584178499
+        },
+        "timestamp": {
+          "cost_fraction": 0.49715951379499296,
+          "records": 1754,
+          "by_seed": [
+            188,
+            182
+          ],
+          "capture": 0.3752535496957404
+        },
+        "margin_s2": {
+          "cost_fraction": 0.49918490020044687,
+          "records": 1776,
+          "by_seed": [
+            393,
+            386
+          ],
+          "capture": 0.7900608519269777
+        }
+      },
+      "length_plus_setup": {
+        "disagreement": {
+          "cost_fraction": 0.49860222478526744,
+          "records": 1609,
+          "by_seed": [
+            333,
+            320
+          ],
+          "capture": 0.6622718052738337
+        },
+        "margin": {
+          "cost_fraction": 0.49697080937236315,
+          "records": 1603,
+          "by_seed": [
+            375,
+            367
+          ],
+          "capture": 0.7525354969574036
+        },
+        "spread": {
+          "cost_fraction": 0.4968563029390153,
+          "records": 1604,
+          "by_seed": [
+            374,
+            371
+          ],
+          "capture": 0.755578093306288
+        },
+        "diversity": {
+          "cost_fraction": 0.4966347739963795,
+          "records": 1734,
+          "by_seed": [
+            224,
+            221
+          ],
+          "capture": 0.4513184584178499
+        },
+        "timestamp": {
+          "cost_fraction": 0.4993569608147021,
+          "records": 1616,
+          "by_seed": [
+            218,
+            216
+          ],
+          "capture": 0.44016227180527384
+        },
+        "margin_s2": {
+          "cost_fraction": 0.4967713984823193,
+          "records": 1602,
+          "by_seed": [
+            379,
+            372
+          ],
+          "capture": 0.7616632860040567
+        }
+      }
+    }
+  },
+  "lines": {
+    "lines": 51,
+    "agree": {
+      "records": 152139,
+      "wrong": [
+        18246,
+        18282
+      ],
+      "both_wrong": 16367,
+      "both_wrong_same_nonzero_integer": 16297,
+      "d_50_95_99_max": [
+        0.02903727184212812,
+        0.10244573893860717,
+        0.1564076876697815,
+        2.912776238114425
+      ],
+      "d_at_least_half": 62,
+      "d_at_least_half_but_circular_below_tenth": 13,
+      "d_below_0.05": {
+        "records": 111249,
+        "wrong": [
+          11870,
+          11845
+        ],
+        "both_wrong": 11132,
+        "same_wrong_integer": 11128
+      },
+      "d_below_0.1": {
+        "records": 143893,
+        "wrong": [
+          16497,
+          16499
+        ],
+        "both_wrong": 15031,
+        "same_wrong_integer": 15008
+      }
+    }
+  },
+  "grid": {
+    "eligible": 7980,
+    "budget": 3990,
+    "held": {
+      "observed_eligible_bins": 973,
+      "records": 3522,
+      "wrong": [
+        498,
+        488
+      ],
+      "eligible_records": 3499,
+      "eligible_wrong": [
+        497,
+        488
+      ],
+      "policies": {
+        "disagreement": {
+          "records": 1083,
+          "by_seed": [
+            199,
+            193
+          ],
+          "capture": 0.3975659229208925
+        },
+        "circular": {
+          "records": 1080,
+          "by_seed": [
+            198,
+            192
+          ],
+          "capture": 0.39553752535496955
+        },
+        "different_turn": {
+          "records": 1262,
+          "by_seed": [
+            206,
+            205
+          ],
+          "capture": 0.41683569979716023
+        },
+        "margin": {
+          "records": 1799,
+          "by_seed": [
+            217,
+            215
+          ],
+          "capture": 0.4381338742393509
+        },
+        "outer_radius": {
+          "records": 1447,
+          "by_seed": [
+            258,
+            249
+          ],
+          "capture": 0.5141987829614605
+        },
+        "train_distance": {
+          "records": 1311,
+          "by_seed": [
+            136,
+            132
+          ],
+          "capture": 0.2718052738336714
+        },
+        "train_8nn_off": {
+          "records": 1649,
+          "by_seed": [
+            265,
+            257
+          ],
+          "capture": 0.5294117647058824
+        },
+        "z_ends": {
+          "records": 1223,
+          "by_seed": [
+            174,
+            174
+          ],
+          "capture": 0.35294117647058826
+        },
+        "curvature": {
+          "records": 1791,
+          "by_seed": [
+            264,
+            261
+          ],
+          "capture": 0.5324543610547667
+        },
+        "diversity": {
+          "records": 1828,
+          "by_seed": [
+            260,
+            253
+          ],
+          "capture": 0.5202839756592292
+        }
+      },
+      "random_capture_05_50_95": [
+        0.4523326572008118,
+        0.5000000000000007,
+        0.5486815415821507
+      ],
+      "passed": false
+    },
+    "line_half": {
+      "observed_eligible_bins": 1105,
+      "records": 152139,
+      "wrong": [
+        18246,
+        18282
+      ],
+      "eligible_records": 152078,
+      "eligible_wrong": [
+        18228,
+        18262
+      ],
+      "policies": {
+        "disagreement": {
+          "records": 58849,
+          "by_seed": [
+            7940,
+            7955
+          ],
+          "capture": 0.4351456416995182
+        },
+        "circular": {
+          "records": 58464,
+          "by_seed": [
+            7886,
+            7898
+          ],
+          "capture": 0.43210687691633815
+        },
+        "different_turn": {
+          "records": 52845,
+          "by_seed": [
+            6538,
+            6578
+          ],
+          "capture": 0.3590670170827858
+        },
+        "margin": {
+          "records": 78944,
+          "by_seed": [
+            8841,
+            8827
+          ],
+          "capture": 0.48368374945247483
+        },
+        "outer_radius": {
+          "records": 151492,
+          "by_seed": [
+            18075,
+            18098
+          ],
+          "capture": 0.9902814279456855
+        },
+        "train_distance": {
+          "records": 43144,
+          "by_seed": [
+            4657,
+            4681
+          ],
+          "capture": 0.2556395094174332
+        },
+        "train_8nn_off": {
+          "records": 67058,
+          "by_seed": [
+            8105,
+            8122
+          ],
+          "capture": 0.44423455978975035
+        },
+        "z_ends": {
+          "records": 27994,
+          "by_seed": [
+            3207,
+            3214
+          ],
+          "capture": 0.17578296101620675
+        },
+        "curvature": {
+          "records": 82501,
+          "by_seed": [
+            9725,
+            9753
+          ],
+          "capture": 0.5332347787998248
+        },
+        "diversity": {
+          "records": 83508,
+          "by_seed": [
+            10116,
+            10160
+          ],
+          "capture": 0.5550810337275515
+        }
+      },
+      "random_capture_05_50_95": [
+        0.45988693604905817,
+        0.4994524748138416,
+        0.5382104139290411
+      ],
+      "passed": false
+    },
+    "line_quarter": {
+      "observed_eligible_bins": 1105,
+      "records": 152139,
+      "wrong": [
+        60900,
+        60823
+      ],
+      "eligible_records": 152078,
+      "eligible_wrong": [
+        60860,
+        60782
+      ],
+      "policies": {
+        "disagreement": {
+          "records": 58849,
+          "by_seed": [
+            24384,
+            24423
+          ],
+          "capture": 0.40096777108681186
+        },
+        "circular": {
+          "records": 58464,
+          "by_seed": [
+            24222,
+            24264
+          ],
+          "capture": 0.3983306359521208
+        },
+        "different_turn": {
+          "records": 52845,
+          "by_seed": [
+            21294,
+            21222
+          ],
+          "capture": 0.3492848516714179
+        },
+        "margin": {
+          "records": 78944,
+          "by_seed": [
+            30752,
+            30667
+          ],
+          "capture": 0.504580071145141
+        },
+        "outer_radius": {
+          "records": 151492,
+          "by_seed": [
+            60500,
+            60422
+          ],
+          "capture": 0.9934194852246494
+        },
+        "train_distance": {
+          "records": 43144,
+          "by_seed": [
+            16627,
+            16570
+          ],
+          "capture": 0.2727257790228634
+        },
+        "train_8nn_off": {
+          "records": 67058,
+          "by_seed": [
+            26860,
+            26854
+          ],
+          "capture": 0.4412806125383042
+        },
+        "z_ends": {
+          "records": 27994,
+          "by_seed": [
+            10885,
+            10913
+          ],
+          "capture": 0.1790787279314509
+        },
+        "curvature": {
+          "records": 82501,
+          "by_seed": [
+            33044,
+            32988
+          ],
+          "capture": 0.5424775925667293
+        },
+        "diversity": {
+          "records": 83508,
+          "by_seed": [
+            33570,
+            33442
+          ],
+          "capture": 0.5505286593330759
+        }
+      },
+      "random_capture_05_50_95": [
+        0.46597191985080866,
+        0.49935098543414125,
+        0.531916728966588
+      ],
+      "passed": false
+    },
+    "line_jumps": {
+      "observed_eligible_bins": 1105,
+      "records": 152139,
+      "wrong": [
+        161,
+        169
+      ],
+      "eligible_records": 152078,
+      "eligible_wrong": [
+        160,
+        168
+      ],
+      "policies": {
+        "disagreement": {
+          "records": 58849,
+          "by_seed": [
+            65,
+            73
+          ],
+          "capture": 0.41818181818181815
+        },
+        "circular": {
+          "records": 58464,
+          "by_seed": [
+            65,
+            73
+          ],
+          "capture": 0.41818181818181815
+        },
+        "different_turn": {
+          "records": 52845,
+          "by_seed": [
+            71,
+            77
+          ],
+          "capture": 0.4484848484848485
+        },
+        "margin": {
+          "records": 78944,
+          "by_seed": [
+            74,
+            79
+          ],
+          "capture": 0.4636363636363636
+        },
+        "outer_radius": {
+          "records": 151492,
+          "by_seed": [
+            158,
+            168
+          ],
+          "capture": 0.9878787878787879
+        },
+        "train_distance": {
+          "records": 43144,
+          "by_seed": [
+            28,
+            29
+          ],
+          "capture": 0.17272727272727273
+        },
+        "train_8nn_off": {
+          "records": 67058,
+          "by_seed": [
+            91,
+            93
+          ],
+          "capture": 0.5575757575757576
+        },
+        "z_ends": {
+          "records": 27994,
+          "by_seed": [
+            28,
+            31
+          ],
+          "capture": 0.1787878787878788
+        },
+        "curvature": {
+          "records": 82501,
+          "by_seed": [
+            95,
+            88
+          ],
+          "capture": 0.5545454545454546
+        },
+        "diversity": {
+          "records": 83508,
+          "by_seed": [
+            92,
+            100
+          ],
+          "capture": 0.5818181818181818
+        }
+      },
+      "random_capture_05_50_95": [
+        0.4000000000000001,
+        0.4969696969696969,
+        0.5909090909090907
+      ],
+      "passed": false
+    }
+  }
+}

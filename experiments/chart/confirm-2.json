@@ -1,0 +1,49 @@
+{
+  "checks": {
+    "villa": {
+      "quads": 15220,
+      "changed_flags": 724,
+      "affected": 4,
+      "max_change": 494,
+      "changed_eligibility": 3,
+      "written": 8518,
+      "changed_source": 1496
+    },
+    "angular": {
+      "quads": 15220,
+      "changed_flags": 0,
+      "affected": 0,
+      "max_change": 0,
+      "changed_eligibility": 0,
+      "written": 9687,
+      "changed_source": 0
+    }
+  },
+  "original": {
+    "villa": 16,
+    "villa_veto": 15,
+    "canonical": 16,
+    "canonical_veto": 15,
+    "angular": 18,
+    "villa_short": 16
+  },
+  "common": 16,
+  "induced": [
+    {
+      "villa": 7,
+      "villa_veto": 0,
+      "canonical": 6,
+      "canonical_veto": 0,
+      "angular": 0,
+      "villa_short": 5
+    },
+    {
+      "villa": 0,
+      "villa_veto": 0,
+      "canonical": 0,
+      "canonical_veto": 0,
+      "angular": 0,
+      "villa_short": 0
+    }
+  ]
+}

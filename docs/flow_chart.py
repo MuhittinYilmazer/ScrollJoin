@@ -1,4 +1,4 @@
-"""Build the prospective Paris 4 aggregate chart without external dependencies."""
+"""Build the Paris 4 aggregate chart without external dependencies."""
 from __future__ import annotations
 
 import argparse
@@ -22,13 +22,13 @@ def check_data(data: dict) -> dict:
     total = data["total"]
     depths = data["by_depth"]
     if len(depths) != 31:
-        raise ValueError(f"expected 31 prospective depths, found {len(depths)}")
+        raise ValueError(f"expected 31 depths, found {len(depths)}")
     n_all = int(total["short"])
     depth_sum = sum(int(record["short"]) for record in depths.values())
     if depth_sum != n_all:
         raise ValueError(f"short-start total mismatch: depths sum to {depth_sum}, total is {n_all}")
 
-    gate_hits, gate_n = count_at(total, "original_gate")
+    gate_hits, gate_n = count_at(total, "ribbon_reverse")
     ranked_hits, ranked_n = count_at(total, "flow_reverse")
     if gate_n != ranked_n:
         raise ValueError("selection comparison must use the same review count")
@@ -99,18 +99,18 @@ def render_svg(summary: dict) -> str:
 
     pieces = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="chart-title chart-desc">',
-        '<title id="chart-title">More strict path hits with Flow at the same review count</title>',
-        f'<desc id="chart-desc">Across {summary["depths"]} prospective PHercParis4 depths, Flow ranking finds {ranked_hits} strict hits in {ranked_n} review slots compared with {gate_hits} for the old gate. On the same {n_all} short starts, the original walk has {original_hits} hits, smoothed Ribbon has {ribbon_hits}, the contour graph has {graph_hits} with {graph_abstain} abstentions counted as misses, and Flow has {flow_hits}. Paired gains and losses are shown below.</desc>',
+        '<title id="chart-title">Corrected Ribbon and Flow at equal review counts</title>',
+        f'<desc id="chart-desc">Across {summary["depths"]} PHercParis4 depths, Flow ranking finds {ranked_hits} strict hits in {ranked_n} review slots compared with {gate_hits} for corrected Ribbon by reverse error. On the same {n_all} short starts, the original walk has {original_hits} hits, smoothed Ribbon has {ribbon_hits}, the contour graph has {graph_hits} with {graph_abstain} abstentions counted as misses, and Flow has {flow_hits}. Paired gains and losses are shown below.</desc>',
         '<style>',
         ':root { color-scheme: light dark; --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --line:#d0d7de; --track:#eaeef2; --card:#f6f8fa; --old:#6e7781; --ribbon:#8250df; --graph:#bf8700; --flow:#07847c; --select:#1f6feb; }',
         '@media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#30363d; --track:#21262d; --card:#161b22; --old:#8b949e; --ribbon:#bc8cff; --graph:#e3b341; --flow:#39c5bb; --select:#58a6ff; } }',
         'text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }',
         '</style>',
         '<rect width="800" height="656" fill="var(--bg)"/>',
-        label(40, 48, f"Strict path hits across {summary['depths']} prospective depths", 25, weight=700),
+        label(40, 48, f"Strict path hits across {summary['depths']} depths", 25, weight=700),
         label(40, 75, "PHercParis4 · 1,024-voxel target · short starts only", 14, "var(--muted)"),
         '<rect x="32" y="96" width="736" height="151" rx="12" fill="var(--card)" stroke="var(--line)"/>',
-        label(52, 122, f"SELECTION  ·  same {gate_n}-review budget", 12, "var(--muted)", 700),
+        label(52, 122, f"REVERSE ERROR  ·  same {gate_n}-review budget", 12, "var(--muted)", 700),
         label(52, 145, f"{gate_hits} / {gate_n}", 15, "var(--old)", 700),
         rect(155, 134, 348, 12, "var(--track)", 6),
         rect(155, 134, 348 * gate_hits / gate_n, 12, "var(--old)", 6),
@@ -118,10 +118,10 @@ def render_svg(summary: dict) -> str:
         rect(155, 170, 348, 12, "var(--track)", 6),
         rect(155, 170, 348 * ranked_hits / ranked_n, 12, "var(--select)", 6),
         label(155, 205, "strict hits among reviewed starts", 12, "var(--muted)"),
-        label(577, 159, f"+{gain}", 34, "var(--flow)", 750),
+        label(577, 159, f"{gain:+d}", 34, "var(--flow)", 750),
         label(578, 182, "strict hits", 13, "var(--muted)", 600),
         label(578, 203, f"{gate_rate:.0f}% → {ranked_rate:.0f}%", 14, "var(--fg)", 650),
-        label(52, 229, "Old gate  →  Flow-ranked starts. The two lists can differ.", 12, "var(--muted)"),
+        label(52, 229, "Corrected Ribbon → corrected Flow, each ranked by its own reverse error.", 12, "var(--muted)"),
         label(40, 280, f"GEOMETRY  ·  same {n_all} short starts", 16, weight=700),
         label(40, 301, "All methods share a denominator. Graph abstentions count as misses.", 12, "var(--muted)"),
         label(637, 301, "paired gains / losses", 10, "var(--muted)", 700),

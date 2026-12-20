@@ -1,6 +1,8 @@
 # Does the spiral fit change when we add ScrollJoin groups?
 
-We used the [current villa model at a pinned revision](https://github.com/ScrollPrize/villa/tree/728f25be9a086c530cfaed82836b3da0036dc1db/spiral-fitting) on two short PHercParis4 windows. The [protocol](https://github.com/MuhittinYilmazer/ScrollJoin/blob/d9f59ed9942d263ef77fb8d3c67a80943545fc00/docs/fit_protocol.md) was fixed before scoring. We had already studied these reference regions. We selected them for their concentration of human annotations, so this is an exploratory downstream test.
+We used the [pinned Villa model](https://github.com/ScrollPrize/villa/tree/728f25be9a086c530cfaed82836b3da0036dc1db/spiral-fitting) on two short PHercParis4 windows. The [protocol](https://github.com/MuhittinYilmazer/ScrollJoin/blob/d9f59ed9942d263ef77fb8d3c67a80943545fc00/docs/fit_protocol.md) was fixed before scoring. We had already studied these reference regions. We selected them for their concentration of human annotations, so this is an exploratory downstream test.
+
+**Decision.** Stop adding Flow groups. At equal extra supervision from existing rows, Flow scored 2,640 versus 2,561 on human point evaluations, but 19,177 versus 21,918 on mesh contours and 7,334 versus 8,701 on strict quads. Human counts reuse the same 35 lines at four seeds. The [branch sensitivity check](branch_stability.md) also changes strict counts without retraining. A [separate replay](../acquisition/) tests real logged relative constraints.
 
 ## Results
 

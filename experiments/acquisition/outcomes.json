@@ -1,0 +1,526 @@
+{
+  "10340": {
+    "inside": 3652,
+    "kept": 3371,
+    "shared_errors": 2210,
+    "phase_auc": 0.513832,
+    "full_auc": 0.560615,
+    "arms": {
+      "none": {
+        "strips": 0,
+        "points": 0,
+        "length": 0.0,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 1185,
+            "native": 1278,
+            "gain_vs_none": 0,
+            "loss_vs_none": 0,
+            "digest": "d89e4fe60404df6aaf8d24c36f88e390641071c0aa19b38f7e3816b05e8670d6"
+          },
+          {
+            "seed": 4,
+            "fixed": 174,
+            "native": 1097,
+            "gain_vs_none": 0,
+            "loss_vs_none": 0,
+            "digest": "2fbb4181249d36dba61afd1d23241f4c1e3f586cac41aab90a676886795cc649"
+          }
+        ]
+      },
+      "full": {
+        "strips": 17,
+        "points": 712,
+        "length": 12929.35,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 774,
+            "native": 892,
+            "gain_vs_none": 126,
+            "loss_vs_none": 537,
+            "digest": "1e5b80061f1003c0aca79aa6d9066b61d29f1d018aed96b9e3387235fc5ea38c"
+          },
+          {
+            "seed": 4,
+            "fixed": 65,
+            "native": 760,
+            "gain_vs_none": 0,
+            "loss_vs_none": 109,
+            "digest": "3c429344ccdd44e00d2a2bab9df3125ee4c47ea25c3a039135e1100e5ebf29d7"
+          }
+        ]
+      },
+      "differential": {
+        "strips": 8,
+        "points": 344,
+        "length": 6271.68,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 1392,
+            "native": 1554,
+            "gain_vs_none": 508,
+            "loss_vs_none": 301,
+            "digest": "05926583eda5469f5a75fa09dbb82501423d72dff5fef25202f03271d5346146"
+          },
+          {
+            "seed": 4,
+            "fixed": 207,
+            "native": 1153,
+            "gain_vs_none": 43,
+            "loss_vs_none": 10,
+            "digest": "41da8200a3265ce98eac1d324dc0decb5c6d1e49f5e4817cfe24241fadcc1f53"
+          }
+        ]
+      },
+      "unweighted": {
+        "strips": 8,
+        "points": 263,
+        "length": 4734.58,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 1303,
+            "native": 1584,
+            "gain_vs_none": 522,
+            "loss_vs_none": 404,
+            "digest": "4e15dc780800b80abeb20d786795ac304af0b56ea9113f9c52faf9e68df4d1f2"
+          },
+          {
+            "seed": 4,
+            "fixed": 103,
+            "native": 897,
+            "gain_vs_none": 12,
+            "loss_vs_none": 83,
+            "digest": "1d7efe83d97ab53f18dfc887976c5b6042195ac9b1f9b4870a36a46c2b24e9d3"
+          }
+        ]
+      },
+      "unwrapped": {
+        "strips": 8,
+        "points": 334,
+        "length": 6047.68,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 978,
+            "native": 1087,
+            "gain_vs_none": 158,
+            "loss_vs_none": 365,
+            "digest": "2ea510cfdd35d4e86e7a4880b17a4e434bb3a7ed43a2b03834a63521e314dad3"
+          },
+          {
+            "seed": 4,
+            "fixed": 68,
+            "native": 830,
+            "gain_vs_none": 0,
+            "loss_vs_none": 106,
+            "digest": "8a3dd58ada611d1de9be40171e72667b35f1065dee186bf826d031fc691b4745"
+          }
+        ]
+      },
+      "phase": {
+        "strips": 8,
+        "points": 403,
+        "length": 7348.39,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 1301,
+            "native": 1342,
+            "gain_vs_none": 388,
+            "loss_vs_none": 272,
+            "digest": "055ef6ee6ead8e99a4fe103a0e63cf5eb8c8661ec4d8b31957a3f810001cd09b"
+          },
+          {
+            "seed": 4,
+            "fixed": 115,
+            "native": 733,
+            "gain_vs_none": 20,
+            "loss_vs_none": 79,
+            "digest": "ff1b0e9b6d025da1decebdafbb7f442109d70a5cdcd6f1fd292746bb0a3d0c7e"
+          }
+        ]
+      },
+      "spatial": {
+        "strips": 8,
+        "points": 259,
+        "length": 4649.98,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 1176,
+            "native": 1238,
+            "gain_vs_none": 185,
+            "loss_vs_none": 194,
+            "digest": "b6590c328846eac7bbcc92220134bb1b8d77eb7d1cccae5540e57f62dbad6726"
+          },
+          {
+            "seed": 4,
+            "fixed": 60,
+            "native": 625,
+            "gain_vs_none": 0,
+            "loss_vs_none": 114,
+            "digest": "22fca315963b60f72f642945c97842a4bd53152aca2d3de8973066d05834e1e7"
+          }
+        ]
+      },
+      "chronology": {
+        "strips": 8,
+        "points": 454,
+        "length": 8318.64,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 1087,
+            "native": 1086,
+            "gain_vs_none": 182,
+            "loss_vs_none": 280,
+            "digest": "b089676705c70cd7355cefef6642f9af2f0edffeca7514c4c444809c15950248"
+          },
+          {
+            "seed": 4,
+            "fixed": 110,
+            "native": 976,
+            "gain_vs_none": 16,
+            "loss_vs_none": 80,
+            "digest": "4c65d2c9e834326a0305153ebcd9b094250a7ee5de716d761f425b48660d4553"
+          }
+        ]
+      },
+      "random0": {
+        "strips": 8,
+        "points": 290,
+        "length": 5207.02,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 1310,
+            "native": 1367,
+            "gain_vs_none": 436,
+            "loss_vs_none": 311,
+            "digest": "0f39270461c1c4c8c736a3f7bc05e4ed2b40ed25c271a6fc2c5a3eff35e97f83"
+          },
+          {
+            "seed": 4,
+            "fixed": 88,
+            "native": 714,
+            "gain_vs_none": 5,
+            "loss_vs_none": 91,
+            "digest": "a3e7dac3417b8f11ba716938b85915bbbe0e7f880ba3def371024652c8a4fb3f"
+          }
+        ]
+      },
+      "random1": {
+        "strips": 8,
+        "points": 281,
+        "length": 5065.45,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 1458,
+            "native": 1732,
+            "gain_vs_none": 574,
+            "loss_vs_none": 301,
+            "digest": "593b7dfadbfe1ea5f14974e08950e1c87d22a63cba072e442ebd017b88ca2009"
+          },
+          {
+            "seed": 4,
+            "fixed": 76,
+            "native": 939,
+            "gain_vs_none": 4,
+            "loss_vs_none": 102,
+            "digest": "120bb99c009046cdb3becf887d149a32e46bb61f0c1b86fed54e1e78f5d42e12"
+          }
+        ]
+      },
+      "random2": {
+        "strips": 8,
+        "points": 296,
+        "length": 5344.36,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 843,
+            "native": 698,
+            "gain_vs_none": 136,
+            "loss_vs_none": 478,
+            "digest": "17a9b18ed7ff9b184c3769f59ee333b5e5df3dee8ffb74b0ddde11156d7b6d1c"
+          },
+          {
+            "seed": 4,
+            "fixed": 125,
+            "native": 1115,
+            "gain_vs_none": 31,
+            "loss_vs_none": 80,
+            "digest": "0cc45b3c7da755f99605a2b8e8d0ea0c3a7ce584e32282babc39561a7ec1a9f3"
+          }
+        ]
+      }
+    }
+  },
+  "10604": {
+    "inside": 3653,
+    "kept": 1836,
+    "shared_errors": 1254,
+    "phase_auc": 0.446848,
+    "full_auc": 0.482153,
+    "arms": {
+      "none": {
+        "strips": 0,
+        "points": 0,
+        "length": 0.0,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 65,
+            "native": 196,
+            "gain_vs_none": 0,
+            "loss_vs_none": 0,
+            "digest": "18dac91beb84b456cba39142fb480207f2c6c205752922c6200d595cafe1e661"
+          },
+          {
+            "seed": 4,
+            "fixed": 304,
+            "native": 471,
+            "gain_vs_none": 0,
+            "loss_vs_none": 0,
+            "digest": "34d40fc2138cbd6343bc2a7a2c84338537bcc6c5fa2a77bdc5d8f2147d2d10b5"
+          }
+        ]
+      },
+      "full": {
+        "strips": 18,
+        "points": 517,
+        "length": 9232.19,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 77,
+            "native": 519,
+            "gain_vs_none": 25,
+            "loss_vs_none": 13,
+            "digest": "cf72926825f107bd6637332a02f217006d883bced45631fbd72ba638f4dbcad2"
+          },
+          {
+            "seed": 4,
+            "fixed": 245,
+            "native": 354,
+            "gain_vs_none": 35,
+            "loss_vs_none": 94,
+            "digest": "30c3d9597daa53f7e34fda28d97b4c1cecd860f3c368c67928605198fd25ef7d"
+          }
+        ]
+      },
+      "differential": {
+        "strips": 8,
+        "points": 247,
+        "length": 4435.13,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 60,
+            "native": 661,
+            "gain_vs_none": 12,
+            "loss_vs_none": 17,
+            "digest": "e5c8043a762df7b6563a92fd7e7f8c9e03e5df7fa4b9b74dc789acf0cb0f3c14"
+          },
+          {
+            "seed": 4,
+            "fixed": 238,
+            "native": 238,
+            "gain_vs_none": 35,
+            "loss_vs_none": 101,
+            "digest": "a1e0b2d3e31e1c822163bdae3ddd8a24bf1a139ea3dca9f151661ccaade54aa9"
+          }
+        ]
+      },
+      "unweighted": {
+        "strips": 8,
+        "points": 217,
+        "length": 3869.53,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 64,
+            "native": 564,
+            "gain_vs_none": 12,
+            "loss_vs_none": 13,
+            "digest": "4524edc11d0d6899d22939c38c08d35f8389c657848a215aa0772c84d29ef46e"
+          },
+          {
+            "seed": 4,
+            "fixed": 328,
+            "native": 418,
+            "gain_vs_none": 98,
+            "loss_vs_none": 74,
+            "digest": "fcb03f0ffd140fb3f6bdaed9d59a5e65b05e9562f76e4ed7c906aceae16af021"
+          }
+        ]
+      },
+      "unwrapped": {
+        "strips": 8,
+        "points": 166,
+        "length": 2922.56,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 92,
+            "native": 473,
+            "gain_vs_none": 49,
+            "loss_vs_none": 22,
+            "digest": "2d1d7c480b8c6545981f75afa7e5195c717551f408fa53fd7b24ec3cc616043c"
+          },
+          {
+            "seed": 4,
+            "fixed": 172,
+            "native": 269,
+            "gain_vs_none": 41,
+            "loss_vs_none": 173,
+            "digest": "269d729239c29ff578d7657fab71a772fa119b5fdce458b6c737e5e7fdb89a38"
+          }
+        ]
+      },
+      "phase": {
+        "strips": 8,
+        "points": 166,
+        "length": 2922.56,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 92,
+            "native": 473,
+            "gain_vs_none": 49,
+            "loss_vs_none": 22,
+            "digest": "2d1d7c480b8c6545981f75afa7e5195c717551f408fa53fd7b24ec3cc616043c"
+          },
+          {
+            "seed": 4,
+            "fixed": 172,
+            "native": 269,
+            "gain_vs_none": 41,
+            "loss_vs_none": 173,
+            "digest": "269d729239c29ff578d7657fab71a772fa119b5fdce458b6c737e5e7fdb89a38"
+          }
+        ]
+      },
+      "spatial": {
+        "strips": 8,
+        "points": 162,
+        "length": 2834.75,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 53,
+            "native": 353,
+            "gain_vs_none": 12,
+            "loss_vs_none": 24,
+            "digest": "e7d0313001de96296e0cd0d3efa042cc3bfcc551965b2f6653849900aa9ae14c"
+          },
+          {
+            "seed": 4,
+            "fixed": 240,
+            "native": 242,
+            "gain_vs_none": 132,
+            "loss_vs_none": 196,
+            "digest": "bd4e612a014ab50797d4579e7f60079d2996f3f2a4d1fa4f529644aae21c1d51"
+          }
+        ]
+      },
+      "chronology": {
+        "strips": 8,
+        "points": 220,
+        "length": 3919.24,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 72,
+            "native": 417,
+            "gain_vs_none": 21,
+            "loss_vs_none": 14,
+            "digest": "a1d3f0724cc3dc5b648d28ccdb211e72a760d43e794664452d589acd6bf108da"
+          },
+          {
+            "seed": 4,
+            "fixed": 305,
+            "native": 305,
+            "gain_vs_none": 62,
+            "loss_vs_none": 61,
+            "digest": "295eda2affb6b5f226e0ba3489fb7073b8475fec701c1ab31fbad5d8bd975efa"
+          }
+        ]
+      },
+      "random0": {
+        "strips": 8,
+        "points": 205,
+        "length": 3650.03,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 96,
+            "native": 340,
+            "gain_vs_none": 39,
+            "loss_vs_none": 8,
+            "digest": "748cb2f3e2c797b7b2b5ab72687f35379de37eb482dd73ecee806d107bd0bc65"
+          },
+          {
+            "seed": 4,
+            "fixed": 320,
+            "native": 330,
+            "gain_vs_none": 79,
+            "loss_vs_none": 63,
+            "digest": "b78ee4c07e591d3cf6989a11411e32f7843a7a0b019fcd05b2d9ad9c94b34f81"
+          }
+        ]
+      },
+      "random1": {
+        "strips": 8,
+        "points": 242,
+        "length": 4316.35,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 51,
+            "native": 284,
+            "gain_vs_none": 6,
+            "loss_vs_none": 20,
+            "digest": "e67420399036f3ca672e51213519586435244fa8bdaf5186fc1d9d4318307f82"
+          },
+          {
+            "seed": 4,
+            "fixed": 329,
+            "native": 471,
+            "gain_vs_none": 57,
+            "loss_vs_none": 32,
+            "digest": "c0798e66f75974eeada5692e41c22a4f785230f8fa42bda022508d4461e2158f"
+          }
+        ]
+      },
+      "random2": {
+        "strips": 8,
+        "points": 247,
+        "length": 4425.11,
+        "trials": [
+          {
+            "seed": 3,
+            "fixed": 60,
+            "native": 412,
+            "gain_vs_none": 14,
+            "loss_vs_none": 19,
+            "digest": "b3dcc22a3d333015906991f5338f773e62858d54a22a86fd2ed8bdddc5b985ac"
+          },
+          {
+            "seed": 4,
+            "fixed": 369,
+            "native": 369,
+            "gain_vs_none": 86,
+            "loss_vs_none": 21,
+            "digest": "f1a320ad13ecf6fcef32a7fc6954ae4a4c08af4b3fd2b2d5cc4c1126718ce42b"
+          }
+        ]
+      }
+    }
+  }
+}
