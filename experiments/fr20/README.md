@@ -32,6 +32,10 @@ We froze the [test](transfer.md) and [Paris solver](../radial/repair.py) before 
 
 [All tests, baselines and both denominators](transfer.json). Every line sample counts in the fraction columns, including off-model points. The 51 lines cover a narrow band of windings and were used in upstream development. Re-centering each line on its own median misses whole-turn errors. Of 22 held fibers, 14 had more errors and none had fewer under the coupled correction in each run. The jump count alone gives the opposite impression. We stopped before further patch scoring. The team's newer **NTW** recipe disables tracks and has no published checkpoint in this snapshot.
 
+## What the input can identify
+
+Differences along a track are unchanged if every sample on that track moves by a constant number of windings. The nearest-integer residual also stays unchanged for an integer shift. A shared field, fixed endpoints and spatial regularization restrict which shifts are possible, but these two data terms supply no independent evidence for which of two neighboring sheets is one winding away. This explains how smaller jumps and worse fiber assignments can coexist. It does not identify the cause of each measured error. [Windcon](https://github.com/praysimanjuntak/windcon) also reports winding-count ambiguity with tracks alone. Any new correction should be checked against independent between-sheet measurements before interpreting improved within-track consistency.
+
 ## Replay
 
 Follow [FR20.md](FR20.md) including the map-cache step. Run here, with a C++17 compiler and the same environment. Use the [M7 archive](https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/tracks/PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm) in a private folder. The calibration script checks the digest and reads typed byte buffers without unpickling Python objects.

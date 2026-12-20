@@ -31,6 +31,8 @@ We used the [existing reduced training loop](../fit.py) with two flow stages, th
 
 ## Why the broad window still rejects many pairs
 
+[Windcon](https://github.com/praysimanjuntak/windcon) already reported that the partial Paris 4 shell allows rays in roughly a quarter of its test windows. We make no priority claim for the sparse support. We tested moving a necessary validity check ahead of integration while retaining the existing objective, thresholds and draw sequence.
+
 We loaded all seven ray shards and constructed Villa's default 720-angle shell table for Z 3840 through 17160, including its margins. The 468,046 valid shell vertices span Z 563.5–17880.6. Only 8,657 of 13,321 integer depth rows had any angle at or above the default 0.25 confidence threshold. The table's confidence check explains most rejections in this particular broad draw.
 
 | Window | Draw type | Both points in fit depth | Also pass shell confidence | Also inside radius |
