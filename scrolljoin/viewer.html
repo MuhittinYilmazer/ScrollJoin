@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ScrollJoin · Trace review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f4ee;color:#202e30;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:20px clamp(12px,3vw,36px) 52px}
+header,.row,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c7ceca;padding-bottom:12px}
+strong{font-weight:680}h1{font:600 27px Georgia,serif;margin:0}h2{margin:0;line-height:1.2;font-size:22px}
+small,.light{color:#516364;font-size:13px}
+#kind,code,.mono,#steps{font:13px/1.5 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+#kind{background:#e3eae4;padding:5px 9px;overflow-wrap:anywhere}
+#meter{height:4px;background:#d9ded8;margin:18px 0 10px}
+#meter div{height:100%;background:#147366}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 8px}
+figure{margin:0;background:#112629;color:#ecf3eb;border-radius:9px;overflow:hidden}
+figcaption{display:flex;justify-content:space-between;gap:8px;padding:12px 16px 0;font-size:14px}
+figcaption span{color:#b0c6c3;font-size:12px}
+svg{width:100%;display:block;aspect-ratio:1.37}
+.legend{font-size:13px;display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
+.legend span:before{content:'';display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px;background:var(--c)}
+button,.file,input[type=number]{font:inherit;padding:8px 14px;border:1px solid #b9c7c4;border-radius:6px;background:#fff;color:#173632;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+button:hover:enabled,.file:hover{border-color:#24544c;background:#eef4ed}
+button:focus-visible,input:focus-visible{outline:3px solid #ffad5c}
+button.on,button.on:hover{color:white;background:#115f58;border-color:#115f58}
+#verdict{font-weight:bold;color:#264c45}
+nav{margin-top:15px;border-top:1px solid #ccd2cd;border-bottom:1px solid #ccd2cd;padding:15px 0}
+.bar{justify-content:flex-start;gap:8px}p{margin:9px 0}details{margin:16px 0}
+summary{font-weight:600;cursor:pointer}input[type=number]{width:92px}
+#note{color:#913b1d;font-weight:500}#coords{overflow-wrap:anywhere}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:8px}main{padding-top:12px}h2{font-size:19px}button,.file{padding:8px 10px}svg{max-height:34vh}figcaption{padding-top:7px}.legend{gap:9px}nav{margin-top:10px}header{gap:6px}}
+</style>
+</head><body>
+<main>
+<header><h1>ScrollJoin</h1><span id="kind"></span><span id="steps"></span></header>
+<div id="meter"><div id="fill"></div></div>
+<div class="row"><h2 id="title"></h2><span id="verdict" aria-live="polite"></span></div>
+<div class="grid">
+<figure><figcaption>Observed traces <span id="central"></span></figcaption><svg id="before" aria-label="Original center plane"></svg></figure>
+<figure><figcaption>Proposed link <span id="support"></span></figcaption><svg id="after" aria-label="Interpolated bridge and nearby evidence"></svg></figure>
+</div>
+<div class="row"><div class="legend"><span style="--c:#14746a">Observed tips</span><span style="--c:#cf7520">Proposed curve</span><span style="--c:#6050bf">Lower Z</span><span style="--c:#2077ae">Higher Z</span></div>
+<label><input id="show" type="checkbox" checked> Overlay neighbors</label></div>
+<div id="evidence" class="light"></div>
+<p id="coords" class="mono"></p>
+<nav>
+<div class="bar"><button id="prev">← Back</button><button id="next">Next →</button></div>
+<div class="bar"><button id="hold">Defer</button><button id="reject">Reject</button><button id="accept">Keep for review</button></div>
+</nav>
+<p class="light">← → navigate · K keep · R reject · D defer · U clear. Check the scan for sheet jumps before using a pair. Nearby predictions may follow the same wrong layer.</p>
+<div class="bar"><button id="save">Save decisions</button><label class="file">Load decisions<input hidden id="load" type="file" accept=".json"></label><button id="clear">Clear this decision</button></div>
+<p class="light">Save before closing. Work stays in memory until you download a file. Keep files from real scans private.</p>
+<details><summary>Export reviewed point pairs</summary>
+<p>Only the two observed endpoints of each kept pair will be included. Each pair becomes one point collection. Confirm the volume, XYZ order and common origin first. If the axes need different factors or translation, stop and transform the coordinates separately.</p>
+<p><label>Multiply XYZ by <input id="scale" type="number" min="0" step="any" placeholder="factor"></label></p>
+<p><label><input id="verify" type="checkbox"> I verified the selected pairs and target coordinate frame.</label></p>
+<button id="export" disabled>Export VC JSON</button>
+</details>
+<div id="note" role="status"></div>
+<small>ScrollJoin 0.1 · Muhittin Yılmazer · AI-assisted · Trace geometry only</small>
+</main><script>
+'use strict';
+const data=/*QUEUE*/null;
+const $=id=>document.getElementById(id);
+const ns='http://www.w3.org/2000/svg';
+let index=0, choices={};
+const labels={hold:'Deferred',reject:'Rejected',accept:'Kept for review'};
+function shape(svg,type,attributes,text){
+  const el=document.createElementNS(ns,type);
+  for(const [k,v] of Object.entries(attributes)) el.setAttribute(k,String(v));
+  if(text) el.textContent=text;
+  svg.appendChild(el);
+}
+function draw(svg,p,proposed){
+  const [[x,y],[u,v]]=p.points;
+  const cx=(x+u)/2,cy=(y+v)/2,h=p.half*1.16;
+  const ratio=1.37;
+  svg.replaceChildren();
+  svg.setAttribute('viewBox',[cx-h*ratio,cy-h,h*2*ratio,h*2].join(' '));
+  function line(pts,color,width,dash='none'){
+    shape(svg,'polyline',{points:pts.map(a=>a.join(',')).join(' '),fill:'none',
+      stroke:color,'stroke-width':width*h/65,'stroke-dasharray':dash,
+      'stroke-linejoin':'round','stroke-linecap':'round'});
+  }
+  for(const path of p.background) line(path,'#52696a',.55);
+  for(const path of p.wings) line(path,'#77e9c6',1.1);
+  if(proposed){
+    if($('show').checked) p.near.forEach((w,j)=>{
+      if(w.path) line(w.path,['#c4afff','#7ccafa'][j],.75);
+    });
+    line(p.curve,'#ffb157',1.2,'2 1');
+  }
+  for(const [a,b] of p.points) shape(svg,'circle',{cx:a,cy:b,r:h*.022,fill:'#f5f7f2',stroke:'#112629','stroke-width':h*.009});
+  const x0=cx-h*1.24,y0=cy+h*.87;
+  line([[x0,y0],[x0+10,y0]],'#ffffff',.6);
+  shape(svg,'text',{x:x0,y:y0-h*.055,fill:'#fff','font-size':h*.075},'10 vox');
+}
+function kept(){return data.items.filter(p=>choices[p.id]==='accept')}
+function gate(){
+  const factor=Number($('scale').value);
+  $('export').disabled=!($('verify').checked && kept().length && factor>0 &&
+    Number.isFinite(factor) && kept().every(p=>p.points.flat().every(x=>Number.isFinite(x*factor))));
+}
+function render(){
+  const p=data.items[index],n=data.items.length,done=Object.keys(choices).length;
+  $('kind').textContent=(data.demo?'SYNTHETIC · ':'PRIVATE · ')+data.volume;
+  $('steps').textContent=done+' / '+n+' reviewed · '+kept().length+' kept';
+  $('fill').style.width=(100*done/n)+'%';
+  $('title').textContent='Pair '+(index+1)+' of '+n+'  ·  '+p.gap+' vox';
+  $('verdict').textContent=labels[choices[p.id]]||'Unreviewed';
+  $('central').textContent='Z '+p.z;
+  $('support').textContent=p.near.filter(w=>w.path).length+' / 2 neighbors';
+  $('coords').textContent=p.points.map(a=>'('+a.map(x=>+x.toFixed(2)).join(', ')+')').join('  →  ')+'  XYZ';
+  $('evidence').textContent=p.near.map(w=>'Z '+w.z+' · '+(w.path?'max offset '+w.error+' vox':'no matching trace')).join('    /    ');
+  draw($('before'),p,false);draw($('after'),p,true);
+  $('prev').disabled=index===0;$('next').disabled=index===n-1;
+  for(const k of Object.keys(labels)) $(k).classList.toggle('on',choices[p.id]===k);
+  gate();
+}
+function move(step){index=Math.min(data.items.length-1,Math.max(0,index+step));render()}
+function choose(action){
+  const id=data.items[index].id;
+  if(action) choices[id]=action; else delete choices[id];
+  $('verify').checked=false;$('note').textContent='';render();
+}
+function restore(obj){
+  if(obj.queue!==data.key || !obj.choices || Array.isArray(obj.choices) ||
+    typeof obj.choices!=='object' || Object.entries(obj.choices).some(([id,value])=>
+       !data.items.some(p=>p.id===id) || typeof value!=='string' || !Object.hasOwn(labels,value)))
+    throw new Error('Invalid decisions or wrong queue.');
+  choices={...obj.choices};$('verify').checked=false;render();
+}
+function collections(items,scale){
+  if(!items.length || !(scale>0) || !Number.isFinite(scale)) throw new Error('Check scale and selection.');
+  const output={vc_pointcollections_json_version:'1',collections:{}};
+  items.forEach((p,i)=>{
+    const points={};
+    p.points.forEach((xyz,j)=>{
+      const coords=xyz.map(v=>v*scale);
+      if(!coords.every(Number.isFinite)) throw new Error('Invalid coordinates.');
+      points[2*i+j+1]={p:coords};
+    });
+    output.collections[i+1]={name:'SJ '+p.id,uuid:p.uid,points};
+  });
+  return output;
+}
+function save(name,obj){
+  const link=document.createElement('a');
+  const url=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));
+  link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),3000);
+}
+$('save').onclick=()=>save(data.volume+'-decisions.json',{queue:data.key,choices});
+$('load').onchange=async e=>{
+  try{
+    const file=e.target.files[0];
+    if(!file)return;
+    if(file.size>20000000)throw new Error('File too large.');
+    restore(JSON.parse(await file.text()));$('note').textContent='Decisions loaded.';
+  }catch(err){$('note').textContent=err.message}
+  finally{e.target.value=''}
+};
+$('export').onclick=()=>{
+  gate();
+  if(!$('export').disabled) save(data.volume+'-reviewed.json',collections(kept(),Number($('scale').value)));
+};
+$('verify').onchange=gate;
+$('scale').oninput=()=>{$('verify').checked=false;gate()};
+$('show').onchange=render;
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+for(const name of Object.keys(labels)) $(name).onclick=()=>choose(name);
+$('clear').onclick=()=>choose(null);
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='INPUT'||e.ctrlKey||e.metaKey||e.altKey)return;
+  const k=e.key.toLowerCase();
+  if(k==='arrowleft'||k==='arrowright'){e.preventDefault();move(k==='arrowleft'?-1:1)}
+  else if(['k','r','d','u'].includes(k))choose(({k:'accept',r:'reject',d:'hold'})[k]);
+});
+render();
+</script></body></html>

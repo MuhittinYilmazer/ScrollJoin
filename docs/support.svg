@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 456" role="img">
+<title>Both outer planes support 108 of 151 ScrollJoin pairs and 65 of 151 geometry picks</title>
+<rect width="900" height="456" rx="14" fill="#102629"/>
+<g fill="#f6f5ed" font-family="system-ui, sans-serif">
+<text x="30" y="40" font-size="24" font-weight="650" fill="#f6f5ed">How often did both outer sections support a proposal?</text>
+<text x="30" y="68" font-size="15" font-weight="400" fill="#b9d0cb">Same number of suggestions per center plane   /   24 centers   /   8 scrolls</text>
+<text x="30" y="110" font-size="12" font-weight="650" fill="#b9d0cb">SCROLL</text>
+<text x="195" y="110" font-size="12" font-weight="650" fill="#ffbf7e">GEOMETRY</text>
+<text x="335" y="110" font-size="12" font-weight="650" fill="#81e2ca">SCROLLJOIN</text>
+<text x="500" y="110" font-size="12" font-weight="650" fill="#b9d0cb">SHARE WITH TWO OUTER MATCHES</text>
+<text x="30" y="140" font-size="15" font-weight="400" fill="#f6f5ed">PHerc0139</text>
+<text x="195" y="140" font-size="15" font-weight="650" fill="#ffbf7e">11 / 24</text>
+<rect x="500" y="127" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="127" width="165.00" height="6" rx="3" fill="#ffbf7e"/>
+<text x="335" y="140" font-size="15" font-weight="650" fill="#81e2ca">19 / 24</text>
+<rect x="500" y="136" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="136" width="285.00" height="6" rx="3" fill="#81e2ca"/>
+<text x="30" y="174" font-size="15" font-weight="400" fill="#f6f5ed">PHerc0211</text>
+<text x="195" y="174" font-size="15" font-weight="650" fill="#ffbf7e">3 / 12</text>
+<rect x="500" y="161" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="161" width="90.00" height="6" rx="3" fill="#ffbf7e"/>
+<text x="335" y="174" font-size="15" font-weight="650" fill="#81e2ca">7 / 12</text>
+<rect x="500" y="170" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="170" width="210.00" height="6" rx="3" fill="#81e2ca"/>
+<text x="30" y="208" font-size="15" font-weight="400" fill="#f6f5ed">PHerc0814</text>
+<text x="195" y="208" font-size="15" font-weight="650" fill="#ffbf7e">7 / 11</text>
+<rect x="500" y="195" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="195" width="229.09" height="6" rx="3" fill="#ffbf7e"/>
+<text x="335" y="208" font-size="15" font-weight="650" fill="#81e2ca">10 / 11</text>
+<rect x="500" y="204" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="204" width="327.27" height="6" rx="3" fill="#81e2ca"/>
+<text x="30" y="242" font-size="15" font-weight="400" fill="#f6f5ed">PHerc0826</text>
+<text x="195" y="242" font-size="15" font-weight="650" fill="#ffbf7e">3 / 12</text>
+<rect x="500" y="229" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="229" width="90.00" height="6" rx="3" fill="#ffbf7e"/>
+<text x="335" y="242" font-size="15" font-weight="650" fill="#81e2ca">8 / 12</text>
+<rect x="500" y="238" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="238" width="240.00" height="6" rx="3" fill="#81e2ca"/>
+<text x="30" y="284" font-size="15" font-weight="400" fill="#f6f5ed">PHerc0175A</text>
+<text x="195" y="284" font-size="15" font-weight="650" fill="#ffbf7e">12 / 30</text>
+<rect x="500" y="271" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="271" width="144.00" height="6" rx="3" fill="#ffbf7e"/>
+<text x="335" y="284" font-size="15" font-weight="650" fill="#81e2ca">22 / 30</text>
+<rect x="500" y="280" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="280" width="264.00" height="6" rx="3" fill="#81e2ca"/>
+<text x="30" y="318" font-size="15" font-weight="400" fill="#f6f5ed">PHerc0483B</text>
+<text x="195" y="318" font-size="15" font-weight="650" fill="#ffbf7e">13 / 21</text>
+<rect x="500" y="305" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="305" width="222.86" height="6" rx="3" fill="#ffbf7e"/>
+<text x="335" y="318" font-size="15" font-weight="650" fill="#81e2ca">14 / 21</text>
+<rect x="500" y="314" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="314" width="240.00" height="6" rx="3" fill="#81e2ca"/>
+<text x="30" y="352" font-size="15" font-weight="400" fill="#f6f5ed">PHerc0490A</text>
+<text x="195" y="352" font-size="15" font-weight="650" fill="#ffbf7e">9 / 25</text>
+<rect x="500" y="339" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="339" width="129.60" height="6" rx="3" fill="#ffbf7e"/>
+<text x="335" y="352" font-size="15" font-weight="650" fill="#81e2ca">17 / 25</text>
+<rect x="500" y="348" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="348" width="244.80" height="6" rx="3" fill="#81e2ca"/>
+<text x="30" y="386" font-size="15" font-weight="400" fill="#f6f5ed">PHerc0813</text>
+<text x="195" y="386" font-size="15" font-weight="650" fill="#ffbf7e">7 / 16</text>
+<rect x="500" y="373" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="373" width="157.50" height="6" rx="3" fill="#ffbf7e"/>
+<text x="335" y="386" font-size="15" font-weight="650" fill="#81e2ca">11 / 16</text>
+<rect x="500" y="382" width="360" height="6" rx="3" fill="#284347"/>
+<rect x="500" y="382" width="247.50" height="6" rx="3" fill="#81e2ca"/>
+<path d="M30 261H865" stroke="#46625d"/>
+<text x="30" y="431" font-size="14" font-weight="400" fill="#b9d0cb">Outer sections share the same prediction source. Physical identity still needs confirmation.</text>
+</g></svg>

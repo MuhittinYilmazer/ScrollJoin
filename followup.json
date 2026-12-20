@@ -1,0 +1,604 @@
+{
+  "per_scroll": {
+    "PHerc0175A": {
+      "sections": 15,
+      "tracks": 65047,
+      "samples": 7750538,
+      "natural": {
+        "eligible": {
+          "n": 849,
+          "outer_one": 493,
+          "outer_both": 179
+        },
+        "shortest": {
+          "n": 30,
+          "outer_one": 23,
+          "outer_both": 12
+        },
+        "geometry": {
+          "n": 30,
+          "outer_one": 22,
+          "outer_both": 12
+        },
+        "one_or_more": {
+          "n": 236,
+          "outer_one": 214,
+          "outer_both": 104
+        },
+        "both": {
+          "n": 30,
+          "outer_one": 30,
+          "outer_both": 22
+        }
+      },
+      "mask_18_drop_0": {
+        "pairs": 8800,
+        "orphans": 0,
+        "eligible": {
+          "n": 6605,
+          "exact": 6593,
+          "orphan_tips_used": 0,
+          "unscored": 141
+        },
+        "one_or_more": {
+          "n": 5928,
+          "exact": 5927,
+          "orphan_tips_used": 0,
+          "unscored": 32
+        },
+        "both": {
+          "n": 4948,
+          "exact": 4948,
+          "orphan_tips_used": 0,
+          "unscored": 4
+        }
+      },
+      "mask_18_drop_30": {
+        "pairs": 5494,
+        "orphans": 3039,
+        "eligible": {
+          "n": 4049,
+          "exact": 4014,
+          "orphan_tips_used": 145,
+          "unscored": 207
+        },
+        "one_or_more": {
+          "n": 3597,
+          "exact": 3595,
+          "orphan_tips_used": 31,
+          "unscored": 45
+        },
+        "both": {
+          "n": 2976,
+          "exact": 2976,
+          "orphan_tips_used": 3,
+          "unscored": 5
+        }
+      },
+      "mask_36_drop_0": {
+        "pairs": 8121,
+        "orphans": 0,
+        "eligible": {
+          "n": 5306,
+          "exact": 5001,
+          "orphan_tips_used": 0,
+          "unscored": 186
+        },
+        "one_or_more": {
+          "n": 4447,
+          "exact": 4445,
+          "orphan_tips_used": 0,
+          "unscored": 23
+        },
+        "both": {
+          "n": 3670,
+          "exact": 3670,
+          "orphan_tips_used": 0,
+          "unscored": 1
+        }
+      },
+      "mask_36_drop_30": {
+        "pairs": 5080,
+        "orphans": 2814,
+        "eligible": {
+          "n": 3370,
+          "exact": 3085,
+          "orphan_tips_used": 281,
+          "unscored": 200
+        },
+        "one_or_more": {
+          "n": 2745,
+          "exact": 2741,
+          "orphan_tips_used": 15,
+          "unscored": 27
+        },
+        "both": {
+          "n": 2249,
+          "exact": 2249,
+          "orphan_tips_used": 0,
+          "unscored": 0
+        }
+      }
+    },
+    "PHerc0483B": {
+      "sections": 15,
+      "tracks": 139208,
+      "samples": 5284442,
+      "natural": {
+        "eligible": {
+          "n": 832,
+          "outer_one": 345,
+          "outer_both": 89
+        },
+        "shortest": {
+          "n": 21,
+          "outer_one": 13,
+          "outer_both": 8
+        },
+        "geometry": {
+          "n": 21,
+          "outer_one": 18,
+          "outer_both": 13
+        },
+        "one_or_more": {
+          "n": 146,
+          "outer_one": 124,
+          "outer_both": 52
+        },
+        "both": {
+          "n": 21,
+          "outer_one": 20,
+          "outer_both": 14
+        }
+      },
+      "mask_18_drop_0": {
+        "pairs": 4517,
+        "orphans": 0,
+        "eligible": {
+          "n": 2499,
+          "exact": 2490,
+          "orphan_tips_used": 0,
+          "unscored": 118
+        },
+        "one_or_more": {
+          "n": 2237,
+          "exact": 2236,
+          "orphan_tips_used": 0,
+          "unscored": 26
+        },
+        "both": {
+          "n": 1709,
+          "exact": 1709,
+          "orphan_tips_used": 0,
+          "unscored": 2
+        }
+      },
+      "mask_18_drop_30": {
+        "pairs": 3099,
+        "orphans": 1382,
+        "eligible": {
+          "n": 1687,
+          "exact": 1678,
+          "orphan_tips_used": 71,
+          "unscored": 154
+        },
+        "one_or_more": {
+          "n": 1505,
+          "exact": 1505,
+          "orphan_tips_used": 19,
+          "unscored": 41
+        },
+        "both": {
+          "n": 1149,
+          "exact": 1149,
+          "orphan_tips_used": 2,
+          "unscored": 3
+        }
+      },
+      "mask_36_drop_0": {
+        "pairs": 3586,
+        "orphans": 0,
+        "eligible": {
+          "n": 1853,
+          "exact": 1772,
+          "orphan_tips_used": 0,
+          "unscored": 129
+        },
+        "one_or_more": {
+          "n": 1554,
+          "exact": 1554,
+          "orphan_tips_used": 0,
+          "unscored": 17
+        },
+        "both": {
+          "n": 1174,
+          "exact": 1174,
+          "orphan_tips_used": 0,
+          "unscored": 1
+        }
+      },
+      "mask_36_drop_30": {
+        "pairs": 2446,
+        "orphans": 1103,
+        "eligible": {
+          "n": 1249,
+          "exact": 1183,
+          "orphan_tips_used": 81,
+          "unscored": 134
+        },
+        "one_or_more": {
+          "n": 1032,
+          "exact": 1032,
+          "orphan_tips_used": 3,
+          "unscored": 15
+        },
+        "both": {
+          "n": 761,
+          "exact": 761,
+          "orphan_tips_used": 0,
+          "unscored": 0
+        }
+      }
+    },
+    "PHerc0490A": {
+      "sections": 15,
+      "tracks": 184661,
+      "samples": 6044702,
+      "natural": {
+        "eligible": {
+          "n": 1156,
+          "outer_one": 482,
+          "outer_both": 121
+        },
+        "shortest": {
+          "n": 25,
+          "outer_one": 19,
+          "outer_both": 8
+        },
+        "geometry": {
+          "n": 25,
+          "outer_one": 16,
+          "outer_both": 9
+        },
+        "one_or_more": {
+          "n": 195,
+          "outer_one": 164,
+          "outer_both": 63
+        },
+        "both": {
+          "n": 25,
+          "outer_one": 25,
+          "outer_both": 17
+        }
+      },
+      "mask_18_drop_0": {
+        "pairs": 4681,
+        "orphans": 0,
+        "eligible": {
+          "n": 2314,
+          "exact": 2307,
+          "orphan_tips_used": 0,
+          "unscored": 143
+        },
+        "one_or_more": {
+          "n": 1961,
+          "exact": 1961,
+          "orphan_tips_used": 0,
+          "unscored": 26
+        },
+        "both": {
+          "n": 1355,
+          "exact": 1355,
+          "orphan_tips_used": 0,
+          "unscored": 1
+        }
+      },
+      "mask_18_drop_30": {
+        "pairs": 3241,
+        "orphans": 1416,
+        "eligible": {
+          "n": 1606,
+          "exact": 1590,
+          "orphan_tips_used": 93,
+          "unscored": 169
+        },
+        "one_or_more": {
+          "n": 1343,
+          "exact": 1343,
+          "orphan_tips_used": 17,
+          "unscored": 32
+        },
+        "both": {
+          "n": 915,
+          "exact": 915,
+          "orphan_tips_used": 1,
+          "unscored": 2
+        }
+      },
+      "mask_36_drop_0": {
+        "pairs": 3643,
+        "orphans": 0,
+        "eligible": {
+          "n": 1740,
+          "exact": 1646,
+          "orphan_tips_used": 0,
+          "unscored": 158
+        },
+        "one_or_more": {
+          "n": 1362,
+          "exact": 1362,
+          "orphan_tips_used": 0,
+          "unscored": 19
+        },
+        "both": {
+          "n": 950,
+          "exact": 950,
+          "orphan_tips_used": 0,
+          "unscored": 1
+        }
+      },
+      "mask_36_drop_30": {
+        "pairs": 2511,
+        "orphans": 1105,
+        "eligible": {
+          "n": 1187,
+          "exact": 1107,
+          "orphan_tips_used": 93,
+          "unscored": 162
+        },
+        "one_or_more": {
+          "n": 914,
+          "exact": 914,
+          "orphan_tips_used": 8,
+          "unscored": 24
+        },
+        "both": {
+          "n": 627,
+          "exact": 627,
+          "orphan_tips_used": 2,
+          "unscored": 2
+        }
+      }
+    },
+    "PHerc0813": {
+      "sections": 15,
+      "tracks": 67939,
+      "samples": 3728290,
+      "natural": {
+        "eligible": {
+          "n": 638,
+          "outer_one": 294,
+          "outer_both": 104
+        },
+        "shortest": {
+          "n": 16,
+          "outer_one": 12,
+          "outer_both": 7
+        },
+        "geometry": {
+          "n": 16,
+          "outer_one": 13,
+          "outer_both": 7
+        },
+        "one_or_more": {
+          "n": 125,
+          "outer_one": 110,
+          "outer_both": 52
+        },
+        "both": {
+          "n": 16,
+          "outer_one": 16,
+          "outer_both": 11
+        }
+      },
+      "mask_18_drop_0": {
+        "pairs": 3694,
+        "orphans": 0,
+        "eligible": {
+          "n": 2189,
+          "exact": 2177,
+          "orphan_tips_used": 0,
+          "unscored": 103
+        },
+        "one_or_more": {
+          "n": 1889,
+          "exact": 1889,
+          "orphan_tips_used": 0,
+          "unscored": 21
+        },
+        "both": {
+          "n": 1415,
+          "exact": 1415,
+          "orphan_tips_used": 0,
+          "unscored": 1
+        }
+      },
+      "mask_18_drop_30": {
+        "pairs": 2603,
+        "orphans": 1065,
+        "eligible": {
+          "n": 1560,
+          "exact": 1544,
+          "orphan_tips_used": 61,
+          "unscored": 131
+        },
+        "one_or_more": {
+          "n": 1341,
+          "exact": 1341,
+          "orphan_tips_used": 14,
+          "unscored": 28
+        },
+        "both": {
+          "n": 1007,
+          "exact": 1007,
+          "orphan_tips_used": 2,
+          "unscored": 3
+        }
+      },
+      "mask_36_drop_0": {
+        "pairs": 3138,
+        "orphans": 0,
+        "eligible": {
+          "n": 1681,
+          "exact": 1589,
+          "orphan_tips_used": 0,
+          "unscored": 96
+        },
+        "one_or_more": {
+          "n": 1357,
+          "exact": 1357,
+          "orphan_tips_used": 0,
+          "unscored": 7
+        },
+        "both": {
+          "n": 994,
+          "exact": 994,
+          "orphan_tips_used": 0,
+          "unscored": 1
+        }
+      },
+      "mask_36_drop_30": {
+        "pairs": 2219,
+        "orphans": 890,
+        "eligible": {
+          "n": 1204,
+          "exact": 1124,
+          "orphan_tips_used": 70,
+          "unscored": 110
+        },
+        "one_or_more": {
+          "n": 959,
+          "exact": 958,
+          "orphan_tips_used": 5,
+          "unscored": 10
+        },
+        "both": {
+          "n": 702,
+          "exact": 702,
+          "orphan_tips_used": 1,
+          "unscored": 2
+        }
+      }
+    }
+  },
+  "total": {
+    "sections": 60,
+    "tracks": 456855,
+    "samples": 22807972,
+    "natural": {
+      "eligible": {
+        "n": 3475,
+        "outer_one": 1614,
+        "outer_both": 493
+      },
+      "shortest": {
+        "n": 92,
+        "outer_one": 67,
+        "outer_both": 35
+      },
+      "geometry": {
+        "n": 92,
+        "outer_one": 69,
+        "outer_both": 41
+      },
+      "one_or_more": {
+        "n": 702,
+        "outer_one": 612,
+        "outer_both": 271
+      },
+      "both": {
+        "n": 92,
+        "outer_one": 91,
+        "outer_both": 64
+      }
+    },
+    "mask_18_drop_0": {
+      "pairs": 21692,
+      "orphans": 0,
+      "eligible": {
+        "n": 13607,
+        "exact": 13567,
+        "orphan_tips_used": 0,
+        "unscored": 505
+      },
+      "one_or_more": {
+        "n": 12015,
+        "exact": 12013,
+        "orphan_tips_used": 0,
+        "unscored": 105
+      },
+      "both": {
+        "n": 9427,
+        "exact": 9427,
+        "orphan_tips_used": 0,
+        "unscored": 8
+      }
+    },
+    "mask_18_drop_30": {
+      "pairs": 14437,
+      "orphans": 6902,
+      "eligible": {
+        "n": 8902,
+        "exact": 8826,
+        "orphan_tips_used": 370,
+        "unscored": 661
+      },
+      "one_or_more": {
+        "n": 7786,
+        "exact": 7784,
+        "orphan_tips_used": 81,
+        "unscored": 146
+      },
+      "both": {
+        "n": 6047,
+        "exact": 6047,
+        "orphan_tips_used": 8,
+        "unscored": 13
+      }
+    },
+    "mask_36_drop_0": {
+      "pairs": 18488,
+      "orphans": 0,
+      "eligible": {
+        "n": 10580,
+        "exact": 10008,
+        "orphan_tips_used": 0,
+        "unscored": 569
+      },
+      "one_or_more": {
+        "n": 8720,
+        "exact": 8718,
+        "orphan_tips_used": 0,
+        "unscored": 66
+      },
+      "both": {
+        "n": 6788,
+        "exact": 6788,
+        "orphan_tips_used": 0,
+        "unscored": 4
+      }
+    },
+    "mask_36_drop_30": {
+      "pairs": 12256,
+      "orphans": 5912,
+      "eligible": {
+        "n": 7010,
+        "exact": 6499,
+        "orphan_tips_used": 525,
+        "unscored": 606
+      },
+      "one_or_more": {
+        "n": 5650,
+        "exact": 5645,
+        "orphan_tips_used": 31,
+        "unscored": 76
+      },
+      "both": {
+        "n": 4339,
+        "exact": 4339,
+        "orphan_tips_used": 3,
+        "unscored": 4
+      }
+    }
+  }
+}

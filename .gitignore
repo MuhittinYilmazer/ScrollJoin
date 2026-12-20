@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.npz
+*.vctracks/
+.venv/
+build/
+dist/
+private/
+cache*/
+*.ipynb
+*.html
+!scrolljoin/viewer.html
+*.json
+!summary.json
+!followup.json
+!demo.html
