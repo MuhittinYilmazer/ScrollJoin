@@ -105,7 +105,7 @@ def endpoints(lines, limit):
 
 def queue(slab, field, count=6, limit=256, rank='reverse', *, adaptive=False):
     """Batch-screen real endpoints without mesh input. No gaps are exported."""
-    if count < 1 or rank not in ('reverse', 'learned'):
+    if count < 1 or rank not in ('reverse', 'learned', 'coverage'):
         raise ValueError('Choose a positive count and a known ranking')
     lines = slab[2][1]
     seeds = endpoints(lines, limit)
@@ -124,9 +124,27 @@ def queue(slab, field, count=6, limit=256, rank='reverse', *, adaptive=False):
         path, rev, support = review_walk(field, tail[pending], tip[pending], length)
         eligible = review_gate(rev, support)
         priority = -rev
-        if rank == 'learned':
+        if rank in ('learned', 'coverage'):
             priority = score(field, path, rev, corrected=True, mode='flow')
             eligible &= priority > 0
+        if rank == 'coverage':
+            from .diversity import select
+            ids = np.flatnonzero(eligible)
+
+            def admit(i):
+                j = ids[i]
+                k = pending[j]
+                if any(np.linalg.norm(tip[k]-q) < 32 for q in chosen):
+                    return False
+                case = _assemble(slab, field, *seeds[k], 'flow', None, path[j], rev[j], support[j])
+                if case['preferred'] is None:
+                    return False
+                chosen.append(tip[k])
+                cases.append(case)
+                return True
+
+            select(path[ids], priority[ids], min(count, len(ids)), admit=admit)
+            return cases
         for j in np.argsort(-priority, kind='stable'):
             k = pending[j]
             if not eligible[j] or any(np.linalg.norm(tip[k]-q) < 32 for q in chosen):
@@ -228,7 +246,7 @@ def main():
     batch.add_argument('--limit', type=int, default=256, help='Upper bound on endpoints tested')
     batch.add_argument('--adaptive', action='store_true',
                        help='For failed full walks, try 512 and then 256 voxels')
-    batch.add_argument('--rank', choices=['reverse', 'learned'], default='reverse')
+    batch.add_argument('--rank', choices=['reverse', 'learned', 'coverage'], default='reverse')
     for cmd in (review, batch):
         cmd.add_argument('--ct', type=Path, help='Matching local ZYX .npy or Zarr array')
     for cmd in (demo, review, save, batch):

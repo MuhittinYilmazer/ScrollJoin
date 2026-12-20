@@ -1,0 +1,1885 @@
+{
+  "paris_pilot": {
+    "centers": 14,
+    "total": {
+      "coverage": {
+        "natural_endpoints": 148246,
+        "eight_sample_seed": 148246,
+        "nearest_line_within4": 2670,
+        "tangent_cos_at_least_0.9": 2591,
+        "reference_has_1024_forward": 2258,
+        "incoming_8_match_same_line": 1876,
+        "eligible": 1876,
+        "unique_reference_lines": 109
+      },
+      "residual_tips": 1154,
+      "destination_screen": {
+        "attempts": 9380,
+        "unsupported": 4548,
+        "same_component": 1286,
+        "collapsed": 0,
+        "candidates": 3546
+      },
+      "residual": {
+        "witnessed_return": {
+          "offers": 79,
+          "strict": 72,
+          "failed": 7,
+          "strict_path": 73,
+          "strict_destination": 73,
+          "with_gap": 46,
+          "with_gap_strict": 44,
+          "end_distance_le6": 0,
+          "unique_pairs": 71,
+          "unique_pairs_strict": 64,
+          "horizons": {
+            "128": 51,
+            "192": 15,
+            "256": 10,
+            "384": 2,
+            "512": 1
+          }
+        },
+        "matched_return_rank": {
+          "offers": 79,
+          "strict": 69,
+          "failed": 10,
+          "strict_path": 70,
+          "strict_destination": 70,
+          "with_gap": 50,
+          "with_gap_strict": 47,
+          "end_distance_le6": 0,
+          "unique_pairs": 76,
+          "unique_pairs_strict": 66,
+          "horizons": {
+            "128": 35,
+            "192": 22,
+            "256": 13,
+            "384": 4,
+            "512": 5
+          }
+        },
+        "return_only": {
+          "offers": 231,
+          "strict": 184,
+          "failed": 47,
+          "strict_path": 189,
+          "strict_destination": 192,
+          "with_gap": 129,
+          "with_gap_strict": 111,
+          "end_distance_le6": 0,
+          "unique_pairs": 197,
+          "unique_pairs_strict": 153,
+          "horizons": {
+            "128": 135,
+            "192": 41,
+            "256": 30,
+            "384": 17,
+            "512": 8
+          }
+        },
+        "witness_only": {
+          "offers": 160,
+          "strict": 116,
+          "failed": 44,
+          "strict_path": 119,
+          "strict_destination": 123,
+          "with_gap": 102,
+          "with_gap_strict": 73,
+          "end_distance_le6": 0,
+          "unique_pairs": 141,
+          "unique_pairs_strict": 101,
+          "horizons": {
+            "128": 104,
+            "192": 29,
+            "256": 18,
+            "384": 5,
+            "512": 4
+          }
+        },
+        "ungated": {
+          "offers": 794,
+          "strict": 425,
+          "failed": 369,
+          "strict_path": 445,
+          "strict_destination": 488,
+          "with_gap": 512,
+          "with_gap_strict": 261,
+          "end_distance_le6": 0,
+          "unique_pairs": 629,
+          "unique_pairs_strict": 340,
+          "horizons": {
+            "128": 333,
+            "192": 157,
+            "256": 119,
+            "384": 92,
+            "512": 93
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        }
+      },
+      "all": {
+        "witnessed_return": {
+          "offers": 263,
+          "strict": 248,
+          "failed": 15,
+          "strict_path": 249,
+          "strict_destination": 249,
+          "with_gap": 163,
+          "with_gap_strict": 156,
+          "end_distance_le6": 0,
+          "unique_pairs": 212,
+          "unique_pairs_strict": 200,
+          "horizons": {
+            "128": 146,
+            "192": 50,
+            "256": 35,
+            "384": 22,
+            "512": 10
+          }
+        },
+        "matched_return_rank": {
+          "offers": 263,
+          "strict": 241,
+          "failed": 22,
+          "strict_path": 242,
+          "strict_destination": 245,
+          "with_gap": 137,
+          "with_gap_strict": 130,
+          "end_distance_le6": 0,
+          "unique_pairs": 210,
+          "unique_pairs_strict": 190,
+          "horizons": {
+            "128": 94,
+            "192": 69,
+            "256": 54,
+            "384": 31,
+            "512": 15
+          }
+        },
+        "return_only": {
+          "offers": 553,
+          "strict": 466,
+          "failed": 87,
+          "strict_path": 472,
+          "strict_destination": 477,
+          "with_gap": 284,
+          "with_gap_strict": 248,
+          "end_distance_le6": 0,
+          "unique_pairs": 404,
+          "unique_pairs_strict": 338,
+          "horizons": {
+            "128": 304,
+            "192": 104,
+            "256": 66,
+            "384": 51,
+            "512": 28
+          }
+        },
+        "witness_only": {
+          "offers": 362,
+          "strict": 308,
+          "failed": 54,
+          "strict_path": 311,
+          "strict_destination": 316,
+          "with_gap": 233,
+          "with_gap_strict": 198,
+          "end_distance_le6": 0,
+          "unique_pairs": 286,
+          "unique_pairs_strict": 244,
+          "horizons": {
+            "128": 204,
+            "192": 64,
+            "256": 45,
+            "384": 32,
+            "512": 17
+          }
+        },
+        "ungated": {
+          "offers": 1183,
+          "strict": 746,
+          "failed": 437,
+          "strict_path": 770,
+          "strict_destination": 814,
+          "with_gap": 704,
+          "with_gap_strict": 420,
+          "end_distance_le6": 0,
+          "unique_pairs": 843,
+          "unique_pairs_strict": 531,
+          "horizons": {
+            "128": 513,
+            "192": 222,
+            "256": 161,
+            "384": 148,
+            "512": 139
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 338,
+          "strict": 297,
+          "failed": 41,
+          "strict_path": 300,
+          "strict_destination": 299,
+          "with_gap": 160,
+          "with_gap_strict": 144,
+          "end_distance_le6": 0,
+          "unique_pairs": 255,
+          "unique_pairs_strict": 221,
+          "horizons": {
+            "128": 180,
+            "192": 65,
+            "256": 42,
+            "384": 27,
+            "512": 24
+          }
+        }
+      }
+    },
+    "matched": {
+      "residual": {
+        "strict_difference": 3,
+        "depth_wins": 4,
+        "ties": 9,
+        "losses": 1
+      },
+      "all": {
+        "strict_difference": 7,
+        "depth_wins": 4,
+        "ties": 7,
+        "losses": 3
+      }
+    }
+  },
+  "paris_repeat": {
+    "centers": 18,
+    "total": {
+      "coverage": {
+        "natural_endpoints": 175078,
+        "eight_sample_seed": 175078,
+        "nearest_line_within4": 3795,
+        "tangent_cos_at_least_0.9": 3663,
+        "reference_has_1024_forward": 3036,
+        "incoming_8_match_same_line": 2387,
+        "eligible": 2387,
+        "unique_reference_lines": 319
+      },
+      "residual_tips": 1444,
+      "destination_screen": {
+        "attempts": 11935,
+        "unsupported": 5463,
+        "same_component": 1939,
+        "collapsed": 0,
+        "candidates": 4533
+      },
+      "residual": {
+        "witnessed_return": {
+          "offers": 68,
+          "strict": 60,
+          "failed": 8,
+          "strict_path": 60,
+          "strict_destination": 60,
+          "with_gap": 28,
+          "with_gap_strict": 26,
+          "end_distance_le6": 0,
+          "unique_pairs": 62,
+          "unique_pairs_strict": 55,
+          "horizons": {
+            "128": 55,
+            "192": 8,
+            "256": 5,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "matched_return_rank": {
+          "offers": 68,
+          "strict": 51,
+          "failed": 17,
+          "strict_path": 52,
+          "strict_destination": 53,
+          "with_gap": 36,
+          "with_gap_strict": 28,
+          "end_distance_le6": 0,
+          "unique_pairs": 63,
+          "unique_pairs_strict": 46,
+          "horizons": {
+            "128": 35,
+            "192": 10,
+            "256": 12,
+            "384": 7,
+            "512": 4
+          }
+        },
+        "return_only": {
+          "offers": 241,
+          "strict": 174,
+          "failed": 67,
+          "strict_path": 179,
+          "strict_destination": 183,
+          "with_gap": 109,
+          "with_gap_strict": 87,
+          "end_distance_le6": 0,
+          "unique_pairs": 202,
+          "unique_pairs_strict": 142,
+          "horizons": {
+            "128": 159,
+            "192": 42,
+            "256": 30,
+            "384": 8,
+            "512": 2
+          }
+        },
+        "witness_only": {
+          "offers": 172,
+          "strict": 133,
+          "failed": 39,
+          "strict_path": 139,
+          "strict_destination": 140,
+          "with_gap": 83,
+          "with_gap_strict": 63,
+          "end_distance_le6": 0,
+          "unique_pairs": 158,
+          "unique_pairs_strict": 120,
+          "horizons": {
+            "128": 122,
+            "192": 22,
+            "256": 13,
+            "384": 11,
+            "512": 4
+          }
+        },
+        "ungated": {
+          "offers": 1017,
+          "strict": 488,
+          "failed": 529,
+          "strict_path": 527,
+          "strict_destination": 575,
+          "with_gap": 605,
+          "with_gap_strict": 270,
+          "end_distance_le6": 0,
+          "unique_pairs": 825,
+          "unique_pairs_strict": 390,
+          "horizons": {
+            "128": 473,
+            "192": 165,
+            "256": 141,
+            "384": 138,
+            "512": 100
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        }
+      },
+      "all": {
+        "witnessed_return": {
+          "offers": 285,
+          "strict": 271,
+          "failed": 14,
+          "strict_path": 272,
+          "strict_destination": 272,
+          "with_gap": 146,
+          "with_gap_strict": 143,
+          "end_distance_le6": 0,
+          "unique_pairs": 229,
+          "unique_pairs_strict": 217,
+          "horizons": {
+            "128": 190,
+            "192": 40,
+            "256": 26,
+            "384": 18,
+            "512": 11
+          }
+        },
+        "matched_return_rank": {
+          "offers": 285,
+          "strict": 249,
+          "failed": 36,
+          "strict_path": 253,
+          "strict_destination": 254,
+          "with_gap": 125,
+          "with_gap_strict": 114,
+          "end_distance_le6": 0,
+          "unique_pairs": 233,
+          "unique_pairs_strict": 201,
+          "horizons": {
+            "128": 114,
+            "192": 73,
+            "256": 51,
+            "384": 28,
+            "512": 19
+          }
+        },
+        "return_only": {
+          "offers": 592,
+          "strict": 474,
+          "failed": 118,
+          "strict_path": 483,
+          "strict_destination": 490,
+          "with_gap": 265,
+          "with_gap_strict": 223,
+          "end_distance_le6": 0,
+          "unique_pairs": 441,
+          "unique_pairs_strict": 351,
+          "horizons": {
+            "128": 366,
+            "192": 100,
+            "256": 60,
+            "384": 45,
+            "512": 21
+          }
+        },
+        "witness_only": {
+          "offers": 412,
+          "strict": 364,
+          "failed": 48,
+          "strict_path": 372,
+          "strict_destination": 373,
+          "with_gap": 219,
+          "with_gap_strict": 195,
+          "end_distance_le6": 0,
+          "unique_pairs": 336,
+          "unique_pairs_strict": 291,
+          "horizons": {
+            "128": 264,
+            "192": 57,
+            "256": 36,
+            "384": 32,
+            "512": 23
+          }
+        },
+        "ungated": {
+          "offers": 1463,
+          "strict": 838,
+          "failed": 625,
+          "strict_path": 883,
+          "strict_destination": 941,
+          "with_gap": 826,
+          "with_gap_strict": 442,
+          "end_distance_le6": 0,
+          "unique_pairs": 1092,
+          "unique_pairs_strict": 614,
+          "horizons": {
+            "128": 701,
+            "192": 227,
+            "256": 174,
+            "384": 199,
+            "512": 162
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 377,
+          "strict": 318,
+          "failed": 59,
+          "strict_path": 322,
+          "strict_destination": 330,
+          "with_gap": 169,
+          "with_gap_strict": 148,
+          "end_distance_le6": 0,
+          "unique_pairs": 288,
+          "unique_pairs_strict": 246,
+          "horizons": {
+            "128": 228,
+            "192": 62,
+            "256": 33,
+            "384": 31,
+            "512": 23
+          }
+        }
+      }
+    },
+    "matched": {
+      "residual": {
+        "strict_difference": 9,
+        "depth_wins": 6,
+        "ties": 12,
+        "losses": 0
+      },
+      "all": {
+        "strict_difference": 22,
+        "depth_wins": 7,
+        "ties": 11,
+        "losses": 0
+      }
+    }
+  },
+  "paris_24": {
+    "centers": 24,
+    "total": {
+      "coverage": {
+        "natural_endpoints": 236924,
+        "eight_sample_seed": 236924,
+        "nearest_line_within4": 4695,
+        "tangent_cos_at_least_0.9": 4541,
+        "reference_has_1024_forward": 3808,
+        "incoming_8_match_same_line": 3014,
+        "eligible": 3014,
+        "unique_reference_lines": 302
+      },
+      "residual_tips": 1807,
+      "destination_screen": {
+        "attempts": 15070,
+        "unsupported": 6852,
+        "same_component": 2401,
+        "collapsed": 0,
+        "candidates": 5817
+      },
+      "residual": {
+        "witnessed_return": {
+          "offers": 90,
+          "strict": 81,
+          "failed": 9,
+          "strict_path": 82,
+          "strict_destination": 81,
+          "with_gap": 42,
+          "with_gap_strict": 39,
+          "end_distance_le6": 0,
+          "unique_pairs": 80,
+          "unique_pairs_strict": 71,
+          "horizons": {
+            "128": 65,
+            "192": 10,
+            "256": 9,
+            "384": 4,
+            "512": 2
+          }
+        },
+        "matched_return_rank": {
+          "offers": 90,
+          "strict": 74,
+          "failed": 16,
+          "strict_path": 76,
+          "strict_destination": 77,
+          "with_gap": 37,
+          "with_gap_strict": 32,
+          "end_distance_le6": 0,
+          "unique_pairs": 82,
+          "unique_pairs_strict": 67,
+          "horizons": {
+            "128": 48,
+            "192": 16,
+            "256": 15,
+            "384": 9,
+            "512": 2
+          }
+        },
+        "return_only": {
+          "offers": 292,
+          "strict": 222,
+          "failed": 70,
+          "strict_path": 229,
+          "strict_destination": 233,
+          "with_gap": 117,
+          "with_gap_strict": 99,
+          "end_distance_le6": 0,
+          "unique_pairs": 237,
+          "unique_pairs_strict": 184,
+          "horizons": {
+            "128": 190,
+            "192": 47,
+            "256": 28,
+            "384": 18,
+            "512": 9
+          }
+        },
+        "witness_only": {
+          "offers": 211,
+          "strict": 161,
+          "failed": 50,
+          "strict_path": 167,
+          "strict_destination": 169,
+          "with_gap": 104,
+          "with_gap_strict": 78,
+          "end_distance_le6": 0,
+          "unique_pairs": 184,
+          "unique_pairs_strict": 137,
+          "horizons": {
+            "128": 154,
+            "192": 23,
+            "256": 20,
+            "384": 11,
+            "512": 3
+          }
+        },
+        "ungated": {
+          "offers": 1237,
+          "strict": 613,
+          "failed": 624,
+          "strict_path": 655,
+          "strict_destination": 723,
+          "with_gap": 742,
+          "with_gap_strict": 347,
+          "end_distance_le6": 0,
+          "unique_pairs": 960,
+          "unique_pairs_strict": 464,
+          "horizons": {
+            "128": 550,
+            "192": 209,
+            "256": 184,
+            "384": 167,
+            "512": 127
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        }
+      },
+      "all": {
+        "witnessed_return": {
+          "offers": 359,
+          "strict": 335,
+          "failed": 24,
+          "strict_path": 339,
+          "strict_destination": 335,
+          "with_gap": 162,
+          "with_gap_strict": 157,
+          "end_distance_le6": 0,
+          "unique_pairs": 281,
+          "unique_pairs_strict": 262,
+          "horizons": {
+            "128": 244,
+            "192": 45,
+            "256": 31,
+            "384": 27,
+            "512": 12
+          }
+        },
+        "matched_return_rank": {
+          "offers": 359,
+          "strict": 309,
+          "failed": 50,
+          "strict_path": 316,
+          "strict_destination": 315,
+          "with_gap": 131,
+          "with_gap_strict": 121,
+          "end_distance_le6": 0,
+          "unique_pairs": 294,
+          "unique_pairs_strict": 254,
+          "horizons": {
+            "128": 140,
+            "192": 79,
+            "256": 64,
+            "384": 45,
+            "512": 31
+          }
+        },
+        "return_only": {
+          "offers": 786,
+          "strict": 648,
+          "failed": 138,
+          "strict_path": 662,
+          "strict_destination": 666,
+          "with_gap": 289,
+          "with_gap_strict": 259,
+          "end_distance_le6": 0,
+          "unique_pairs": 554,
+          "unique_pairs_strict": 466,
+          "horizons": {
+            "128": 488,
+            "192": 117,
+            "256": 66,
+            "384": 71,
+            "512": 44
+          }
+        },
+        "witness_only": {
+          "offers": 512,
+          "strict": 442,
+          "failed": 70,
+          "strict_path": 452,
+          "strict_destination": 451,
+          "with_gap": 247,
+          "with_gap_strict": 217,
+          "end_distance_le6": 0,
+          "unique_pairs": 400,
+          "unique_pairs_strict": 340,
+          "horizons": {
+            "128": 345,
+            "192": 58,
+            "256": 52,
+            "384": 40,
+            "512": 17
+          }
+        },
+        "ungated": {
+          "offers": 1838,
+          "strict": 1100,
+          "failed": 738,
+          "strict_path": 1151,
+          "strict_destination": 1224,
+          "with_gap": 981,
+          "with_gap_strict": 544,
+          "end_distance_le6": 0,
+          "unique_pairs": 1306,
+          "unique_pairs_strict": 761,
+          "horizons": {
+            "128": 872,
+            "192": 282,
+            "256": 235,
+            "384": 240,
+            "512": 209
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 526,
+          "strict": 454,
+          "failed": 72,
+          "strict_path": 463,
+          "strict_destination": 461,
+          "with_gap": 192,
+          "with_gap_strict": 177,
+          "end_distance_le6": 0,
+          "unique_pairs": 388,
+          "unique_pairs_strict": 333,
+          "horizons": {
+            "128": 322,
+            "192": 73,
+            "256": 51,
+            "384": 46,
+            "512": 34
+          }
+        }
+      }
+    },
+    "matched": {
+      "residual": {
+        "strict_difference": 7,
+        "depth_wins": 4,
+        "ties": 18,
+        "losses": 2
+      },
+      "all": {
+        "strict_difference": 26,
+        "depth_wins": 9,
+        "ties": 14,
+        "losses": 1
+      }
+    }
+  },
+  "paris_04": {
+    "centers": 31,
+    "total": {
+      "coverage": {
+        "natural_endpoints": 302044,
+        "eight_sample_seed": 302044,
+        "nearest_line_within4": 5797,
+        "tangent_cos_at_least_0.9": 5600,
+        "reference_has_1024_forward": 4752,
+        "incoming_8_match_same_line": 3810,
+        "eligible": 3810,
+        "unique_reference_lines": 414
+      },
+      "residual_tips": 2388,
+      "destination_screen": {
+        "attempts": 19050,
+        "unsupported": 8938,
+        "same_component": 3040,
+        "collapsed": 0,
+        "candidates": 7072
+      },
+      "residual": {
+        "witnessed_return": {
+          "offers": 107,
+          "strict": 94,
+          "failed": 13,
+          "strict_path": 96,
+          "strict_destination": 98,
+          "with_gap": 65,
+          "with_gap_strict": 57,
+          "end_distance_le6": 0,
+          "unique_pairs": 96,
+          "unique_pairs_strict": 85,
+          "horizons": {
+            "128": 76,
+            "192": 20,
+            "256": 6,
+            "384": 3,
+            "512": 2
+          }
+        },
+        "matched_return_rank": {
+          "offers": 107,
+          "strict": 88,
+          "failed": 19,
+          "strict_path": 88,
+          "strict_destination": 92,
+          "with_gap": 59,
+          "with_gap_strict": 51,
+          "end_distance_le6": 0,
+          "unique_pairs": 100,
+          "unique_pairs_strict": 83,
+          "horizons": {
+            "128": 56,
+            "192": 21,
+            "256": 15,
+            "384": 9,
+            "512": 6
+          }
+        },
+        "return_only": {
+          "offers": 332,
+          "strict": 239,
+          "failed": 93,
+          "strict_path": 246,
+          "strict_destination": 250,
+          "with_gap": 161,
+          "with_gap_strict": 128,
+          "end_distance_le6": 0,
+          "unique_pairs": 289,
+          "unique_pairs_strict": 213,
+          "horizons": {
+            "128": 212,
+            "192": 61,
+            "256": 26,
+            "384": 24,
+            "512": 9
+          }
+        },
+        "witness_only": {
+          "offers": 266,
+          "strict": 204,
+          "failed": 62,
+          "strict_path": 209,
+          "strict_destination": 217,
+          "with_gap": 158,
+          "with_gap_strict": 119,
+          "end_distance_le6": 0,
+          "unique_pairs": 244,
+          "unique_pairs_strict": 185,
+          "horizons": {
+            "128": 174,
+            "192": 37,
+            "256": 27,
+            "384": 18,
+            "512": 10
+          }
+        },
+        "ungated": {
+          "offers": 1627,
+          "strict": 778,
+          "failed": 849,
+          "strict_path": 834,
+          "strict_destination": 901,
+          "with_gap": 983,
+          "with_gap_strict": 447,
+          "end_distance_le6": 0,
+          "unique_pairs": 1314,
+          "unique_pairs_strict": 622,
+          "horizons": {
+            "128": 714,
+            "192": 274,
+            "256": 211,
+            "384": 252,
+            "512": 176
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        }
+      },
+      "all": {
+        "witnessed_return": {
+          "offers": 420,
+          "strict": 382,
+          "failed": 38,
+          "strict_path": 390,
+          "strict_destination": 391,
+          "with_gap": 209,
+          "with_gap_strict": 194,
+          "end_distance_le6": 0,
+          "unique_pairs": 324,
+          "unique_pairs_strict": 291,
+          "horizons": {
+            "128": 281,
+            "192": 63,
+            "256": 29,
+            "384": 30,
+            "512": 17
+          }
+        },
+        "matched_return_rank": {
+          "offers": 420,
+          "strict": 357,
+          "failed": 63,
+          "strict_path": 362,
+          "strict_destination": 374,
+          "with_gap": 176,
+          "with_gap_strict": 152,
+          "end_distance_le6": 0,
+          "unique_pairs": 332,
+          "unique_pairs_strict": 279,
+          "horizons": {
+            "128": 163,
+            "192": 98,
+            "256": 75,
+            "384": 61,
+            "512": 23
+          }
+        },
+        "return_only": {
+          "offers": 880,
+          "strict": 711,
+          "failed": 169,
+          "strict_path": 730,
+          "strict_destination": 734,
+          "with_gap": 382,
+          "with_gap_strict": 321,
+          "end_distance_le6": 0,
+          "unique_pairs": 639,
+          "unique_pairs_strict": 517,
+          "horizons": {
+            "128": 547,
+            "192": 142,
+            "256": 70,
+            "384": 74,
+            "512": 47
+          }
+        },
+        "witness_only": {
+          "offers": 622,
+          "strict": 526,
+          "failed": 96,
+          "strict_path": 539,
+          "strict_destination": 547,
+          "with_gap": 333,
+          "with_gap_strict": 282,
+          "end_distance_le6": 0,
+          "unique_pairs": 491,
+          "unique_pairs_strict": 407,
+          "horizons": {
+            "128": 395,
+            "192": 83,
+            "256": 55,
+            "384": 56,
+            "512": 33
+          }
+        },
+        "ungated": {
+          "offers": 2325,
+          "strict": 1337,
+          "failed": 988,
+          "strict_path": 1411,
+          "strict_destination": 1483,
+          "with_gap": 1295,
+          "with_gap_strict": 696,
+          "end_distance_le6": 0,
+          "unique_pairs": 1684,
+          "unique_pairs_strict": 940,
+          "horizons": {
+            "128": 1082,
+            "192": 357,
+            "256": 267,
+            "384": 348,
+            "512": 271
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 595,
+          "strict": 508,
+          "failed": 87,
+          "strict_path": 524,
+          "strict_destination": 516,
+          "with_gap": 245,
+          "with_gap_strict": 215,
+          "end_distance_le6": 0,
+          "unique_pairs": 431,
+          "unique_pairs_strict": 364,
+          "horizons": {
+            "128": 368,
+            "192": 83,
+            "256": 56,
+            "384": 50,
+            "512": 38
+          }
+        }
+      }
+    },
+    "matched": {
+      "residual": {
+        "strict_difference": 6,
+        "depth_wins": 5,
+        "ties": 24,
+        "losses": 2
+      },
+      "all": {
+        "strict_difference": 25,
+        "depth_wins": 11,
+        "ties": 19,
+        "losses": 1
+      }
+    }
+  },
+  "PHerc0139_single": {
+    "centers": 14,
+    "total": {
+      "coverage": {
+        "natural_endpoints": 30772,
+        "eight_sample_seed": 30772,
+        "nearest_line_within4": 593,
+        "tangent_cos_at_least_0.9": 570,
+        "reference_has_1024_forward": 457,
+        "incoming_8_match_same_line": 297,
+        "eligible": 297,
+        "unique_reference_lines": 57
+      },
+      "residual_tips": 151,
+      "destination_screen": {
+        "attempts": 1485,
+        "unsupported": 699,
+        "same_component": 172,
+        "collapsed": 0,
+        "candidates": 614
+      },
+      "residual": {
+        "witnessed_return": {
+          "offers": 8,
+          "strict": 7,
+          "failed": 1,
+          "strict_path": 7,
+          "strict_destination": 7,
+          "with_gap": 7,
+          "with_gap_strict": 7,
+          "end_distance_le6": 0,
+          "unique_pairs": 7,
+          "unique_pairs_strict": 6,
+          "horizons": {
+            "128": 6,
+            "192": 0,
+            "256": 0,
+            "384": 2,
+            "512": 0
+          }
+        },
+        "matched_return_rank": {
+          "offers": 8,
+          "strict": 7,
+          "failed": 1,
+          "strict_path": 7,
+          "strict_destination": 7,
+          "with_gap": 7,
+          "with_gap_strict": 7,
+          "end_distance_le6": 0,
+          "unique_pairs": 7,
+          "unique_pairs_strict": 6,
+          "horizons": {
+            "128": 5,
+            "192": 1,
+            "256": 0,
+            "384": 2,
+            "512": 0
+          }
+        },
+        "return_only": {
+          "offers": 23,
+          "strict": 16,
+          "failed": 7,
+          "strict_path": 17,
+          "strict_destination": 18,
+          "with_gap": 17,
+          "with_gap_strict": 14,
+          "end_distance_le6": 0,
+          "unique_pairs": 19,
+          "unique_pairs_strict": 13,
+          "horizons": {
+            "128": 13,
+            "192": 2,
+            "256": 2,
+            "384": 4,
+            "512": 2
+          }
+        },
+        "witness_only": {
+          "offers": 22,
+          "strict": 18,
+          "failed": 4,
+          "strict_path": 18,
+          "strict_destination": 19,
+          "with_gap": 13,
+          "with_gap_strict": 12,
+          "end_distance_le6": 0,
+          "unique_pairs": 21,
+          "unique_pairs_strict": 17,
+          "horizons": {
+            "128": 19,
+            "192": 0,
+            "256": 1,
+            "384": 2,
+            "512": 0
+          }
+        },
+        "ungated": {
+          "offers": 117,
+          "strict": 50,
+          "failed": 67,
+          "strict_path": 52,
+          "strict_destination": 61,
+          "with_gap": 82,
+          "with_gap_strict": 34,
+          "end_distance_le6": 0,
+          "unique_pairs": 102,
+          "unique_pairs_strict": 44,
+          "horizons": {
+            "128": 50,
+            "192": 18,
+            "256": 12,
+            "384": 25,
+            "512": 12
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        }
+      },
+      "all": {
+        "witnessed_return": {
+          "offers": 70,
+          "strict": 66,
+          "failed": 4,
+          "strict_path": 68,
+          "strict_destination": 66,
+          "with_gap": 51,
+          "with_gap_strict": 48,
+          "end_distance_le6": 0,
+          "unique_pairs": 57,
+          "unique_pairs_strict": 53,
+          "horizons": {
+            "128": 36,
+            "192": 12,
+            "256": 12,
+            "384": 7,
+            "512": 3
+          }
+        },
+        "matched_return_rank": {
+          "offers": 70,
+          "strict": 63,
+          "failed": 7,
+          "strict_path": 64,
+          "strict_destination": 65,
+          "with_gap": 52,
+          "with_gap_strict": 49,
+          "end_distance_le6": 0,
+          "unique_pairs": 55,
+          "unique_pairs_strict": 49,
+          "horizons": {
+            "128": 20,
+            "192": 11,
+            "256": 17,
+            "384": 17,
+            "512": 5
+          }
+        },
+        "return_only": {
+          "offers": 96,
+          "strict": 84,
+          "failed": 12,
+          "strict_path": 87,
+          "strict_destination": 87,
+          "with_gap": 63,
+          "with_gap_strict": 56,
+          "end_distance_le6": 0,
+          "unique_pairs": 75,
+          "unique_pairs_strict": 65,
+          "horizons": {
+            "128": 51,
+            "192": 16,
+            "256": 14,
+            "384": 10,
+            "512": 5
+          }
+        },
+        "witness_only": {
+          "offers": 88,
+          "strict": 81,
+          "failed": 7,
+          "strict_path": 83,
+          "strict_destination": 82,
+          "with_gap": 59,
+          "with_gap_strict": 55,
+          "end_distance_le6": 0,
+          "unique_pairs": 69,
+          "unique_pairs_strict": 63,
+          "horizons": {
+            "128": 51,
+            "192": 14,
+            "256": 12,
+            "384": 8,
+            "512": 3
+          }
+        },
+        "ungated": {
+          "offers": 200,
+          "strict": 125,
+          "failed": 75,
+          "strict_path": 129,
+          "strict_destination": 139,
+          "with_gap": 131,
+          "with_gap_strict": 78,
+          "end_distance_le6": 0,
+          "unique_pairs": 156,
+          "unique_pairs_strict": 96,
+          "horizons": {
+            "128": 92,
+            "192": 35,
+            "256": 23,
+            "384": 32,
+            "512": 18
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 80,
+          "strict": 75,
+          "failed": 5,
+          "strict_path": 76,
+          "strict_destination": 77,
+          "with_gap": 47,
+          "with_gap_strict": 44,
+          "end_distance_le6": 0,
+          "unique_pairs": 61,
+          "unique_pairs_strict": 57,
+          "horizons": {
+            "128": 42,
+            "192": 17,
+            "256": 11,
+            "384": 6,
+            "512": 4
+          }
+        }
+      }
+    },
+    "matched": {
+      "residual": {
+        "strict_difference": 0,
+        "depth_wins": 0,
+        "ties": 14,
+        "losses": 0
+      },
+      "all": {
+        "strict_difference": 3,
+        "depth_wins": 4,
+        "ties": 9,
+        "losses": 1
+      }
+    }
+  },
+  "PHerc0814": {
+    "centers": 3,
+    "total": {
+      "coverage": {
+        "natural_endpoints": 15864,
+        "eight_sample_seed": 15864,
+        "nearest_line_within4": 161,
+        "tangent_cos_at_least_0.9": 150,
+        "reference_has_1024_forward": 30,
+        "incoming_8_match_same_line": 17,
+        "eligible": 17,
+        "unique_reference_lines": 124
+      },
+      "residual_tips": 11,
+      "destination_screen": {
+        "attempts": 85,
+        "unsupported": 20,
+        "same_component": 27,
+        "collapsed": 0,
+        "candidates": 38
+      },
+      "residual": {
+        "witnessed_return": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "matched_return_rank": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "return_only": {
+          "offers": 2,
+          "strict": 1,
+          "failed": 1,
+          "strict_path": 1,
+          "strict_destination": 2,
+          "with_gap": 1,
+          "with_gap_strict": 1,
+          "end_distance_le6": 0,
+          "unique_pairs": 2,
+          "unique_pairs_strict": 1,
+          "horizons": {
+            "128": 0,
+            "192": 1,
+            "256": 1,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "witness_only": {
+          "offers": 1,
+          "strict": 1,
+          "failed": 0,
+          "strict_path": 1,
+          "strict_destination": 1,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 1,
+          "unique_pairs_strict": 1,
+          "horizons": {
+            "128": 1,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "ungated": {
+          "offers": 10,
+          "strict": 5,
+          "failed": 5,
+          "strict_path": 5,
+          "strict_destination": 8,
+          "with_gap": 8,
+          "with_gap_strict": 4,
+          "end_distance_le6": 0,
+          "unique_pairs": 10,
+          "unique_pairs_strict": 5,
+          "horizons": {
+            "128": 3,
+            "192": 2,
+            "256": 3,
+            "384": 2,
+            "512": 0
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        }
+      },
+      "all": {
+        "witnessed_return": {
+          "offers": 1,
+          "strict": 1,
+          "failed": 0,
+          "strict_path": 1,
+          "strict_destination": 1,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 1,
+          "unique_pairs_strict": 1,
+          "horizons": {
+            "128": 1,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "matched_return_rank": {
+          "offers": 1,
+          "strict": 1,
+          "failed": 0,
+          "strict_path": 1,
+          "strict_destination": 1,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 1,
+          "unique_pairs_strict": 1,
+          "horizons": {
+            "128": 1,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "return_only": {
+          "offers": 3,
+          "strict": 2,
+          "failed": 1,
+          "strict_path": 2,
+          "strict_destination": 3,
+          "with_gap": 1,
+          "with_gap_strict": 1,
+          "end_distance_le6": 0,
+          "unique_pairs": 3,
+          "unique_pairs_strict": 2,
+          "horizons": {
+            "128": 1,
+            "192": 1,
+            "256": 1,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "witness_only": {
+          "offers": 2,
+          "strict": 2,
+          "failed": 0,
+          "strict_path": 2,
+          "strict_destination": 2,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 2,
+          "unique_pairs_strict": 2,
+          "horizons": {
+            "128": 2,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "ungated": {
+          "offers": 12,
+          "strict": 7,
+          "failed": 5,
+          "strict_path": 7,
+          "strict_destination": 10,
+          "with_gap": 8,
+          "with_gap_strict": 4,
+          "end_distance_le6": 0,
+          "unique_pairs": 12,
+          "unique_pairs_strict": 7,
+          "horizons": {
+            "128": 5,
+            "192": 2,
+            "256": 3,
+            "384": 2,
+            "512": 0
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 2,
+          "strict": 2,
+          "failed": 0,
+          "strict_path": 2,
+          "strict_destination": 2,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 2,
+          "unique_pairs_strict": 2,
+          "horizons": {
+            "128": 2,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        }
+      }
+    },
+    "matched": {
+      "residual": {
+        "strict_difference": 0,
+        "depth_wins": 0,
+        "ties": 3,
+        "losses": 0
+      },
+      "all": {
+        "strict_difference": 0,
+        "depth_wins": 0,
+        "ties": 3,
+        "losses": 0
+      }
+    }
+  },
+  "PHerc0211": {
+    "centers": 12,
+    "total": {
+      "coverage": {
+        "natural_endpoints": 36168,
+        "eight_sample_seed": 36168,
+        "nearest_line_within4": 67,
+        "tangent_cos_at_least_0.9": 65,
+        "reference_has_1024_forward": 47,
+        "incoming_8_match_same_line": 41,
+        "eligible": 41,
+        "unique_reference_lines": 21
+      },
+      "residual_tips": 22,
+      "destination_screen": {
+        "attempts": 205,
+        "unsupported": 117,
+        "same_component": 10,
+        "collapsed": 0,
+        "candidates": 78
+      },
+      "residual": {
+        "witnessed_return": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "matched_return_rank": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "return_only": {
+          "offers": 8,
+          "strict": 8,
+          "failed": 0,
+          "strict_path": 8,
+          "strict_destination": 8,
+          "with_gap": 7,
+          "with_gap_strict": 7,
+          "end_distance_le6": 0,
+          "unique_pairs": 6,
+          "unique_pairs_strict": 6,
+          "horizons": {
+            "128": 5,
+            "192": 3,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "witness_only": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "ungated": {
+          "offers": 9,
+          "strict": 9,
+          "failed": 0,
+          "strict_path": 9,
+          "strict_destination": 9,
+          "with_gap": 7,
+          "with_gap_strict": 7,
+          "end_distance_le6": 0,
+          "unique_pairs": 7,
+          "unique_pairs_strict": 7,
+          "horizons": {
+            "128": 6,
+            "192": 3,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 0,
+          "strict": 0,
+          "failed": 0,
+          "strict_path": 0,
+          "strict_destination": 0,
+          "with_gap": 0,
+          "with_gap_strict": 0,
+          "end_distance_le6": 0,
+          "unique_pairs": 0,
+          "unique_pairs_strict": 0,
+          "horizons": {
+            "128": 0,
+            "192": 0,
+            "256": 0,
+            "384": 0,
+            "512": 0
+          }
+        }
+      },
+      "all": {
+        "witnessed_return": {
+          "offers": 15,
+          "strict": 15,
+          "failed": 0,
+          "strict_path": 15,
+          "strict_destination": 15,
+          "with_gap": 15,
+          "with_gap_strict": 15,
+          "end_distance_le6": 0,
+          "unique_pairs": 11,
+          "unique_pairs_strict": 11,
+          "horizons": {
+            "128": 6,
+            "192": 6,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          }
+        },
+        "matched_return_rank": {
+          "offers": 15,
+          "strict": 15,
+          "failed": 0,
+          "strict_path": 15,
+          "strict_destination": 15,
+          "with_gap": 15,
+          "with_gap_strict": 15,
+          "end_distance_le6": 0,
+          "unique_pairs": 13,
+          "unique_pairs_strict": 13,
+          "horizons": {
+            "128": 3,
+            "192": 4,
+            "256": 2,
+            "384": 5,
+            "512": 1
+          }
+        },
+        "return_only": {
+          "offers": 25,
+          "strict": 25,
+          "failed": 0,
+          "strict_path": 25,
+          "strict_destination": 25,
+          "with_gap": 22,
+          "with_gap_strict": 22,
+          "end_distance_le6": 0,
+          "unique_pairs": 19,
+          "unique_pairs_strict": 19,
+          "horizons": {
+            "128": 12,
+            "192": 10,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          }
+        },
+        "witness_only": {
+          "offers": 15,
+          "strict": 15,
+          "failed": 0,
+          "strict_path": 15,
+          "strict_destination": 15,
+          "with_gap": 15,
+          "with_gap_strict": 15,
+          "end_distance_le6": 0,
+          "unique_pairs": 11,
+          "unique_pairs_strict": 11,
+          "horizons": {
+            "128": 6,
+            "192": 6,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          }
+        },
+        "ungated": {
+          "offers": 27,
+          "strict": 26,
+          "failed": 1,
+          "strict_path": 26,
+          "strict_destination": 26,
+          "with_gap": 23,
+          "with_gap_strict": 22,
+          "end_distance_le6": 0,
+          "unique_pairs": 21,
+          "unique_pairs_strict": 20,
+          "horizons": {
+            "128": 13,
+            "192": 10,
+            "256": 1,
+            "384": 1,
+            "512": 2
+          }
+        },
+        "adaptive_prefix": {
+          "offers": 17,
+          "strict": 17,
+          "failed": 0,
+          "strict_path": 17,
+          "strict_destination": 17,
+          "with_gap": 15,
+          "with_gap_strict": 15,
+          "end_distance_le6": 0,
+          "unique_pairs": 13,
+          "unique_pairs_strict": 13,
+          "horizons": {
+            "128": 7,
+            "192": 7,
+            "256": 1,
+            "384": 1,
+            "512": 1
+          }
+        }
+      }
+    },
+    "matched": {
+      "residual": {
+        "strict_difference": 0,
+        "depth_wins": 0,
+        "ties": 12,
+        "losses": 0
+      },
+      "all": {
+        "strict_difference": 0,
+        "depth_wins": 0,
+        "ties": 12,
+        "losses": 0
+      }
+    }
+  }
+}

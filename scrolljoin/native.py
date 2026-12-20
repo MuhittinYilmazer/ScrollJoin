@@ -53,17 +53,20 @@ def sources(scan, single=False):
 
 
 def acquire(folder, scan, *, single=False):
+    return acquire_at(folder, scan, sources(scan, single), CENTERS[scan])
+
+
+def acquire_at(folder, scan, meshes, centers):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=False)
-    budget = Reader(1100)
+    budget = Reader(1500)
     patches = {}
-    for i, url in sources(scan, single):
+    for i, url in meshes:
         # No mask files were present for these snapshots.
         with TemporaryDirectory() as tmp:
             for name in ('meta.json', 'x.tif', 'y.tif', 'z.tif'):
                 (Path(tmp)/name).write_bytes(budget.read(url, name))
             patches[i] = load_patch(tmp)
-    centers = CENTERS[scan]
     seen = []
     for pack in iter_slabs(Reader(1900), location(scan), centers=centers):
         z = int(pack['z'][2])

@@ -1,0 +1,686 @@
+{
+  "development": {
+    "Paris4_pilot": {
+      "centers": 14,
+      "endpoints": 148246,
+      "total": {
+        "eligible": 1876,
+        "slots": 220,
+        "original": 360,
+        "flow": 731,
+        "original_gate": 121,
+        "same": 176,
+        "reverse": 192,
+        "learned": 191,
+        "consensus": 195
+      },
+      "paired_all": {
+        "n": 1876,
+        "original": 360,
+        "flow": 731,
+        "corrected_ribbon": 558,
+        "gained": 414,
+        "lost": 43
+      },
+      "paired_old": {
+        "n": 220,
+        "original": 121,
+        "flow": 176,
+        "corrected_ribbon": 177,
+        "gained": 59,
+        "lost": 4
+      },
+      "paired_reverse": {
+        "n": 220,
+        "original": 110,
+        "flow": 192,
+        "corrected_ribbon": 171,
+        "gained": 84,
+        "lost": 2
+      },
+      "fixed_budget": {
+        "reverse": 192,
+        "learned": 191,
+        "gate_first": 187,
+        "gate_reverse": 188,
+        "support_first": 189,
+        "agreement_first": 193,
+        "consensus": 195
+      },
+      "depths": {
+        "net": 4,
+        "wins": 3,
+        "ties": 10,
+        "losses": 1,
+        "omit_one_range": [
+          1,
+          5
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 67,
+        "dropped": 43,
+        "added": 59
+      },
+      "learned_to_consensus": {
+        "swaps": 22,
+        "dropped": 15,
+        "added": 19
+      }
+    },
+    "Paris4_repeat": {
+      "centers": 18,
+      "endpoints": 175078,
+      "total": {
+        "eligible": 2387,
+        "slots": 284,
+        "original": 343,
+        "flow": 823,
+        "original_gate": 152,
+        "same": 236,
+        "reverse": 240,
+        "learned": 246,
+        "consensus": 244
+      },
+      "paired_all": {
+        "n": 2387,
+        "original": 343,
+        "flow": 823,
+        "corrected_ribbon": 651,
+        "gained": 508,
+        "lost": 28
+      },
+      "paired_old": {
+        "n": 284,
+        "original": 152,
+        "flow": 236,
+        "corrected_ribbon": 238,
+        "gained": 92,
+        "lost": 8
+      },
+      "paired_reverse": {
+        "n": 284,
+        "original": 126,
+        "flow": 240,
+        "corrected_ribbon": 223,
+        "gained": 117,
+        "lost": 3
+      },
+      "fixed_budget": {
+        "reverse": 240,
+        "learned": 246,
+        "gate_first": 244,
+        "gate_reverse": 239,
+        "support_first": 243,
+        "agreement_first": 246,
+        "consensus": 244
+      },
+      "depths": {
+        "net": -2,
+        "wins": 1,
+        "ties": 14,
+        "losses": 3,
+        "omit_one_range": [
+          -3,
+          -1
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 74,
+        "dropped": 52,
+        "added": 56
+      },
+      "learned_to_consensus": {
+        "swaps": 11,
+        "dropped": 10,
+        "added": 8
+      }
+    },
+    "Paris4_24": {
+      "centers": 24,
+      "endpoints": 236924,
+      "total": {
+        "eligible": 3014,
+        "slots": 393,
+        "original": 515,
+        "flow": 1060,
+        "original_gate": 205,
+        "same": 294,
+        "reverse": 300,
+        "learned": 324,
+        "consensus": 326
+      },
+      "paired_all": {
+        "n": 3014,
+        "original": 515,
+        "flow": 1060,
+        "corrected_ribbon": 853,
+        "gained": 572,
+        "lost": 27
+      },
+      "paired_old": {
+        "n": 393,
+        "original": 205,
+        "flow": 294,
+        "corrected_ribbon": 295,
+        "gained": 94,
+        "lost": 5
+      },
+      "paired_reverse": {
+        "n": 393,
+        "original": 197,
+        "flow": 300,
+        "corrected_ribbon": 280,
+        "gained": 111,
+        "lost": 8
+      },
+      "fixed_budget": {
+        "reverse": 300,
+        "learned": 324,
+        "gate_first": 319,
+        "gate_reverse": 306,
+        "support_first": 327,
+        "agreement_first": 321,
+        "consensus": 326
+      },
+      "depths": {
+        "net": 2,
+        "wins": 2,
+        "ties": 22,
+        "losses": 0,
+        "omit_one_range": [
+          1,
+          2
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 103,
+        "dropped": 69,
+        "added": 75
+      },
+      "learned_to_consensus": {
+        "swaps": 16,
+        "dropped": 12,
+        "added": 14
+      }
+    },
+    "Paris4_31": {
+      "centers": 31,
+      "endpoints": 302044,
+      "total": {
+        "eligible": 3810,
+        "slots": 465,
+        "original": 535,
+        "flow": 1235,
+        "original_gate": 238,
+        "same": 365,
+        "reverse": 371,
+        "learned": 390,
+        "consensus": 388
+      },
+      "paired_all": {
+        "n": 3810,
+        "original": 535,
+        "flow": 1235,
+        "corrected_ribbon": 970,
+        "gained": 747,
+        "lost": 47
+      },
+      "paired_old": {
+        "n": 465,
+        "original": 238,
+        "flow": 365,
+        "corrected_ribbon": 369,
+        "gained": 133,
+        "lost": 6
+      },
+      "paired_reverse": {
+        "n": 465,
+        "original": 229,
+        "flow": 371,
+        "corrected_ribbon": 354,
+        "gained": 146,
+        "lost": 4
+      },
+      "fixed_budget": {
+        "reverse": 371,
+        "learned": 390,
+        "gate_first": 380,
+        "gate_reverse": 374,
+        "support_first": 383,
+        "agreement_first": 387,
+        "consensus": 388
+      },
+      "depths": {
+        "net": -2,
+        "wins": 1,
+        "ties": 27,
+        "losses": 3,
+        "omit_one_range": [
+          -3,
+          -1
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 117,
+        "dropped": 84,
+        "added": 90
+      },
+      "learned_to_consensus": {
+        "swaps": 15,
+        "dropped": 14,
+        "added": 12
+      }
+    },
+    "PHerc0139_single": {
+      "centers": 14,
+      "endpoints": 30772,
+      "total": {
+        "eligible": 297,
+        "slots": 62,
+        "original": 86,
+        "flow": 130,
+        "original_gate": 54,
+        "same": 55,
+        "reverse": 53,
+        "learned": 53,
+        "consensus": 54
+      },
+      "paired_all": {
+        "n": 297,
+        "original": 86,
+        "flow": 130,
+        "corrected_ribbon": 103,
+        "gained": 47,
+        "lost": 3
+      },
+      "paired_old": {
+        "n": 62,
+        "original": 54,
+        "flow": 55,
+        "corrected_ribbon": 54,
+        "gained": 2,
+        "lost": 1
+      },
+      "paired_reverse": {
+        "n": 62,
+        "original": 47,
+        "flow": 53,
+        "corrected_ribbon": 49,
+        "gained": 6,
+        "lost": 0
+      },
+      "fixed_budget": {
+        "reverse": 53,
+        "learned": 53,
+        "gate_first": 55,
+        "gate_reverse": 56,
+        "support_first": 54,
+        "agreement_first": 54,
+        "consensus": 54
+      },
+      "depths": {
+        "net": 1,
+        "wins": 2,
+        "ties": 11,
+        "losses": 1,
+        "omit_one_range": [
+          0,
+          2
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 9,
+        "dropped": 7,
+        "added": 5
+      },
+      "learned_to_consensus": {
+        "swaps": 6,
+        "dropped": 3,
+        "added": 4
+      }
+    },
+    "PHerc0814": {
+      "centers": 3,
+      "endpoints": 15864,
+      "total": {
+        "eligible": 17,
+        "slots": 0,
+        "original": 2,
+        "flow": 2,
+        "original_gate": 0,
+        "same": 0,
+        "reverse": 0,
+        "learned": 0,
+        "consensus": 0
+      },
+      "paired_all": {
+        "n": 17,
+        "original": 2,
+        "flow": 2,
+        "corrected_ribbon": 3,
+        "gained": 1,
+        "lost": 1
+      },
+      "paired_old": {
+        "n": 0,
+        "original": 0,
+        "flow": 0,
+        "corrected_ribbon": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "paired_reverse": {
+        "n": 0,
+        "original": 0,
+        "flow": 0,
+        "corrected_ribbon": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "fixed_budget": {
+        "reverse": 0,
+        "learned": 0,
+        "gate_first": 0,
+        "gate_reverse": 0,
+        "support_first": 0,
+        "agreement_first": 0,
+        "consensus": 0
+      },
+      "depths": {
+        "net": 0,
+        "wins": 0,
+        "ties": 3,
+        "losses": 0,
+        "omit_one_range": [
+          0,
+          0
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 0,
+        "dropped": 0,
+        "added": 0
+      },
+      "learned_to_consensus": {
+        "swaps": 0,
+        "dropped": 0,
+        "added": 0
+      }
+    },
+    "PHerc0211": {
+      "centers": 12,
+      "endpoints": 36168,
+      "total": {
+        "eligible": 41,
+        "slots": 9,
+        "original": 18,
+        "flow": 18,
+        "original_gate": 9,
+        "same": 9,
+        "reverse": 9,
+        "learned": 9,
+        "consensus": 9
+      },
+      "paired_all": {
+        "n": 41,
+        "original": 18,
+        "flow": 18,
+        "corrected_ribbon": 18,
+        "gained": 0,
+        "lost": 0
+      },
+      "paired_old": {
+        "n": 9,
+        "original": 9,
+        "flow": 9,
+        "corrected_ribbon": 9,
+        "gained": 0,
+        "lost": 0
+      },
+      "paired_reverse": {
+        "n": 9,
+        "original": 9,
+        "flow": 9,
+        "corrected_ribbon": 9,
+        "gained": 0,
+        "lost": 0
+      },
+      "fixed_budget": {
+        "reverse": 9,
+        "learned": 9,
+        "gate_first": 9,
+        "gate_reverse": 9,
+        "support_first": 9,
+        "agreement_first": 9,
+        "consensus": 9
+      },
+      "depths": {
+        "net": 0,
+        "wins": 0,
+        "ties": 12,
+        "losses": 0,
+        "omit_one_range": [
+          0,
+          0
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 0,
+        "dropped": 0,
+        "added": 0
+      },
+      "learned_to_consensus": {
+        "swaps": 0,
+        "dropped": 0,
+        "added": 0
+      }
+    }
+  },
+  "additional": {
+    "Paris4": {
+      "centers": 31,
+      "endpoints": 302006,
+      "total": {
+        "eligible": 2818,
+        "slots": 348,
+        "original": 474,
+        "flow": 1011,
+        "original_gate": 205,
+        "same": 297,
+        "reverse": 297,
+        "learned": 297,
+        "consensus": 296
+      },
+      "paired_all": {
+        "n": 2818,
+        "original": 474,
+        "flow": 1011,
+        "corrected_ribbon": 801,
+        "gained": 593,
+        "lost": 56
+      },
+      "paired_old": {
+        "n": 348,
+        "original": 205,
+        "flow": 297,
+        "corrected_ribbon": 303,
+        "gained": 96,
+        "lost": 4
+      },
+      "paired_reverse": {
+        "n": 348,
+        "original": 186,
+        "flow": 297,
+        "corrected_ribbon": 283,
+        "gained": 113,
+        "lost": 2
+      },
+      "fixed_budget": {
+        "reverse": 297,
+        "learned": 297,
+        "gate_first": 297,
+        "gate_reverse": 296,
+        "support_first": 288,
+        "agreement_first": 298,
+        "consensus": 296
+      },
+      "depths": {
+        "net": -1,
+        "wins": 0,
+        "ties": 30,
+        "losses": 1,
+        "omit_one_range": [
+          -1,
+          0
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 85,
+        "dropped": 67,
+        "added": 67
+      },
+      "learned_to_consensus": {
+        "swaps": 12,
+        "dropped": 11,
+        "added": 10
+      }
+    },
+    "PHerc0139": {
+      "centers": 15,
+      "endpoints": 33516,
+      "total": {
+        "eligible": 2408,
+        "slots": 659,
+        "original": 699,
+        "flow": 814,
+        "original_gate": 474,
+        "same": 468,
+        "reverse": 466,
+        "learned": 472,
+        "consensus": 475
+      },
+      "paired_all": {
+        "n": 2408,
+        "original": 699,
+        "flow": 814,
+        "corrected_ribbon": 701,
+        "gained": 181,
+        "lost": 66
+      },
+      "paired_old": {
+        "n": 659,
+        "original": 474,
+        "flow": 468,
+        "corrected_ribbon": 467,
+        "gained": 11,
+        "lost": 17
+      },
+      "paired_reverse": {
+        "n": 659,
+        "original": 458,
+        "flow": 466,
+        "corrected_ribbon": 451,
+        "gained": 24,
+        "lost": 16
+      },
+      "fixed_budget": {
+        "reverse": 466,
+        "learned": 472,
+        "gate_first": 468,
+        "gate_reverse": 467,
+        "support_first": 479,
+        "agreement_first": 475,
+        "consensus": 475
+      },
+      "depths": {
+        "net": 3,
+        "wins": 4,
+        "ties": 9,
+        "losses": 2,
+        "omit_one_range": [
+          -2,
+          7
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 66,
+        "dropped": 38,
+        "added": 36
+      },
+      "learned_to_consensus": {
+        "swaps": 35,
+        "dropped": 21,
+        "added": 24
+      }
+    },
+    "PHerc0814": {
+      "centers": 8,
+      "endpoints": 38756,
+      "total": {
+        "eligible": 26,
+        "slots": 2,
+        "original": 4,
+        "flow": 1,
+        "original_gate": 2,
+        "same": 1,
+        "reverse": 1,
+        "learned": 1,
+        "consensus": 1
+      },
+      "paired_all": {
+        "n": 26,
+        "original": 4,
+        "flow": 1,
+        "corrected_ribbon": 3,
+        "gained": 0,
+        "lost": 3
+      },
+      "paired_old": {
+        "n": 2,
+        "original": 2,
+        "flow": 1,
+        "corrected_ribbon": 2,
+        "gained": 0,
+        "lost": 1
+      },
+      "paired_reverse": {
+        "n": 2,
+        "original": 2,
+        "flow": 1,
+        "corrected_ribbon": 2,
+        "gained": 0,
+        "lost": 1
+      },
+      "fixed_budget": {
+        "reverse": 1,
+        "learned": 1,
+        "gate_first": 1,
+        "gate_reverse": 1,
+        "support_first": 1,
+        "agreement_first": 1,
+        "consensus": 1
+      },
+      "depths": {
+        "net": 0,
+        "wins": 0,
+        "ties": 8,
+        "losses": 0,
+        "omit_one_range": [
+          0,
+          0
+        ]
+      },
+      "same_to_reverse": {
+        "swaps": 0,
+        "dropped": 0,
+        "added": 0
+      },
+      "learned_to_consensus": {
+        "swaps": 0,
+        "dropped": 0,
+        "added": 0
+      }
+    }
+  }
+}

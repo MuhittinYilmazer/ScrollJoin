@@ -1,0 +1,269 @@
+{
+  "centers": 8,
+  "total": {
+    "coverage": {
+      "natural_endpoints": 38756,
+      "eight_sample_seed": 38756,
+      "nearest_line_within4": 234,
+      "tangent_cos_at_least_0.9": 224,
+      "reference_has_1024_forward": 43,
+      "incoming_8_match_same_line": 26,
+      "eligible": 26,
+      "unique_reference_lines": 128
+    },
+    "residual_tips": 17,
+    "destination_screen": {
+      "attempts": 130,
+      "unsupported": 35,
+      "same_component": 33,
+      "collapsed": 0,
+      "candidates": 62
+    },
+    "residual": {
+      "witnessed_return": {
+        "offers": 1,
+        "strict": 1,
+        "failed": 0,
+        "strict_path": 1,
+        "strict_destination": 1,
+        "with_gap": 0,
+        "with_gap_strict": 0,
+        "end_distance_le6": 0,
+        "unique_pairs": 1,
+        "unique_pairs_strict": 1,
+        "horizons": {
+          "128": 1,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      },
+      "matched_return_rank": {
+        "offers": 1,
+        "strict": 1,
+        "failed": 0,
+        "strict_path": 1,
+        "strict_destination": 1,
+        "with_gap": 0,
+        "with_gap_strict": 0,
+        "end_distance_le6": 0,
+        "unique_pairs": 1,
+        "unique_pairs_strict": 1,
+        "horizons": {
+          "128": 1,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      },
+      "return_only": {
+        "offers": 4,
+        "strict": 3,
+        "failed": 1,
+        "strict_path": 3,
+        "strict_destination": 3,
+        "with_gap": 1,
+        "with_gap_strict": 1,
+        "end_distance_le6": 0,
+        "unique_pairs": 4,
+        "unique_pairs_strict": 3,
+        "horizons": {
+          "128": 3,
+          "192": 1,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      },
+      "witness_only": {
+        "offers": 1,
+        "strict": 1,
+        "failed": 0,
+        "strict_path": 1,
+        "strict_destination": 1,
+        "with_gap": 0,
+        "with_gap_strict": 0,
+        "end_distance_le6": 0,
+        "unique_pairs": 1,
+        "unique_pairs_strict": 1,
+        "horizons": {
+          "128": 1,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      },
+      "ungated": {
+        "offers": 14,
+        "strict": 8,
+        "failed": 6,
+        "strict_path": 8,
+        "strict_destination": 10,
+        "with_gap": 7,
+        "with_gap_strict": 3,
+        "end_distance_le6": 0,
+        "unique_pairs": 12,
+        "unique_pairs_strict": 6,
+        "horizons": {
+          "128": 8,
+          "192": 2,
+          "256": 0,
+          "384": 3,
+          "512": 1
+        }
+      },
+      "adaptive_prefix": {
+        "offers": 0,
+        "strict": 0,
+        "failed": 0,
+        "strict_path": 0,
+        "strict_destination": 0,
+        "with_gap": 0,
+        "with_gap_strict": 0,
+        "end_distance_le6": 0,
+        "unique_pairs": 0,
+        "unique_pairs_strict": 0,
+        "horizons": {
+          "128": 0,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      }
+    },
+    "all": {
+      "witnessed_return": {
+        "offers": 3,
+        "strict": 2,
+        "failed": 1,
+        "strict_path": 2,
+        "strict_destination": 2,
+        "with_gap": 0,
+        "with_gap_strict": 0,
+        "end_distance_le6": 0,
+        "unique_pairs": 3,
+        "unique_pairs_strict": 2,
+        "horizons": {
+          "128": 3,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      },
+      "matched_return_rank": {
+        "offers": 3,
+        "strict": 2,
+        "failed": 1,
+        "strict_path": 2,
+        "strict_destination": 2,
+        "with_gap": 1,
+        "with_gap_strict": 1,
+        "end_distance_le6": 0,
+        "unique_pairs": 3,
+        "unique_pairs_strict": 2,
+        "horizons": {
+          "128": 2,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 1
+        }
+      },
+      "return_only": {
+        "offers": 7,
+        "strict": 5,
+        "failed": 2,
+        "strict_path": 5,
+        "strict_destination": 5,
+        "with_gap": 1,
+        "with_gap_strict": 1,
+        "end_distance_le6": 0,
+        "unique_pairs": 7,
+        "unique_pairs_strict": 5,
+        "horizons": {
+          "128": 6,
+          "192": 1,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      },
+      "witness_only": {
+        "offers": 3,
+        "strict": 2,
+        "failed": 1,
+        "strict_path": 2,
+        "strict_destination": 2,
+        "with_gap": 0,
+        "with_gap_strict": 0,
+        "end_distance_le6": 0,
+        "unique_pairs": 3,
+        "unique_pairs_strict": 2,
+        "horizons": {
+          "128": 3,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      },
+      "ungated": {
+        "offers": 17,
+        "strict": 10,
+        "failed": 7,
+        "strict_path": 10,
+        "strict_destination": 12,
+        "with_gap": 7,
+        "with_gap_strict": 3,
+        "end_distance_le6": 0,
+        "unique_pairs": 15,
+        "unique_pairs_strict": 8,
+        "horizons": {
+          "128": 11,
+          "192": 2,
+          "256": 0,
+          "384": 3,
+          "512": 1
+        }
+      },
+      "adaptive_prefix": {
+        "offers": 3,
+        "strict": 2,
+        "failed": 1,
+        "strict_path": 2,
+        "strict_destination": 2,
+        "with_gap": 0,
+        "with_gap_strict": 0,
+        "end_distance_le6": 0,
+        "unique_pairs": 3,
+        "unique_pairs_strict": 2,
+        "horizons": {
+          "128": 3,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      }
+    }
+  },
+  "matched": {
+    "residual": {
+      "strict_difference": 0,
+      "depth_wins": 0,
+      "ties": 8,
+      "losses": 0
+    },
+    "all": {
+      "strict_difference": 0,
+      "depth_wins": 0,
+      "ties": 8,
+      "losses": 0
+    }
+  }
+}

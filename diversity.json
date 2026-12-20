@@ -1,0 +1,138 @@
+{
+  "Paris4": {
+    "depths": 25,
+    "eligible": 3046,
+    "available": {
+      "hits": 1137,
+      "length": 507845.752
+    },
+    "full": {
+      "slots": 405,
+      "methods": {
+        "learned": {
+          "hits": 354,
+          "length": 201054.076
+        },
+        "discounted": {
+          "hits": 286,
+          "length": 278904.949
+        },
+        "reverse": {
+          "hits": 331,
+          "length": 204805.047
+        },
+        "spaced": {
+          "hits": 294,
+          "length": 196512.259
+        }
+      },
+      "win_tie_loss": [
+        14,
+        9,
+        2
+      ],
+      "omit_one_delta": [
+        58110.984,
+        77973.292
+      ]
+    },
+    "early": {
+      "slots": 107,
+      "methods": {
+        "learned": {
+          "hits": 95,
+          "length": 67836.25
+        },
+        "discounted": {
+          "hits": 93,
+          "length": 95232.0
+        },
+        "reverse": {
+          "hits": 99,
+          "length": 77297.744
+        },
+        "spaced": {
+          "hits": 92,
+          "length": 81207.432
+        }
+      },
+      "win_tie_loss": [
+        9,
+        15,
+        1
+      ],
+      "omit_one_delta": [
+        18614.668,
+        27532.816
+      ]
+    }
+  },
+  "PHerc0139": {
+    "depths": 17,
+    "eligible": 703,
+    "available": {
+      "hits": 192,
+      "length": 76775.124
+    },
+    "full": {
+      "slots": 144,
+      "methods": {
+        "learned": {
+          "hits": 99,
+          "length": 37679.547
+        },
+        "discounted": {
+          "hits": 54,
+          "length": 49703.392
+        },
+        "reverse": {
+          "hits": 93,
+          "length": 36062.553
+        },
+        "spaced": {
+          "hits": 74,
+          "length": 32366.832
+        }
+      },
+      "win_tie_loss": [
+        4,
+        11,
+        2
+      ],
+      "omit_one_delta": [
+        3877.256,
+        13047.846
+      ]
+    },
+    "early": {
+      "slots": 40,
+      "methods": {
+        "learned": {
+          "hits": 31,
+          "length": 16914.542
+        },
+        "discounted": {
+          "hits": 25,
+          "length": 25537.969
+        },
+        "reverse": {
+          "hits": 21,
+          "length": 15921.927
+        },
+        "spaced": {
+          "hits": 22,
+          "length": 20262.036
+        }
+      },
+      "win_tie_loss": [
+        4,
+        12,
+        1
+      ],
+      "omit_one_delta": [
+        4876.106,
+        8661.23
+      ]
+    }
+  }
+}

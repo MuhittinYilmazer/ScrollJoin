@@ -1,0 +1,269 @@
+{
+  "centers": 15,
+  "total": {
+    "coverage": {
+      "natural_endpoints": 33516,
+      "eight_sample_seed": 33516,
+      "nearest_line_within4": 3766,
+      "tangent_cos_at_least_0.9": 3637,
+      "reference_has_1024_forward": 3220,
+      "incoming_8_match_same_line": 2408,
+      "eligible": 2408,
+      "unique_reference_lines": 272
+    },
+    "residual_tips": 1219,
+    "destination_screen": {
+      "attempts": 12040,
+      "unsupported": 5960,
+      "same_component": 975,
+      "collapsed": 0,
+      "candidates": 5105
+    },
+    "residual": {
+      "witnessed_return": {
+        "offers": 92,
+        "strict": 77,
+        "failed": 15,
+        "strict_path": 77,
+        "strict_destination": 80,
+        "with_gap": 48,
+        "with_gap_strict": 42,
+        "end_distance_le6": 0,
+        "unique_pairs": 86,
+        "unique_pairs_strict": 71,
+        "horizons": {
+          "128": 52,
+          "192": 20,
+          "256": 5,
+          "384": 9,
+          "512": 6
+        }
+      },
+      "matched_return_rank": {
+        "offers": 92,
+        "strict": 75,
+        "failed": 17,
+        "strict_path": 75,
+        "strict_destination": 79,
+        "with_gap": 58,
+        "with_gap_strict": 49,
+        "end_distance_le6": 0,
+        "unique_pairs": 86,
+        "unique_pairs_strict": 69,
+        "horizons": {
+          "128": 39,
+          "192": 23,
+          "256": 15,
+          "384": 9,
+          "512": 6
+        }
+      },
+      "return_only": {
+        "offers": 240,
+        "strict": 180,
+        "failed": 60,
+        "strict_path": 183,
+        "strict_destination": 194,
+        "with_gap": 151,
+        "with_gap_strict": 118,
+        "end_distance_le6": 0,
+        "unique_pairs": 200,
+        "unique_pairs_strict": 144,
+        "horizons": {
+          "128": 132,
+          "192": 47,
+          "256": 22,
+          "384": 26,
+          "512": 13
+        }
+      },
+      "witness_only": {
+        "offers": 233,
+        "strict": 150,
+        "failed": 83,
+        "strict_path": 158,
+        "strict_destination": 163,
+        "with_gap": 108,
+        "with_gap_strict": 70,
+        "end_distance_le6": 0,
+        "unique_pairs": 210,
+        "unique_pairs_strict": 132,
+        "horizons": {
+          "128": 154,
+          "192": 36,
+          "256": 15,
+          "384": 20,
+          "512": 8
+        }
+      },
+      "ungated": {
+        "offers": 917,
+        "strict": 444,
+        "failed": 473,
+        "strict_path": 475,
+        "strict_destination": 542,
+        "with_gap": 593,
+        "with_gap_strict": 272,
+        "end_distance_le6": 0,
+        "unique_pairs": 780,
+        "unique_pairs_strict": 363,
+        "horizons": {
+          "128": 429,
+          "192": 158,
+          "256": 124,
+          "384": 128,
+          "512": 78
+        }
+      },
+      "adaptive_prefix": {
+        "offers": 0,
+        "strict": 0,
+        "failed": 0,
+        "strict_path": 0,
+        "strict_destination": 0,
+        "with_gap": 0,
+        "with_gap_strict": 0,
+        "end_distance_le6": 0,
+        "unique_pairs": 0,
+        "unique_pairs_strict": 0,
+        "horizons": {
+          "128": 0,
+          "192": 0,
+          "256": 0,
+          "384": 0,
+          "512": 0
+        }
+      }
+    },
+    "all": {
+      "witnessed_return": {
+        "offers": 706,
+        "strict": 638,
+        "failed": 68,
+        "strict_path": 646,
+        "strict_destination": 656,
+        "with_gap": 336,
+        "with_gap_strict": 296,
+        "end_distance_le6": 0,
+        "unique_pairs": 509,
+        "unique_pairs_strict": 450,
+        "horizons": {
+          "128": 329,
+          "192": 155,
+          "256": 88,
+          "384": 80,
+          "512": 54
+        }
+      },
+      "matched_return_rank": {
+        "offers": 706,
+        "strict": 618,
+        "failed": 88,
+        "strict_path": 624,
+        "strict_destination": 649,
+        "with_gap": 335,
+        "with_gap_strict": 290,
+        "end_distance_le6": 0,
+        "unique_pairs": 521,
+        "unique_pairs_strict": 453,
+        "horizons": {
+          "128": 205,
+          "192": 170,
+          "256": 144,
+          "384": 114,
+          "512": 73
+        }
+      },
+      "return_only": {
+        "offers": 962,
+        "strict": 832,
+        "failed": 130,
+        "strict_path": 843,
+        "strict_destination": 862,
+        "with_gap": 475,
+        "with_gap_strict": 405,
+        "end_distance_le6": 0,
+        "unique_pairs": 673,
+        "unique_pairs_strict": 570,
+        "horizons": {
+          "128": 466,
+          "192": 207,
+          "256": 113,
+          "384": 106,
+          "512": 70
+        }
+      },
+      "witness_only": {
+        "offers": 877,
+        "strict": 726,
+        "failed": 151,
+        "strict_path": 744,
+        "strict_destination": 754,
+        "with_gap": 417,
+        "with_gap_strict": 332,
+        "end_distance_le6": 0,
+        "unique_pairs": 650,
+        "unique_pairs_strict": 521,
+        "horizons": {
+          "128": 444,
+          "192": 170,
+          "256": 101,
+          "384": 96,
+          "512": 66
+        }
+      },
+      "ungated": {
+        "offers": 1702,
+        "strict": 1123,
+        "failed": 579,
+        "strict_path": 1166,
+        "strict_destination": 1239,
+        "with_gap": 964,
+        "with_gap_strict": 578,
+        "end_distance_le6": 0,
+        "unique_pairs": 1284,
+        "unique_pairs_strict": 800,
+        "horizons": {
+          "128": 777,
+          "192": 317,
+          "256": 221,
+          "384": 220,
+          "512": 167
+        }
+      },
+      "adaptive_prefix": {
+        "offers": 724,
+        "strict": 655,
+        "failed": 69,
+        "strict_path": 665,
+        "strict_destination": 670,
+        "with_gap": 322,
+        "with_gap_strict": 285,
+        "end_distance_le6": 0,
+        "unique_pairs": 518,
+        "unique_pairs_strict": 461,
+        "horizons": {
+          "128": 348,
+          "192": 159,
+          "256": 97,
+          "384": 67,
+          "512": 53
+        }
+      }
+    }
+  },
+  "matched": {
+    "residual": {
+      "strict_difference": 2,
+      "depth_wins": 6,
+      "ties": 4,
+      "losses": 5
+    },
+    "all": {
+      "strict_difference": 20,
+      "depth_wins": 10,
+      "ties": 0,
+      "losses": 5
+    }
+  }
+}
