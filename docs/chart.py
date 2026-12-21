@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 
 root = Path(__file__).resolve().parents[1]
-batches = [json.loads((root / name).read_text()) for name in ['summary.json', 'followup.json']]
+batches = [json.loads((root / 'results' / name).read_text()) for name in ['summary.json', 'followup.json']]
 s = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 456" role="img">',
      '<title>Both outer planes support 108 of 151 ScrollJoin pairs and 65 of 151 geometry picks</title>',
      '<rect width="900" height="456" rx="14" fill="#102629"/>',

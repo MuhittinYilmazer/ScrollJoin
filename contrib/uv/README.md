@@ -2,7 +2,7 @@
 
 **Yes, even in the original UV order.** In a CPU replay of PHerc0332 FR20, one patch passed Villa’s splice profile with 17 adjacent target pairs separated by at least half a turn. The export wrote 320 grid points on winding 58 and 21 on winding 59. The [export guard](splice-guard.patch) left the fitted coordinates in place. We recommend reporting this case before proposing a default policy.
 
-[Terminal capture](evidence.png) · [Three-cell reproducer](minimal.py) · [Issue and PR drafts](DRAFTS.md) · [Aggregate results](results.json)
+[Terminal capture](evidence.png) · [Three-cell reproducer](minimal.py) · [Aggregate results](results.json)
 
 ## What fails
 

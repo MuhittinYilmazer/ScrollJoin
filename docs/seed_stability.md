@@ -16,7 +16,7 @@ These are exploratory, correlated measurements from six surfaces in one scroll. 
 
 ## Reproduce
 
-Use the local caches from the [Paris 4 instructions](paris.md#reproduce). The [aggregate report](../seed_stability.json) lists the first and second folders as separate batches.
+Use the local caches from the [Paris 4 instructions](paris.md#reproduce). The [aggregate report](../results/seed_stability.json) lists the first and second folders as separate batches.
 
 ```bash
 python -m scrolljoin.seed_stability paris-pilot paris-repeat --patches paris-pilot/0000_* --workers 2 -o local-seeds.json

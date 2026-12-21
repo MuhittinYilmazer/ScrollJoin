@@ -4,7 +4,7 @@ The [frozen ranking](consensus_protocol.md) tested one idea. If Flow finds littl
 
 ## Additional sections
 
-[Sampling protocol](extension_protocol.md) · [Counts](../transfer_audit.json) · [Scoring code](../scrolljoin/transfer_audit.py)
+[Sampling protocol](extension_protocol.md) · [Counts](../results/transfer_audit.json) · [Scoring code](../scrolljoin/transfer_audit.py)
 
 Each depth contributes K slots, the number passing the original Ribbon gate among eligible natural ends. “Same” uses Flow at exactly those ends. “Reverse”, “learned” and “consensus” reorder all eligible Flow paths before taking K. The primary contrast is consensus minus learned. The last column counts depths with gains, ties and losses.
 

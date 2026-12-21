@@ -1,6 +1,6 @@
 # ScrollJoin 0.4 experiments
 
-**Archived local experiment.** The [project protocol](protocol.md) describes the selection rules. Git history supplies no independent registration. The [24-depth study](../flow_dev.json) informed development. The 31-depth sample shares its six reference surfaces, so outcomes can be strongly correlated. The new sections use separate XY planes.
+**Archived local experiment.** The [project protocol](protocol.md) describes the selection rules. Git history supplies no independent registration. The [24-depth study](../results/flow_dev.json) informed development. The 31-depth sample shares its six reference surfaces, so outcomes can be strongly correlated. The new sections use separate XY planes.
 
 ## Primary comparison
 
@@ -20,7 +20,7 @@ The historical comparison was the first row against the fifth. The strict differ
 
 Under the original gate, 28 of 85 arc matches fail at least one additional requirement. The correction smooths the coordinates and changes the sampled extent as well as progress, so these counts cannot isolate a pure distance effect. Arc agreement is a proximity and branch test against machine-grown reference geometry. Neither a physical layer switch nor readable text is directly observed.
 
-Against the old gate Flow's reverse rank won on 11 depths, tied on 19 and lost on one. Twelve ties had no slots. Four depths supplied 25 of the 35 net extra strict hits. Against corrected Ribbon's reverse rank it won on three, tied on 23 and lost on five. The local graph control gave 77/132. Flow with the old absolute gates scored 113/161 and doubling the cap gave 164/262. The latter budgets differ. [Counts by depth](../flow_paris.json) · [Selection code](../scrolljoin/compare.py)
+Against the old gate Flow's reverse rank won on 11 depths, tied on 19 and lost on one. Twelve ties had no slots. Four depths supplied 25 of the 35 net extra strict hits. Against corrected Ribbon's reverse rank it won on three, tied on 23 and lost on five. The local graph control gave 77/132. Flow with the old absolute gates scored 113/161 and doubling the cap gave 164/262. The latter budgets differ. [Counts by depth](../results/flow_paris.json) · [Selection code](../scrolljoin/compare.py)
 
 ## Geometry at identical starts
 
@@ -40,11 +40,11 @@ All rows use the same 728 attempts. Our [graph control](../scrolljoin/contour_gr
 
 At each step [Flow](../scrolljoin/ribbon.py) estimates the lateral displacement per depth of a moving sheet. It uses a narrow distance scale for positional attraction, borrows nearby tangents for orientation, and uses their change with depth to update the sheet tilt. [Progress correction](../scrolljoin/progress.py) takes an extra 64 voxels, smooths with a 20-voxel Gaussian and resamples by arc length. If smoothing leaves too little length, the original walk is retained. All methods use only the machine traces and starting chord for prediction. The reference selects the starting neighborhood and sign. The scan background is for inspection.
 
-Flow versus original won 155 starts and lost eight. Against corrected Ribbon it won 62 and lost 12. On the 318 long starts, the supplied track scored 159 before smoothing and 251 after. Flow scored 256 there. We retain the supplied track with denoising when it is long enough to avoid unnecessary joins. [Full report and per-depth counts](../flow_paris.json).
+Flow versus original won 155 starts and lost eight. Against corrected Ribbon it won 62 and lost 12. On the 318 long starts, the supplied track scored 159 before smoothing and 251 after. Flow scored 256 there. We retain the supplied track with denoising when it is long enough to avoid unnecessary joins. [Full report and per-depth counts](../results/flow_paris.json).
 
 ### Does the length error accumulate?
 
-In a [separate experiment](../flow_lengths.json), 480 of 677 requested starts had a measured chord and a reference long enough for every horizon. This includes both short and long input tracks. We compared the original Ribbon with itself after progress correction. Signed error is the endpoint difference projected onto the target tangent, only where both paths passed the arc test. A negative value indicates lag.
+In a [separate experiment](../results/flow_lengths.json), 480 of 677 requested starts had a measured chord and a reference long enough for every horizon. This includes both short and long input tracks. We compared the original Ribbon with itself after progress correction. Signed error is the endpoint difference projected onto the target tangent, only where both paths passed the arc test. A negative value indicates lag.
 
 | Length | Original hits | Corrected hits | Common arc passes | Median signed error before → after |
 | ---: | ---: | ---: | ---: | ---: |
@@ -60,10 +60,10 @@ We selected published TIFXYZ reconstructions matching the scan and 9.362 µm res
 
 | Scan | Centers | Short starts | Original → Flow, all | Original gate → reverse rank, same budget |
 | --- | ---: | ---: | ---: | ---: |
-| [PHerc0139, both mesh versions](../flow_139.json) | 14 | 235 | 26 → 61 | 19 → 24 of 38 |
-| [PHerc0139, single version](../flow_139_single.json) | 14 | 117 | 13 → 32 | 9 → 13 of 20 |
-| [PHerc0814](../flow_814.json) | 3 | 25 | 2 → 6 | 0 → 0 of 2 |
-| [PHerc0211, exploratory](../flow_211.json) | 12 | 21 | 2 → 2 | 1 → 1 of 1 |
+| [PHerc0139, both mesh versions](../results/flow_139.json) | 14 | 235 | 26 → 61 | 19 → 24 of 38 |
+| [PHerc0139, single version](../results/flow_139_single.json) | 14 | 117 | 13 → 32 | 9 → 13 of 20 |
+| [PHerc0814](../results/flow_814.json) | 3 | 25 | 2 → 6 | 0 → 0 of 2 |
+| [PHerc0211, exploratory](../results/flow_211.json) | 12 | 21 | 2 → 2 | 1 → 1 of 1 |
 
 The eight PHerc0139 directories cover only four segments with two representations each. The second row removes the `-t2` versions while keeping the same centers. We use that subset for all further checks. Never add the first two rows.
 
@@ -73,10 +73,10 @@ The primary test uses a requested position which may be inside a measured track.
 
 | Source | Evaluable ends / all ends | All, original → Flow | Same count, original gate → Flow reverse | Learned rank |
 | --- | ---: | ---: | ---: | ---: |
-| [Paris 4](../tips_paris.json) | 3,810 / 302,044 | 535 → 1,235 | 238 → 371 of 465 | 390 |
-| [PHerc0139](../tips_139.json) | 297 / 30,772 | 86 → 130 | 54 → 53 of 62 | 53 |
-| [PHerc0814](../tips_814.json) | 17 / 15,864 | 2 → 2 | No slots | — |
-| [PHerc0211](../tips_211.json) | 41 / 36,168 | 18 → 18 | 9 → 9 of 9 | 9 |
+| [Paris 4](../results/tips_paris.json) | 3,810 / 302,044 | 535 → 1,235 | 238 → 371 of 465 | 390 |
+| [PHerc0139](../results/tips_139.json) | 297 / 30,772 | 86 → 130 | 54 → 53 of 62 | 53 |
+| [PHerc0814](../results/tips_814.json) | 17 / 15,864 | 2 → 2 | No slots | — |
+| [PHerc0211](../results/tips_211.json) | 41 / 36,168 | 18 → 18 | 9 → 9 of 9 | 9 |
 
 Only 1.26% of Paris 4 endpoints qualify, on 414 reference lines. At the same 465-slot budget the arc-only counts are 326 and 378. The strict improvement includes the change in progress measurement. A reviewer facing arbitrary ends should not expect the same success rate. The [actual queue](review.md) samples without references and adds spacing and measured-group checks. We have not measured the precision of that queue on unlabeled regions.
 
@@ -86,8 +86,8 @@ The optional [adaptive procedure](../scrolljoin/adaptive.py) starts with the sam
 
 | Sample | Flow at 1,024, hits / offered | Flow adaptive, hits / offered | Sum of strict lengths, fixed → adaptive | Adaptive 0.3 control, hits / offered |
 | --- | ---: | ---: | ---: | ---: |
-| [Paris 4](../adaptive_paris.json) | 471 / 602 | 1,137 / 1,422 | 482,304 → 735,232 | 780 / 1,172 |
-| [PHerc0139](../adaptive_139.json) | 62 / 71 | 120 / 146 | 63,488 → 87,808 | 105 / 123 |
+| [Paris 4](../results/adaptive_paris.json) | 471 / 602 | 1,137 / 1,422 | 482,304 → 735,232 | 780 / 1,172 |
+| [PHerc0139](../results/adaptive_139.json) | 62 / 71 | 120 / 146 | 63,488 → 87,808 | 105 / 123 |
 
 All 471 Paris 4 full-length successes are preserved by design. The extra 666 successes are shorter. The sum can count overlapping regions repeatedly. The extra length costs 820 additional proposals. For PHerc0139, the adaptive procedure offers more paths but a lower fraction of them pass.
 
@@ -117,7 +117,7 @@ python -m scrolljoin.natural local-139 --native-lines -o local-139-ends.json
 python -m scrolljoin.adaptive local-139 --native-lines > local-139-adaptive.json
 ```
 
-For the other transfer rows run `scrolljoin.native` with the corresponding scan name and a new directory, omitting `--single`. For the [development table](../flow_dev.json) use the same compare command with the 24 [0.3 holdout](ribbon.md) centers. Rebuild the figure with `python docs/flow_chart.py`.
+For the other transfer rows run `scrolljoin.native` with the corresponding scan name and a new directory, omitting `--single`. For the [development table](../results/flow_dev.json) use the same compare command with the 24 [0.3 holdout](ribbon.md) centers. Rebuild the figure with `python docs/flow_chart.py`.
 
 ### See five contrasting cases
 
@@ -133,4 +133,4 @@ Optionally add `--ct /path/to/scan.zarr/2` for the [matching local scan](review.
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python docs/benchmark_flow_batch.py --slab paris-prospective/Paris4-15804.npz
 ```
 
-In the [recorded CPU run](../flow_speed.json) one batch of 64 measured starts took a median 0.429 s versus 6.812 s serially, across three alternating runs on one shared field. The largest coordinate difference was 1.82 × 10⁻¹² voxels. All 168,960 nearest indices matched. This measures vectorization of the same Flow implementation and excludes loading, field construction, ranking, HTML and human review. Wall times depend on hardware and concurrent load.
+In the [recorded CPU run](../results/flow_speed.json) one batch of 64 measured starts took a median 0.429 s versus 6.812 s serially, across three alternating runs on one shared field. The largest coordinate difference was 1.82 × 10⁻¹² voxels. All 168,960 nearest indices matched. This measures vectorization of the same Flow implementation and excludes loading, field construction, ranking, HTML and human review. Wall times depend on hardware and concurrent load.

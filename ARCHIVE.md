@@ -1,6 +1,6 @@
 # Research archive
 
-See the [current results](README.md) before using a historical experiment. Paths and commands below start from the repository root. Old reports retain their original protocols, including limitations and negative results.
+See the [current results](README.md) before using a historical experiment. Paths and commands below start from the repository root. The [archived reports](results/) now live under `results/`. Local commands still write to the output paths you choose. Old reports retain their original protocols, including limitations and negative results.
 
 | Study | Outcome |
 | --- | --- |
@@ -94,7 +94,7 @@ python -m scrolljoin benchmark cache-b --stress -o b.json
 python -m scrolljoin.sensitivity cache-a -o checks.json
 ```
 
-Two reserved sections supported 67 of 96 guarded proposals and 45 of 96 geometry proposals. This measures agreement with the same predictor. The [first batch](guarded.json) and [second batch](guarded_b.json) include every link touching a labeled tip in the cut tests. Use `--legacy` for the [original](summary.json) and [follow-up](followup.json) 0.1 controls. See [Paris 4](docs/paris.md) for the independent surface source, caveats and commands.
+Two reserved sections supported 67 of 96 guarded proposals and 45 of 96 geometry proposals. This measures agreement with the same predictor. The [first batch](results/guarded.json) and [second batch](results/guarded_b.json) include every link touching a labeled tip in the cut tests. Use `--legacy` for the [original](results/summary.json) and [follow-up](results/followup.json) 0.1 controls. See [Paris 4](docs/paris.md) for the independent surface source, caveats and commands.
 
 ## Compare review queues without labels
 

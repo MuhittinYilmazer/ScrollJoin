@@ -1,0 +1,39 @@
+name: ScrollJoin checks
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install ScrollJoin with mesh support
+        run: python -m pip install '.[mesh]'
+      - name: Test Python modules and archived results
+        run: python -m unittest discover -s tests -v
+      - name: Check synthetic viewers
+        run: |
+          node tests/viewer.cjs demo.html
+          node tests/ribbon.cjs ribbon-demo.html
+      - name: Verify published charts
+        run: |
+          python docs/chart.py
+          python docs/flow_chart.py
+          git diff --exit-code -- docs/support.svg docs/flow.svg
+      - name: Rebuild the CPU summary from the published timings
+        working-directory: contrib/winding
+        run: |
+          python summarize.py results/train-10340.csv results/train-10604.csv results/base-10340.csv results/loss.csv results/loss-2t.csv results/default.csv > "$RUNNER_TEMP/summary.csv"
+          diff -u results/summary.csv "$RUNNER_TEMP/summary.csv"

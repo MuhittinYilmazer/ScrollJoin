@@ -12,9 +12,9 @@ Assign the first and last vertices their projected mesh distances as U. For each
 
 | Sample | Long starts / requests | Windows | Raw | Sliding 29 | Sliding better / worse | Guide alone | Projected |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Paris 4](../stations_paris.json) | 220 / 1,018 | 136 | 6.383 | 1.461 | 134 / 2 | 1.840 | 0.713 |
-| [PHerc0139](../stations_139.json) | 668 / 1,699 | 377 | 7.679 | 1.111 | 375 / 2 | 1.413 | 0.639 |
-| [PHerc0814, exploratory](../stations_814.json) | 4 / 25 | 2 | 5.631 | 1.411 | 2 / 0 | 1.934 | 1.244 |
+| [Paris 4](../results/stations_paris.json) | 220 / 1,018 | 136 | 6.383 | 1.461 | 134 / 2 | 1.840 | 0.713 |
+| [PHerc0139](../results/stations_139.json) | 668 / 1,699 | 377 | 7.679 | 1.111 | 375 / 2 | 1.413 | 0.639 |
+| [PHerc0814, exploratory](../results/stations_814.json) | 4 / 25 | 2 | 5.631 | 1.411 | 2 / 0 | 1.934 | 1.244 |
 
 Sliding 29 had a lower median than raw at all 21 contributing Paris depths and all 15 PHerc0139 depths. The windows use 108 and 211 distinct machine tracks respectively. Depths share surfaces and several windows can belong to one track. The outcome measures agreement with that reconstruction, including its own smoothing and registration errors.
 
@@ -34,8 +34,8 @@ The two-anchor comparison is a stress test. [Villa's default graph](https://gith
 
 | Center traces | Gaps | Median | Above 32 | At least 128 |
 | --- | ---: | ---: | ---: | ---: |
-| [Paris 4](../crossings_paris.json) | 849,300 | 18.49 | 21.43% | 0.44% |
-| [PHerc0139](../crossings_139.json) | 393,244 | 18.49 | 10.43% | 0.09% |
+| [Paris 4](../results/crossings_paris.json) | 849,300 | 18.49 | 21.43% | 0.44% |
+| [PHerc0139](../results/crossings_139.json) | 393,244 | 18.49 | 10.43% | 0.09% |
 
 For this exploratory test give each crossing candidate its ideal reference U, exclude both unbracketed tails and score only non-anchor vertices. The graph can filter these candidates. We did not run that selection. There were 5,724 candidate intervals across the 136 Paris windows and 20,239 across the 377 PHerc0139 windows.
 

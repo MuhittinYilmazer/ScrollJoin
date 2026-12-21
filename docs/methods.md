@@ -24,7 +24,7 @@ There were 605,732 trace records with 34,955,632 sample points on 120 sections. 
 
 The initial batch used PHerc0139, PHerc0211, PHerc0814 and PHerc0826. We kept the same code and recorded the primary comparison before running PHerc0175A, PHerc0483B, PHerc0490A and PHerc0813. These four were separate for this workflow. Earlier, different gap experiments had used the scrolls. This is a descriptive replication with no independent human adjudication.
 
-The original replication hit a 1,200 MiB read budget after 11 groups. We ran the remaining PHerc0490A group at 0.71 separately with the same scoring code and summed disjoint counts. The README allows 1,500 MiB to run all twelve together. The first set used Python 3.12, NumPy 2.3.5 and SciPy 1.17.0 locally. Replication ran on Kaggle CPU. No model was trained. The score files are [summary.json](../summary.json) and [followup.json](../followup.json).
+The original replication hit a 1,200 MiB read budget after 11 groups. We ran the remaining PHerc0490A group at 0.71 separately with the same scoring code and summed disjoint counts. The README allows 1,500 MiB to run all twelve together. The first set used Python 3.12, NumPy 2.3.5 and SciPy 1.17.0 locally. Replication ran on Kaggle CPU. No model was trained. The score files are [summary.json](../results/summary.json) and [followup.json](../results/followup.json).
 
 ## Positive controls and missing partners
 

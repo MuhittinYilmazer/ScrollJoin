@@ -27,7 +27,7 @@ A disagreement could reflect a machine trace crossing layers, missing reference 
 
 ## Reproduce
 
-Use the local caches from the [Paris 4 instructions](paris.md#reproduce). Compare the [aggregate report](../discrepancy.json).
+Use the local caches from the [Paris 4 instructions](paris.md#reproduce). Compare the [aggregate report](../results/discrepancy.json).
 
 ```bash
 python -m scrolljoin.discrepancy paris-pilot paris-repeat --patches paris-pilot/0000_* --workers 2 -o local-discrepancy.json

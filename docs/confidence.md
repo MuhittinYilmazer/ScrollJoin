@@ -24,7 +24,7 @@ A stable line can also be a straight extrapolation through empty space. Five con
 
 ## Study limits and reproduction
 
-The [fit](../confidence_fit.json) used 760 short starts from the initial 14 and 18 depths. We explored alternative features and ranking rules, including support, shifted seeds and lateral competitors. The [24 further depths](../confidence_dev.json) informed model selection and count as development data. These measurements share six surfaces in one scroll. The comparison measures agreement with those references and leaves actual reviewer effort unmeasured.
+The [fit](../results/confidence_fit.json) used 760 short starts from the initial 14 and 18 depths. We explored alternative features and ranking rules, including support, shifted seeds and lateral competitors. The [24 further depths](../results/confidence_dev.json) informed model selection and count as development data. These measurements share six surfaces in one scroll. The comparison measures agreement with those references and leaves actual reviewer effort unmeasured.
 
 Each depth contributes as many slots as the old ribbon filter accepts among its calibrated short tracks. Ranking can include proposals that miss the original thresholds. A depth with zero slots contributes no selections. All three geometries use identical eligible starts and slot counts.
 

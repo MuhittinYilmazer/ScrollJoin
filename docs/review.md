@@ -69,7 +69,7 @@ The default selection on a short trace looks for at least four consecutive obser
 
 On the new 24-depth sample, 125 short starts passed the ribbon filter. Of these, **102** had a qualifying group. All observed points in the chosen group agreed with the original reference arc in **85 of 102** cases. Requiring every predicted step from the seed through that group's end to agree as well reduced the count to **69 of 102**. This uses the six-voxel distance and 32-voxel progress tolerances. A group may start after the old track has already ended. Only 34 chosen groups straddled the old endpoint in calibrated path distance, and 29 of these had all observed points in tolerance.
 
-We designed this diagnostic after seeing the path results. The group test is shorter and less demanding than the full strict landing test. [Counts](../group_holdout.json) are exploratory. The original track may curve differently, so distance beyond its end does not prove a physical connection.
+We designed this diagnostic after seeing the path results. The group test is shorter and less demanding than the full strict landing test. [Counts](../results/group_holdout.json) are exploratory. The original track may curve differently, so distance beyond its end does not prove a physical connection.
 
 ### Recreate four real overlays locally
 

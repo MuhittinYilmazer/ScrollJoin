@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_INPUT = HERE.parent / "flow_paris.json"
+DEFAULT_INPUT = HERE.parent / "results" / "flow_paris.json"
 DEFAULT_OUTPUT = HERE / "flow.svg"
 
 
@@ -161,7 +161,7 @@ def render_svg(summary: dict) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=DEFAULT_INPUT, help="aggregate JSON, default ../flow_paris.json")
+    parser.add_argument("--input", type=Path, default=DEFAULT_INPUT, help="aggregate JSON, default ../results/flow_paris.json")
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="output SVG, default docs/flow.svg")
     args = parser.parse_args()
     data = json.loads(args.input.read_text(encoding="utf-8"))

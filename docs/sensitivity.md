@@ -44,4 +44,4 @@ python -m scrolljoin.sensitivity cache-a -o local-checks.json
 python -m unittest discover -s tests -p test_sensitivity.py -v
 ```
 
-The [aggregate results](../sensitivity.json) include thresholds 1 through 10, ties, all section counts and the controls. Group numbers follow lexicographic cache order. Outcomes were already known when these checks were designed. The [original counts](../summary.json) remain the reference for the initial comparison.
+The [aggregate results](../results/sensitivity.json) include thresholds 1 through 10, ties, all section counts and the controls. Group numbers follow lexicographic cache order. Outcomes were already known when these checks were designed. The [original counts](../results/summary.json) remain the reference for the initial comparison.

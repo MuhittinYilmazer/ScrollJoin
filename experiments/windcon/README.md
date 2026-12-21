@@ -14,9 +14,9 @@ We ran [Pray Apostel's Windcon](https://github.com/praysimanjuntak/windcon/tree/
 | Raw + length-limited Windcon | 72.53% | 97.70% | 484.3 | 875,318 | 79 |
 | Raw + length-limited neighbors | 74.94% | 93.76% | 1,474.6 | 877,079 | 52 |
 
-[Protocol](../../docs/arc_protocol.md) · [All seven depths](../../human_arcs.json) · [Code](compare_arcs.py)
+[Protocol](../../docs/arc_protocol.md) · [All seven depths](../../results/human_arcs.json) · [Code](compare_arcs.py)
 
-**Post hoc concentration check.** In [the replication](../../human_arcs.json) 459 of the 692 extra union pixels from adding paired flanks to Raw + Windcon came from depth 14068. Omitting it leaves +1.32 percentage points. Only about 1.28% of the 106,375 extra traced pixels scored correct or wrong. Zero added scored wrong pixels does not establish safety on the rest. Paired flanks interpolate to the rounded annotation depth. At some depths the raw center comes from another plane. At 14068 these integer depths coincide, so that offset alone cannot account for the gain.
+**Post hoc concentration check.** In [the replication](../../results/human_arcs.json) 459 of the 692 extra union pixels from adding paired flanks to Raw + Windcon came from depth 14068. Omitting it leaves +1.32 percentage points. Only about 1.28% of the 106,375 extra traced pixels scored correct or wrong. Zero added scored wrong pixels does not establish safety on the rest. Paired flanks interpolate to the rounded annotation depth. At some depths the raw center comes from another plane. At 14068 these integer depths coincide, so that offset alone cannot account for the gain.
 
 The first six rows were specified in advance. Windcon uses a five-slice CT mean at rounded Z. The machine tracks come from earlier upstream inference and are eight voxels apart. Input and compute budgets differ. All methods see the crop bounds. Only the scorer sees the human curve. These public annotations were previously inspected for another task.
 

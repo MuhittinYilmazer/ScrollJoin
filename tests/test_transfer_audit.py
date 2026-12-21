@@ -72,7 +72,7 @@ class AuditTests(unittest.TestCase):
             self.assertEqual(report['Paris4']['matched_percent']['flow'], 100.)
 
     def test_published_comparisons_reconcile(self):
-        source = Path(__file__).resolve().parents[1] / 'transfer_audit.json'
+        source = Path(__file__).resolve().parents[1] / 'results' / 'transfer_audit.json'
         archive = json.loads(source.read_text(encoding='utf-8'))
         for batch in archive.values():
             for name, report in batch.items():

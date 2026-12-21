@@ -25,7 +25,7 @@ A possible fallback is to keep a sufficiently long original trace and use ribbon
 
 ## What happened at 24 new depths?
 
-On the [new sections](../raw_holdout.json), 878 of 1,198 seeds were eligible. We could follow 288 original tracks for the full distance. The original passed **166** strict checks, the walk **145**. Both passed 138, the original alone passed 28 and the walk alone passed seven. A policy that always replaces the measured line would lose useful geometry.
+On the [new sections](../results/raw_holdout.json), 878 of 1,198 seeds were eligible. We could follow 288 original tracks for the full distance. The original passed **166** strict checks, the walk **145**. Both passed 138, the original alone passed 28 and the walk alone passed seven. A policy that always replaces the measured line would lose useful geometry.
 
 On the remaining 590 starts, the original stopped early. The walk passed 140 arc checks and 94 strict checks. Its filter retained 125 proposals, with 73 arc passes and **49 strict passes**. The reviewer now sees 413 full proposals instead of 288. Their strict matches rise from 166 to 215, while their fraction of matches falls from 57.6% to 52.1%. This trades review effort for coverage. Time per confirmed path is unknown. The remaining 465 short starts yield no filtered proposal, and 320 original requests lacked an eligible starting chord.
 
@@ -39,7 +39,7 @@ Starting at the observed point, group consecutive edges in blocks of eight, usin
 
 ## Reproduce
 
-Use the [Paris 4 caches](paris.md#reproduce). The [aggregate report](../raw_track.json) gives both distance calculations. Under each batch and the combined `all` group, `calibrated` contains the main comparison and `arc` contains the original edge-length control. Paired counts exclude all abstentions. The `raw_on_gate` counts apply the ribbon filter to the subset of long tracks.
+Use the [Paris 4 caches](paris.md#reproduce). The [aggregate report](../results/raw_track.json) gives both distance calculations. Under each batch and the combined `all` group, `calibrated` contains the main comparison and `arc` contains the original edge-length control. Paired counts exclude all abstentions. The `raw_on_gate` counts apply the ribbon filter to the subset of long tracks.
 
 ```bash
 python -m scrolljoin.raw_track paris-pilot paris-repeat --patches paris-pilot/0000_* --workers 2 -o local-raw-track.json

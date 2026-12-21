@@ -2,7 +2,7 @@
 
 The [patch](winding.patch) reduced median wall time per optimizer step from **378 to 245 ms** at Z 10340 and **450 to 306 ms** at Z 10604 in two reduced CPU fits. The median paired speedups were **1.55×** and **1.51×**. Small batches benefited much less. With 99% valid draws, two threads produced a slight slowdown.
 
-The useful case is CPU fitting with a partial shell, many rejected rays and enough integration work per step. The patch changes one production file and adds a regression test. It is worth discussing with people running this workload. [Issue and PR drafts](DRAFTS.md) are local. Nothing was submitted upstream.
+The useful case is CPU fitting with a partial shell, many rejected rays and enough integration work per step. The patch changes one production file and adds a regression test. [Villa PR #3079](https://github.com/ScrollPrize/villa/pull/3079) contains the patch and a separate Colab replay at Z 10340. In that replay the median step took 656 ms before and 430 ms after the change. The tables below report the original Linux runs. Compare times within each run because the hosts differ.
 
 ## What changes
 
@@ -84,7 +84,7 @@ python "$C/trajectory.py" "$PATCHED" 10340 --base-fit -o base-10340.csv
 python "$C/summarize.py" train-10340.csv train-10604.csv base-10340.csv loss.csv loss-2t.csv default.csv > summary.csv
 ```
 
-The measured runs used `taskset -c 6` for both 120-step fits, `-c 7` for one-thread loss, `-c 8` for the long fit and profile, and `-c 6,7` for the two-thread loss. Choose available cores locally. Both proposed patches also applied to a fresh source copy on Python 3.14.11 with NumPy 2.5.5 and PyTorch 2.12.1 CPU. Of eight relevant Villa test modules, 81 tests passed and one required MPS. The patched winding test file passed 13 tests including the new regression. The supplemental script checked 32 paired cases covering mixed masks, empty components, shell boundaries, metrics and diagnostic recording. Three more checks cover nonfinite inputs, FP64 and a meta tensor standing in for a non-CPU device.
+The measured runs used `taskset -c 6` for both 120-step fits, `-c 7` for one-thread loss, `-c 8` for the long fit and profile, and `-c 6,7` for the two-thread loss. Choose available cores locally. The winding patch also applied to a fresh source copy on Python 3.14.11 with NumPy 2.5.5 and PyTorch 2.12.1 CPU. Of eight relevant Villa test modules, 81 tests passed and one required MPS. The patched winding test file passed 13 tests including the new regression. The supplemental script checked 32 paired cases covering mixed masks, empty components, shell boundaries, metrics and diagnostic recording. Three more checks cover nonfinite inputs, FP64 and a meta tensor standing in for a non-CPU device.
 
 An optional independent endpoint check uses an unmodified base checkpoint and runs the patched fitter without timing hooks.
 

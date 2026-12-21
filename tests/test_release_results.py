@@ -9,14 +9,19 @@ from scrolljoin.native import CENTERS, sources
 from scrolljoin.paris import PROSPECTIVE, REPEAT, PILOT, HOLDOUT
 
 
+RESULTS = Path(__file__).resolve().parents[1] / 'results'
+
+
 def read(name):
-    return json.loads((Path(__file__).resolve().parents[1]/(name+'.json')).read_text())
+    return json.loads((RESULTS / f'{name}.json').read_text())
 
 
 class Reports(unittest.TestCase):
     def test_reconcile(self):
         for prefix in ('flow', 'tips', 'adaptive'):
-            for path in Path(__file__).resolve().parents[1].glob(prefix+'_*.json'):
+            paths = list(RESULTS.glob(f'{prefix}_*.json'))
+            self.assertTrue(paths, prefix)
+            for path in paths:
                 data = read(path.stem)
                 if 'by_depth' in data:
                     self.assertEqual(add(list(data['by_depth'].values())), data['total'], path.name)

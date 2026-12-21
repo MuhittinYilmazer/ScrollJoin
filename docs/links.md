@@ -32,9 +32,9 @@ Both methods start with exactly the same corrected 512-voxel Flow walk. We exami
 
 | New sections | All ends | Eligible | Residual | Witnessed strict / offered | Return rank | Depth wins / ties / losses |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Paris 4, 31 depths](../links_paris.json) | 302,006 | 2,818 | 1,725 | **77 / 90** | 72 / 90 | 8 / 20 / 3 |
-| [PHerc0139, 15 depths](../links_139.json) | 33,516 | 2,408 | 1,219 | **77 / 92** | 75 / 92 | 6 / 4 / 5 |
-| [PHerc0814, 8 depths](../links_814.json) | 38,756 | 26 | 17 | 1 / 1 | 1 / 1 | 0 / 8 / 0 |
+| [Paris 4, 31 depths](../results/links_paris.json) | 302,006 | 2,818 | 1,725 | **77 / 90** | 72 / 90 | 8 / 20 / 3 |
+| [PHerc0139, 15 depths](../results/links_139.json) | 33,516 | 2,408 | 1,219 | **77 / 92** | 75 / 92 | 6 / 4 / 5 |
+| [PHerc0814, 8 depths](../results/links_814.json) | 38,756 | 26 | 17 | 1 / 1 | 1 / 1 | 0 / 8 / 0 |
 
 The primary Paris 4 difference was **five extra strict links in 90 reviews**. Thirteen witnessed links failed. Thirteen of 31 depths had no residual slots. Omitting any one depth left a gain between three and seven. For PHerc0139 the gain of two ranged from zero to four after deleting one depth. The reference picks eligible source tips and already requires 1,024 voxels available on the mesh. The blind queue has no such filter. Its precision on arbitrary tips is unknown.
 
@@ -46,7 +46,7 @@ On Paris 4 the five tested lengths gave 14,090 tip-length attempts. We removed 6
 
 ### Exploratory checks after scoring
 
-The first-passing rule often selected shorter intervals. Of the 90 Paris 4 offers, 73 ended at 128 or 192 voxels, versus 57 in the matched control. The corresponding PHerc0139 counts were 72 and 62 of 92. We therefore [matched the exact number at every horizon and depth](../links_post.json). A linear assignment minimized the sum of return errors with at most one slot per tip. This raised the residual control to 74 of 90 in Paris 4 and 76 of 92 in PHerc0139. The witnessed method retained a small advantage.
+The first-passing rule often selected shorter intervals. Of the 90 Paris 4 offers, 73 ended at 128 or 192 voxels, versus 57 in the matched control. The corresponding PHerc0139 counts were 72 and 62 of 92. We therefore [matched the exact number at every horizon and depth](../results/links_post.json). A linear assignment minimized the sum of return errors with at most one slot per tip. This raised the residual control to 74 of 90 in Paris 4 and 76 of 92 in PHerc0139. The witnessed method retained a small advantage.
 
 We also asked whether these links contributed new connections beyond all supported destination pairs from eligible 0.4 tips. For each depth we first connected **every candidate pair** at a tested horizon no longer than its tip’s passing 0.4 length. We then considered residual offers in ascending return error, skipping any pair already connected, including indirectly. This used no reference labels. Paris 4 retained 47 strict links among 54 new edges versus 46 of 55 for the exact-length control. PHerc0139 retained 36 of 49 versus **38 of 52**. The graph comparison does not show a consistent advantage. It includes unchecked edges and covers only eligible tips and five tested prefixes. It cannot tell whether another part of the existing spiral model already supplies the constraint.
 
@@ -62,7 +62,7 @@ We also asked whether these links contributed new connections beyond all support
 | All eligible, matched return rank | 309 / 354 | 618 / 706 |
 | All eligible, first prefix within a passing 0.4 horizon | 421 / 488 | 655 / 724 |
 
-Removing either check increases overall hits and failures. The adaptive prefix row is an extra control using the same destination test within the longest passing 0.4 length. The original 0.4 export uses different group rules. Do not add rows. The [earlier sections](../links_dev.json) include the original Paris 4 pilot, repeat, 24-depth development set, 31-depth 0.4 test, and older transfer data. None count as a new test here.
+Removing either check increases overall hits and failures. The adaptive prefix row is an extra control using the same destination test within the longest passing 0.4 length. The original 0.4 export uses different group rules. Do not add rows. The [earlier sections](../results/links_dev.json) include the original Paris 4 pilot, repeat, 24-depth development set, 31-depth 0.4 test, and older transfer data. None count as a new test here.
 
 These scores measure local agreement with reconstructions from correlated data. Multiple tips can refer to the same material. Results alone do not establish physical winding identity, expert time saved or better global fits.
 

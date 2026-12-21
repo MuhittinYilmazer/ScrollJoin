@@ -6,8 +6,8 @@ On 18 additional depths, the moving fit followed **347 of 958** reference paths 
 
 | Path check | Seeds | Center only | Five planes, flat | Five planes, tilt |
 | --- | ---: | ---: | ---: | ---: |
-| [Pilot](../ribbon.json), six voxels | 524 | 125 | 136 | 170 |
-| [Additional depths](../ribbon_repeat.json), six voxels | 958 | 260 | 265 | 347 |
+| [Pilot](../results/ribbon.json), six voxels | 524 | 125 | 136 | 170 |
+| [Additional depths](../results/ribbon_repeat.json), six voxels | 958 | 260 | 265 | 347 |
 | Additional depths, four voxels | 958 | 112 | 93 | 163 |
 | Additional depths with interrupted center coverage, six voxels | 608 | 19 | 36 | 87 |
 
@@ -19,7 +19,7 @@ With equal review counts per depth and every method ranked solely by maximum rev
 
 ## Did the path reach the intended endpoint?
 
-[Additional checks](../ribbon_checks.json) on the 18 depths were designed **after** seeing these results. We kept the estimator and filter fixed. Of the 347 checks passed by the moving fit, 118 predictions ended more than six voxels from the exact target endpoint. The primary check allows 32 voxels of progress error along the line.
+[Additional checks](../results/ribbon_checks.json) on the 18 depths were designed **after** seeing these results. We kept the estimator and filter fixed. Of the 347 checks passed by the moving fit, 118 predictions ended more than six voxels from the exact target endpoint. The primary check allows 32 voxels of progress error along the line.
 
 For a stricter test, we also required the exact endpoint to be within six voxels and every four-voxel reference sample to have a predicted point within six voxels and 32 voxels of expected progress. **227 of 958** passed for the moving fit, 121 for center only and 176 for the flat fit. The moving fit retained 135 such matches in its 229 filtered proposals.
 
@@ -37,7 +37,7 @@ After examining the first 32 sections, we froze the walk, thresholds and endpoin
 | Arc at six voxels on 754 interrupted segments | 22 | 64 | 107 |
 | Arc at six voxels on 314 reverse-ranked attempts per method | 211 | 216 | 241 |
 
-[Strict counts](../ribbon_holdout_checks.json) · [Arc and filter counts](../ribbon_holdout.json) · [Comparison with the original measured tracks](raw_track.md)
+[Strict counts](../results/ribbon_holdout_checks.json) · [Arc and filter counts](../results/ribbon_holdout.json) · [Comparison with the original measured tracks](raw_track.md)
 
 The primary improvement over the flat control was 65 additional matches, or 5.43 percentage points. The tilt fit won on 14 depths and tied on ten. Against the single-plane control it won on 17 and tied on seven. The busiest three depths contributed 645 of 1,198 starts. Averaging the difference in success rates equally across depths gave a 5.96 percentage point gain over the flat control. Neither measure is a cross-scroll estimate.
 

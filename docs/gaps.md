@@ -17,7 +17,7 @@ Save the demo as HTML and open it locally. The five examples are synthetic. The 
 | Learned ranking with neighbors | 13,573 | 5 | 376 |
 | Both neighbors required | 13,618 | 3 | 333 |
 
-The default requires both neighbors. It recovered 42.6% of 31,964 surviving pairs. The model and the rule tied on known failures in 28 of 32 sections. These artificial cuts leave neighboring sections intact. [Training, controls and limitations](transfer.md) · [Counts](../transfer.json)
+The default requires both neighbors. It recovered 42.6% of 31,964 surviving pairs. The model and the rule tied on known failures in 28 of 32 sections. These artificial cuts leave neighboring sections intact. [Training, controls and limitations](transfer.md) · [Counts](../results/transfer.json)
 
 **A separate strip test.** We hid strips of varying width in machine-extracted traces on **32 sections of PHercParis4**. This makes it possible to check whether a proposed link recovers the original interval. We also ran the test after randomly removing fragments.
 

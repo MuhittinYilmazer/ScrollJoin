@@ -1,24 +1,45 @@
 # ScrollJoin
 
-Two engineering studies of [Villa spiral fitting](https://github.com/ScrollPrize/villa/tree/728f25be9a086c530cfaed82836b3da0036dc1db/spiral-fitting) on real Vesuvius Challenge data. Research is closed. Both patches are candidates for review. Neither has been submitted upstream.
+ScrollJoin studies how to reconnect broken papyrus traces in CT scans from the Vesuvius Challenge. The project includes a local trace viewer and two studies of [Villa spiral fitting](https://github.com/ScrollPrize/villa/tree/728f25be9a086c530cfaed82836b3da0036dc1db/spiral-fitting).
 
-## A patch can be written to two inconsistent turns
+[Villa PR #3079](https://github.com/ScrollPrize/villa/pull/3079) · [CPU benchmarks](contrib/winding/) · [Mesh export study](contrib/uv/) · [Research archive](ARCHIVE.md)
 
-On an unrotated PHerc0332 patch, adjacent quads passed the splice profile with 17 inconsistent edges. A conservative export check left the fitted surface in place. The saved spliced meshes differed at 341 grid points across two windings. The plain meshes matched exactly. We cannot determine which output follows the physical sheet more closely.
+## CPU fitting on Paris 4
 
-On 96 held patches the check blocked one of 69 eligible patches in one fit and two of 71 in another. Both fits used the same patches. The check leaves the score unchanged and cannot fix general UV dependence. A direct change to the scorer regressed on additional patches.
+When a sampled pair falls outside the fit window or shell, it contributes nothing to the winding loss. The [CPU patch](contrib/winding/winding.patch) skips inverse flow for those pairs and restores the original batch order before the next layer.
 
-[Real case and limitations](contrib/uv/) · [Terminal evidence](contrib/uv/evidence.png) · [Three-cell example](contrib/uv/minimal.py) · [Export patch](contrib/uv/splice-guard.patch)
+| Reduced CPU fit | Median step before | Median step after | Median paired speedup |
+| --- | ---: | ---: | ---: |
+| [Z 10340, 120 updates](contrib/winding/results/train-10340.csv) | 378 ms | 245 ms | 1.55× |
+| [Z 10604, 120 updates](contrib/winding/results/train-10604.csv) | 450 ms | 306 ms | 1.51× |
+| [Z 10340, 1,200 smaller updates](contrib/winding/results/base-10340.csv) | 50.1 ms | 47.2 ms | 1.06× |
 
-## CPU time spent on discarded winding pairs
+Losses, gradients, weights and optimizer state matched at all 1,440 updates. Each row excludes two warm-up steps from timing. The [PR](https://github.com/ScrollPrize/villa/pull/3079) reports a separate Colab replay of the first row (656 to 430 ms, 1.54×). Dense workloads can slow down. GPU performance and full production fits remain untested.
 
-Skipping inverse flow for geometrically excluded pairs gave **1.55× and 1.51×** median paired step speedups in two reduced Paris 4 fits. A smaller 1,200-step fit reached **1.06×**. Losses, gradients, parameters and optimizer state matched exactly across 1,440 paired updates. Dense workloads can slow down. GPU performance and full production fits remain untested.
+[Reproduce the measurements](contrib/winding/README.md#reproduce) · [All timing summaries](contrib/winding/results/summary.csv)
 
-[Benchmarks and reproduction](contrib/winding/) · [Timings](contrib/winding/results/summary.csv) · [CPU patch](contrib/winding/winding.patch)
+## Mesh export on PHerc0332
 
-## Earlier work
+A patch accepted for splicing had 17 adjacent edges with inconsistent winding assignments. A proposed [export check](contrib/uv/splice-guard.patch) kept the fitted surface in place. The two exports differed at 341 grid points across two windings. We do not know which output follows the physical sheet more closely.
 
-The [archive](ARCHIVE.md) preserves installation, tests, local review tools and negative results. We retired automatic trace insertion after an existing-trace control beat Flow on surface measures. We found no demonstrated gain in readable text, expert time or verified sheet accuracy.
+[Case and limitations](contrib/uv/) · [Terminal evidence](contrib/uv/evidence.png) · [Small reproducer](contrib/uv/minimal.py)
+
+## Try the viewer
+
+Download the [synthetic demo](https://github.com/MuhittinYilmazer/ScrollJoin/raw/refs/heads/main/ribbon-demo.html) and open it locally. Select **Inspect** to compare the proposed path with the known reference. No scan download is needed.
+
+To run the checks from a checkout, use Python 3.12 and Node.js 22 in a clean environment.
+
+```bash
+python -m pip install '.[mesh]'
+python -m unittest discover -s tests
+node tests/viewer.cjs demo.html
+node tests/ribbon.cjs ribbon-demo.html
+```
+
+## Earlier experiments
+
+We stopped automatically inserting proposed joins after a control using existing traces performed better on surface measures. The experiments did not establish improvements in readable text, expert time or verified sheet accuracy. The [archive](ARCHIVE.md) covers the methods, [aggregate reports](results/) and [local review workflow](docs/links.md).
 
 ## Attribution
 

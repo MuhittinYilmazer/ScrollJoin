@@ -4,7 +4,7 @@
 
 ## Why use a different cut?
 
-Regular [strips](paris.md) reveal a pattern. An algorithm with access to the mask generator could favor opposite edges of the same strip, then sort by geometry. This artificial advantage raised the number of exact recoveries from 17,775 to 17,922 in 18,656 slots without extra loss. Known failures also rose from 22 to 121. With removal the same shortcut found 11,485 exact, 97 failed and 587 unknown versus 11,342, 37 and 790. See the [first](../strip.json) and [second](../strip_repeat.json) checks. Such a mask is unavailable on natural breaks.
+Regular [strips](paris.md) reveal a pattern. An algorithm with access to the mask generator could favor opposite edges of the same strip, then sort by geometry. This artificial advantage raised the number of exact recoveries from 17,775 to 17,922 in 18,656 slots without extra loss. Known failures also rose from 22 to 121. With removal the same shortcut found 11,485 exact, 97 failed and 587 unknown versus 11,342, 37 and 790. See the [first](../results/strip.json) and [second](../results/strip_repeat.json) checks. Such a mask is unavailable on natural breaks.
 
 For the new test, each center trace of at least 64 samples loses a randomly located run of 4–24 samples, leaving at least 20 on either side. There is no common strip. A second condition removes one randomly chosen fragment with probability 0.30 per cut. We shuffle fragments and retain the original pairing only for scoring. Each center uses NumPy's default generator seeded with Z + 7351. We preserve the cut locations between conditions. Adjacent sections stay intact, which makes the test easier than damage persisting across planes. A trace can itself contain a sheet jump.
 
@@ -50,4 +50,4 @@ python -m scrolljoin.strip_control paris-repeat --workers 2 -o local-strip-repea
 OPENBLAS_NUM_THREADS=1 python -m scrolljoin.transfer cache-a paris-pilot paris-repeat --workers 4 -o local-transfer.json
 ```
 
-Compare the last report with [transfer.json](../transfer.json). The command fits both models from scratch and writes no weights or candidate coordinates. The next useful endpoint is verified links per reviewer-hour on original CT, with sheet jumps and unresolved calls reported separately.
+Compare the last report with [transfer.json](../results/transfer.json). The command fits both models from scratch and writes no weights or candidate coordinates. The next useful endpoint is verified links per reviewer-hour on original CT, with sheet jumps and unresolved calls reported separately.

@@ -6,7 +6,7 @@ ScrollJoin 0.2 recovers more deliberately hidden trace intervals than a geometry
 
 The [original geometry test](methods.md) still generates candidates. Version 0.2 discards both proposals when their sampled curves intersect. Each adjacent section must have exactly one qualifying trace. At either tip or either anchor, a competing trace as close as the selected trace vetoes the match. The last check measures distances in both directions between the supporting trace and the proposed path, including the observed ends out to their anchors. The maximum allowed distance is six voxels.
 
-On 24 centers this left 96 of 5,054 eligible proposals. Both reserved outer sections supported **67 of 96**, compared with 45 for geometry and 34 for shortest gap at equal counts per center. The outer test still uses the 0.1 rule at ten voxels. All five planes share a predictor. The [initial four](../guarded.json) and [second four](../guarded_b.json) gave 28 vs 18 and 39 vs 27 against geometry, respectively. Version 0.1 selected 151 pairs. Comparing the two versions' percentages alone ignores the change in list length.
+On 24 centers this left 96 of 5,054 eligible proposals. Both reserved outer sections supported **67 of 96**, compared with 45 for geometry and 34 for shortest gap at equal counts per center. The outer test still uses the 0.1 rule at ten voxels. All five planes share a predictor. The [initial four](../results/guarded.json) and [second four](../results/guarded_b.json) gave 28 vs 18 and 39 vs 27 against geometry, respectively. Version 0.1 selected 151 pairs. Comparing the two versions' percentages alone ignores the change in list length.
 
 Every link touching a labeled tip now counts as an attempt, even if the other end has no label. Pooling the 18- and 36-voxel cuts without extra loss, 25,694 of 64,054 hidden intervals were recovered and **12 of 25,706 attempts failed**. Those 12 would have been excluded under the original scoring convention. With fragment removal, 9 of 20,516 surviving tips missing their partner were used.
 
@@ -39,14 +39,14 @@ As a separate diagnostic, we gave every method only candidates touching at least
 
 | Sample | Removal | Slots | Shortest gap | Geometry | One or more first | Both required |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [14 centers](../budget.json) | None | 7,740 | 141 | 68 | 20 | 7 |
-| [18 more](../budget_repeat.json) | None | 10,057 | 211 | 96 | 36 | 15 |
+| [14 centers](../results/budget.json) | None | 7,740 | 141 | 68 | 20 | 7 |
+| [18 more](../results/budget_repeat.json) | None | 10,057 | 211 | 96 | 36 | 15 |
 | 14 centers | 30% rule | 4,987 | 197 | 81 | 32 | 16 |
 | 18 more | 30% rule | 6,392 | 272 | 98 | 47 | 21 |
 
 ## Natural breaks and reference coverage
 
-We froze the lists before checking the six surfaces. We sliced each mesh at the center depth and followed connected, unbranched paths within a single patch. A supporting subpath must span both anchors, measure 70–135% of the proposed path length and pass a bidirectional distance check. Coordinates stay in the input voxel frame. The [pilot](../paris4.json) and [repeat](../paris4_repeat.json) use the same surfaces.
+We froze the lists before checking the six surfaces. We sliced each mesh at the center depth and followed connected, unbranched paths within a single patch. A supporting subpath must span both anchors, measure 70–135% of the proposed path length and pass a bidirectional distance check. Coordinates stay in the input voxel frame. The [pilot](../results/paris4.json) and [repeat](../results/paris4_repeat.json) use the same surfaces.
 
 | Ranking | Slots | Within 3 voxels | Within 6 | Within 10 |
 | --- | ---: | ---: | ---: | ---: |
@@ -58,9 +58,9 @@ Some mesh appeared on 31 of 32 centers. Yet only ten of the 399 two-neighbor pro
 
 ## A check where geometry won
 
-On mesh slices we removed a fixed 36-voxel arc and presented the true continuation and a decoy separately. The decoy starts 4–16 voxels from the target, follows a similar tangent and lies at least 128 two-voxel samples away along the path. We pooled the offers passing geometry within each center and matched the two-neighbor list length. Across the [pilot](../challenge.json) and [repeat](../challenge_repeat.json), geometry selected **one decoy in 993 slots** and the two-neighbor rule selected **nine**.
+On mesh slices we removed a fixed 36-voxel arc and presented the true continuation and a decoy separately. The decoy starts 4–16 voxels from the target, follows a similar tangent and lies at least 128 two-voxel samples away along the path. We pooled the offers passing geometry within each center and matched the two-neighbor list length. Across the [pilot](../results/challenge.json) and [repeat](../results/challenge_repeat.json), geometry selected **one decoy in 993 slots** and the two-neighbor rule selected **nine**.
 
-In a separate paired test, choosing the chord length closest to 36 alone picked the local continuation in **2,835 of 2,860 pairs**. Only 20 centers contributed pairs. The [pilot](../shortcut.json) and [repeat](../shortcut_repeat.json) expose a shortcut in the generator. A method can do well here by exploiting the fixed gap length. Neither test estimates the frequency of jumps on natural breaks.
+In a separate paired test, choosing the chord length closest to 36 alone picked the local continuation in **2,835 of 2,860 pairs**. Only 20 centers contributed pairs. The [pilot](../results/shortcut.json) and [repeat](../results/shortcut_repeat.json) expose a shortcut in the generator. A method can do well here by exploiting the fixed gap length. Neither test estimates the frequency of jumps on natural breaks.
 
 ## Reproduce
 
