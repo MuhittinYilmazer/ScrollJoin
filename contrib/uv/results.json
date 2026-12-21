@@ -1,0 +1,291 @@
+{
+  "1": {
+    "patches": 72,
+    "seam_edges": 532,
+    "max_wrapped_step_turns": 0.0505905281633674,
+    "original": {
+      "eligible": 52,
+      "conflicts": 250,
+      "affected": 7,
+      "affected_eligible": 1,
+      "strict": 58801,
+      "changes": {
+        "90": {
+          "target": 3184,
+          "hit": 2449,
+          "eligible": 7,
+          "guard_gate_changes": 5,
+          "conflicts": 182
+        },
+        "180": {
+          "target": 1097,
+          "hit": 314,
+          "eligible": 2,
+          "guard_gate_changes": 1,
+          "conflicts": 201
+        },
+        "270": {
+          "target": 2962,
+          "hit": 2318,
+          "eligible": 8,
+          "guard_gate_changes": 6,
+          "conflicts": 116
+        }
+      }
+    },
+    "patched": {
+      "eligible": 55,
+      "conflicts": 0,
+      "affected": 0,
+      "affected_eligible": 0,
+      "strict": 59919,
+      "changes": {
+        "90": {
+          "target": 478,
+          "hit": 360,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        },
+        "180": {
+          "target": 0,
+          "hit": 0,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        },
+        "270": {
+          "target": 505,
+          "hit": 382,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        }
+      }
+    },
+    "newly_eligible": 4,
+    "no_longer_eligible": 1,
+    "strict_gained": 1287,
+    "strict_lost": 169
+  },
+  "2": {
+    "patches": 72,
+    "seam_edges": 545,
+    "max_wrapped_step_turns": 0.04528347117826759,
+    "original": {
+      "eligible": 53,
+      "conflicts": 340,
+      "affected": 6,
+      "affected_eligible": 1,
+      "strict": 58594,
+      "changes": {
+        "90": {
+          "target": 2948,
+          "hit": 2157,
+          "eligible": 4,
+          "guard_gate_changes": 3,
+          "conflicts": 138
+        },
+        "180": {
+          "target": 1986,
+          "hit": 1020,
+          "eligible": 2,
+          "guard_gate_changes": 1,
+          "conflicts": 276
+        },
+        "270": {
+          "target": 2965,
+          "hit": 2175,
+          "eligible": 5,
+          "guard_gate_changes": 4,
+          "conflicts": 142
+        }
+      }
+    },
+    "patched": {
+      "eligible": 54,
+      "conflicts": 0,
+      "affected": 0,
+      "affected_eligible": 0,
+      "strict": 59747,
+      "changes": {
+        "90": {
+          "target": 478,
+          "hit": 345,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        },
+        "180": {
+          "target": 27,
+          "hit": 24,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        },
+        "270": {
+          "target": 478,
+          "hit": 345,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        }
+      }
+    },
+    "newly_eligible": 2,
+    "no_longer_eligible": 1,
+    "strict_gained": 1339,
+    "strict_lost": 186
+  },
+  "r1": {
+    "patches": 24,
+    "seam_edges": 94,
+    "max_wrapped_step_turns": 0.029813114645428178,
+    "original": {
+      "eligible": 17,
+      "conflicts": 39,
+      "affected": 1,
+      "affected_eligible": 0,
+      "strict": 12753,
+      "changes": {
+        "90": {
+          "target": 407,
+          "hit": 233,
+          "eligible": 0,
+          "guard_gate_changes": 1,
+          "conflicts": 15
+        }
+      }
+    },
+    "patched": {
+      "eligible": 17,
+      "conflicts": 0,
+      "affected": 0,
+      "affected_eligible": 0,
+      "strict": 12334,
+      "changes": {
+        "90": {
+          "target": 904,
+          "hit": 790,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        }
+      }
+    },
+    "newly_eligible": 0,
+    "no_longer_eligible": 0,
+    "strict_gained": 79,
+    "strict_lost": 498
+  },
+  "r2": {
+    "patches": 24,
+    "seam_edges": 92,
+    "max_wrapped_step_turns": 0.028635703276105783,
+    "original": {
+      "eligible": 18,
+      "conflicts": 28,
+      "affected": 1,
+      "affected_eligible": 1,
+      "strict": 12861,
+      "changes": {
+        "90": {
+          "target": 263,
+          "hit": 166,
+          "eligible": 2,
+          "guard_gate_changes": 1,
+          "conflicts": 24
+        }
+      }
+    },
+    "patched": {
+      "eligible": 17,
+      "conflicts": 0,
+      "affected": 0,
+      "affected_eligible": 0,
+      "strict": 12384,
+      "changes": {
+        "90": {
+          "target": 710,
+          "hit": 623,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        }
+      }
+    },
+    "newly_eligible": 0,
+    "no_longer_eligible": 1,
+    "strict_gained": 25,
+    "strict_lost": 502
+  },
+  "paris": {
+    "patches": 1,
+    "seam_edges": 20,
+    "max_wrapped_step_turns": 0.007222925047288498,
+    "original": {
+      "eligible": 0,
+      "conflicts": 123,
+      "affected": 1,
+      "affected_eligible": 0,
+      "strict": 897,
+      "changes": {
+        "90": {
+          "target": 4150,
+          "hit": 1345,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 10
+        },
+        "180": {
+          "target": 2523,
+          "hit": 548,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 135
+        },
+        "270": {
+          "target": 4249,
+          "hit": 1346,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 14
+        }
+      }
+    },
+    "patched": {
+      "eligible": 0,
+      "conflicts": 0,
+      "affected": 0,
+      "affected_eligible": 0,
+      "strict": 2154,
+      "changes": {
+        "90": {
+          "target": 0,
+          "hit": 0,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        },
+        "180": {
+          "target": 0,
+          "hit": 0,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        },
+        "270": {
+          "target": 0,
+          "hit": 0,
+          "eligible": 0,
+          "guard_gate_changes": 0,
+          "conflicts": 0
+        }
+      }
+    },
+    "newly_eligible": 0,
+    "no_longer_eligible": 0,
+    "strict_gained": 1554,
+    "strict_lost": 297
+  }
+}

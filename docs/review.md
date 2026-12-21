@@ -6,7 +6,7 @@ Start with the [synthetic example](https://github.com/MuhittinYilmazer/ScrollJoi
 
 Use an extracted surface-track directory in the family-0 layout supported by [the reader](../scrolljoin/source.py). The walk expects five ordered XY planes, eight voxels apart. It was tested on the [PHercParis4 spiral input](https://scrollprize.org/data/datasets/spiral-input-PHercParis4-README.md) at 9.6 microns per voxel. The length of 1,024 voxels is approximately 9.83 mm in this coordinate system. The same numbers mean something different on a finer volume.
 
-Read the [data terms](https://dl.ash2txt.org/LICENSE.txt) and keep actual track files, HTML views and point collections private. Install the package following the [README](../README.md#try-it-locally). Pack a local slab or use a slab from the [Paris 4 experiments](paris.md#reproduce). Example coordinates and file names below are placeholders.
+Read the [data terms](https://dl.ash2txt.org/LICENSE.txt) and keep actual track files, HTML views and point collections private. Install the package following the [README](../ARCHIVE.md#try-it-locally). Pack a local slab or use a slab from the [Paris 4 experiments](paris.md#reproduce). Example coordinates and file names below are placeholders.
 
 ```bash
 python -m scrolljoin local /path/to/surface.vctracks --name myscan --center 8500 --cache cache-local

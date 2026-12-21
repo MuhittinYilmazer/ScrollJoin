@@ -42,7 +42,7 @@ We also froze each ranking on the original traces, then measured agreement with 
 
 ## Reproduce offline
 
-Use the [four-scroll cache](../README.md#reproduce-the-eight-scroll-controls) and [two Paris 4 folders](paris.md#reproduce) with six TIFXYZ directories in the pilot folder. The published files contain only aggregate counts. Python 3.12, NumPy 2.3.5, SciPy 1.17.0 and Pillow were used for this run.
+Use the [four-scroll cache](../ARCHIVE.md#reproduce-the-eight-scroll-controls) and [two Paris 4 folders](paris.md#reproduce) with six TIFXYZ directories in the pilot folder. The published files contain only aggregate counts. Python 3.12, NumPy 2.3.5, SciPy 1.17.0 and Pillow were used for this run.
 
 ```bash
 python -m scrolljoin.strip_control paris-pilot --workers 2 -o local-strip.json

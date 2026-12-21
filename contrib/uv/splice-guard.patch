@@ -1,0 +1,84 @@
+diff --git a/spiral-fitting/spiral_helpers.py b/spiral-fitting/spiral_helpers.py
+index 52ddba9..a23d5f3 100644
+--- a/spiral-fitting/spiral_helpers.py
++++ b/spiral-fitting/spiral_helpers.py
+@@ -1052,6 +1052,31 @@ def _rasterize_triangles_into_mesh(
+         scroll_zyxs[target_u, target_v_global] = interp.reshape(-1, 3)[sel]
+
+
++def _continuous_splice_patches(evaluation, eligible, target_winding_cpu):
++    """A shared edge must remain on one angular branch after snapping."""
++    keep = eligible.clone()
++    theta = evaluation.center_theta.detach().cpu().numpy()
++    targets = target_winding_cpu.numpy()
++    offsets = evaluation.patch_offsets.tolist()
++    corners = evaluation.corner_vertex_ids.numpy()
++    for patch in torch.where(eligible)[0].tolist():
++        start, end = offsets[patch:patch + 2]
++        if end - start < 2:
++            continue
++        # Packed quads are in row-major order. Match right/down neighbours
++        # by vertex ID without filling holes or allocating a dense patch.
++        ids = corners[start:end]
++        turns = targets[start:end] + theta[start:end].astype(np.float64) / (2 * np.pi)
++        assigned = targets[start:end] >= 0
++        for side in (1, 2):
++            other = np.searchsorted(ids[:, 0], ids[:, side]).clip(max=len(ids) - 1)
++            shared = (ids[other, 0] == ids[:, side]) & assigned & assigned[other]
++            if np.any(shared & ~(np.abs(turns[other] - turns) < 0.5)):
++                keep[patch] = False
++                break
++    return keep
++
++
+ @torch.inference_mode()
+ def _build_spliced_overlay(
+     scroll_zyxs,
+@@ -1092,6 +1117,8 @@ def _build_spliced_overlay(
+                         | profile.boundary_satisfied_patches)
+     packed_patch_indices = patch_evaluation.patch_indices
+     target_winding_cpu = patch_evaluation.target_winding_indices.cpu()
++    eligible_patches = _continuous_splice_patches(
++        patch_evaluation, eligible_patches, target_winding_cpu)
+     eligible = (eligible_patches[packed_patch_indices]
+                 & (target_winding_cpu >= first_winding)
+                 & (target_winding_cpu < num_windings))
+diff --git a/spiral-fitting/tests/test_preview_splice.py b/spiral-fitting/tests/test_preview_splice.py
+index b29c94e..5075483 100644
+--- a/spiral-fitting/tests/test_preview_splice.py
++++ b/spiral-fitting/tests/test_preview_splice.py
+@@ -141,3 +141,34 @@ def test_splice_overlay_honours_the_preview_first_winding():
+     # and must not be written into anyone else's columns.
+     assert changed[:, :num_thetas[0]].any()
+     assert not changed[:, num_thetas[0]:].any()
++
++
++@torch.inference_mode()
++def test_splice_rejects_split_targets_without_changing_scores():
++    patch = patch_on_spiral(11.3, [0.1 * i for i in range(1, 12)],
++                            [4.0 * i for i in range(10)])
++    atlas = _ListPatchAtlas([patch], torch.device("cpu"))
++    ev = evaluate_patch_satisfaction_packed(
++        IdentityTransform(), torch.tensor(DR), [patch], atlas, 0, 40,
++        include_splicing=True)
++    ev.target_winding_indices[0] += 1
++    profile = ev.profiles["splicing"]
++    assert profile.satisfied_patches.item() and profile.boundary_satisfied_patches.item()
++    plain = export([patch], None, atlas)
++    result = export([patch], ev, atlas)
++    assert all((result[w] == plain[w]).all() for w in plain)
++    assert profile.satisfied_patches.item() and profile.boundary_satisfied_patches.item()
++
++
++def test_splice_allows_true_seams_and_ignores_gaps():
++    # A seam, a hole, and a disconnected cell with an unrelated target.
++    ev = SimpleNamespace(
++        corner_vertex_ids=torch.tensor([[0, 1, 5, 6], [1, 2, 6, 7], [3, 4, 8, 9]]),
++        center_theta=torch.tensor([2 * math.pi - 0.1, 0.1, 0.2]),
++        patch_offsets=torch.tensor([0, 3]))
++    def keep(targets):
++        return spiral_helpers._continuous_splice_patches(
++            ev, torch.tensor([True]), torch.tensor(targets)).item()
++    assert keep([10, 11, 4])
++    assert keep([10, -1, 4])
++    assert not keep([10, 10, 4])

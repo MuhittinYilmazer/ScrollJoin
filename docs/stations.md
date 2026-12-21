@@ -68,7 +68,7 @@ A full integration must keep cached crossing positions, track lengths and all ve
 
 ## Reproduce
 
-Follow the [data terms](https://dl.ash2txt.org/LICENSE.txt) and [installation](../README.md#try-it-locally). Use fresh private directories. For direct parity checks, put the [pinned Villa checkout](https://github.com/ScrollPrize/villa/tree/728f25be9a086c530cfaed82836b3da0036dc1db) on the path as below. We called its actual `PackedTracks.cumulative_length` and `TrackUV.uv_at`. The largest absolute difference from the local U calculation was below 2.3 × 10⁻¹³ voxels. Omit `--villa` to use the local formula alone.
+Follow the [data terms](https://dl.ash2txt.org/LICENSE.txt) and [installation](../ARCHIVE.md#try-it-locally). Use fresh private directories. For direct parity checks, put the [pinned Villa checkout](https://github.com/ScrollPrize/villa/tree/728f25be9a086c530cfaed82836b3da0036dc1db) on the path as below. We called its actual `PackedTracks.cumulative_length` and `TrackUV.uv_at`. The largest absolute difference from the local U calculation was below 2.3 × 10⁻¹³ voxels. Omit `--villa` to use the local formula alone.
 
 ```bash
 export PYTHONPATH=/path/to/villa/spiral-fitting

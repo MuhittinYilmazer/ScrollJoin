@@ -1,0 +1,97 @@
+diff --git a/spiral-fitting/cpp/spiral_sampling.cpp b/spiral-fitting/cpp/spiral_sampling.cpp
+index d4331c3..3f1cd9a 100644
+--- a/spiral-fitting/cpp/spiral_sampling.cpp
++++ b/spiral-fitting/cpp/spiral_sampling.cpp
+@@ -996,6 +996,10 @@ private:
+             packed_position[static_cast<size_t>(patch.linear_quads[local])]
+                 = static_cast<int64_t>(global_begin + local);
+
++        auto crossing_step = [dr](float difference) {
++            return (difference > static_cast<float>(M_PI) ? dr : 0.0F)
++                - (difference < -static_cast<float>(M_PI) ? dr : 0.0F);
++        };
+         std::vector<Subrow> subrows;
+         std::vector<std::vector<size_t>> rows(static_cast<size_t>(patch.quad_rows));
+         for (int64_t row = 0; row < patch.quad_rows; ++row) {
+@@ -1024,9 +1028,8 @@ private:
+                             row * patch.quad_columns + begin + static_cast<int64_t>(position) - 1)];
+                         const float difference = theta(static_cast<size_t>(packed))
+                             - theta(static_cast<size_t>(previous));
+-                        const float step = (difference > static_cast<float>(M_PI) ? dr : 0.0F)
+-                            - (difference < -static_cast<float>(M_PI) ? dr : 0.0F);
+-                        subrow.cumulative[position] = subrow.cumulative[position - 1] + step;
++                        subrow.cumulative[position] =
++                            subrow.cumulative[position - 1] + crossing_step(difference);
+                     }
+                     subrow.unwrapped[position] = shifted(static_cast<size_t>(packed))
+                         + subrow.cumulative[position];
+@@ -1085,11 +1088,17 @@ private:
+             const auto links = subrows[source_index].links;
+             for (const auto& link : links) {
+                 if (!std::isnan(subrows[link.target].branch_offset)) continue;
+-                const float difference = subrows[link.target].unwrapped[link.target_position]
+-                    - subrows[source_index].unwrapped[link.source_position];
+-                const float winding_delta = std::nearbyint(difference / dr) * dr;
+-                subrows[link.target].branch_offset =
+-                    subrows[source_index].branch_offset + winding_delta;
++                const auto& source = subrows[source_index];
++                auto& target = subrows[link.target];
++                // A radial residual is not a theta crossing. Continue the same
++                // angular branch across the shared column as along each row.
++                const auto column = source.column_begin + link.source_position;
++                const auto from = packed_position[source.row * patch.quad_columns + column];
++                const auto to = packed_position[target.row * patch.quad_columns + column];
++                const float step = crossing_step(theta(to) - theta(from));
++                target.branch_offset = source.branch_offset
++                    + (target.cumulative[link.target_position]
++                       - source.cumulative[link.source_position]) - step;
+                 queue.push_back(link.target);
+             }
+         }
+diff --git a/spiral-fitting/satisfaction_metrics.py b/spiral-fitting/satisfaction_metrics.py
+index c103276..a53e7de 100644
+--- a/spiral-fitting/satisfaction_metrics.py
++++ b/spiral-fitting/satisfaction_metrics.py
+@@ -488,9 +488,14 @@ def get_patch_satisfied_areas(
+             def propagate_branch_offset(source, source_pos, target, target_pos):
+                 if source['branch_offset'] is None or target['branch_offset'] is not None:
+                     return False
+-                shifted_diff = target['unwrapped_shifted'][target_pos] - source['unwrapped_shifted'][source_pos]
+-                winding_delta = torch.round(shifted_diff / dr) * dr
+-                target['branch_offset'] = source['branch_offset'] + winding_delta
++                # Continue the angular branch across rows as well as along them.
++                col = source['j_min'] + source_pos
++                pair = torch.stack([theta_all[source['row_idx'], col],
++                                    theta_all[target['row_idx'], col]])
++                step = get_theta_crossing_step_adjustments(pair, dr)[0]
++                target['branch_offset'] = (source['branch_offset']
++                                           + (target['cum_adj'][target_pos]
++                                              - source['cum_adj'][source_pos]) - step)
+                 return True
+
+             all_subrows = []
+diff --git a/spiral-fitting/tests/test_packed_patch_satisfaction.py b/spiral-fitting/tests/test_packed_patch_satisfaction.py
+index 684aa79..5b3d42a 100644
+--- a/spiral-fitting/tests/test_packed_patch_satisfaction.py
++++ b/spiral-fitting/tests/test_packed_patch_satisfaction.py
+@@ -196,3 +196,20 @@ def test_out_of_memory_reruns_with_host_quads(monkeypatch):
+         None, torch.tensor(1.0, device='meta'), [], None, 0, 1)
+     assert result == 'evaluation'
+     assert calls == ['meta', 'cpu']
++
++
++@pytest.mark.parametrize('seam', [False, True])
++@pytest.mark.parametrize('transpose', [False, True])
++def test_patch_branch_follows_angle_not_radial_error(seam, transpose):
++    # The final sample is one turn too far out. Optionally cross theta=0
++    # as well. Only the angular crossing should change the target.
++    a = 2 * math.pi - .1 if seam else .1
++    points = [spiral_point(a, 3), spiral_point(a, 3),
++              spiral_point(.2, 4 + int(seam))]
++    patch = patch_from_centres([points] if transpose else [[p] for p in points])
++    args = CountingIdentityTransform(), torch.tensor(10.), [patch], -1, 1
++    packed = get_patch_satisfied_areas(*args)
++    legacy = get_patch_satisfied_areas(*args, metrics_overrides=dict(metrics_config))
++    assert_legacy_equal(packed, legacy)
++    assert packed[5][0].flatten().tolist() == [3, 3, 3 + int(seam)]
++    assert packed[3][0].flatten().tolist() == [True, True, False]

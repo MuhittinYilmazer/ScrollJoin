@@ -1,0 +1,11 @@
+{
+  "plain_changed": 0,
+  "spliced_changed": 341,
+  "lost": 0,
+  "gained": 0,
+  "largest_L0_displacement": 36.807037353515625,
+  "by_winding": {
+    "w058_spliced": 320,
+    "w059_spliced": 21
+  }
+}

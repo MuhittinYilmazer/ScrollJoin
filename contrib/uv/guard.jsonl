@@ -1,0 +1,4 @@
+{"seed": 1, "patches": 72, "quads": 72826, "admitted": 52, "retained": 51, "median_ms": 5.373}
+{"seed": 1, "patches": 24, "quads": 15915, "admitted": 17, "retained": 17, "median_ms": 0.839}
+{"seed": 2, "patches": 72, "quads": 72826, "admitted": 53, "retained": 52, "median_ms": 3.583}
+{"seed": 2, "patches": 24, "quads": 15915, "admitted": 18, "retained": 17, "median_ms": 0.914}

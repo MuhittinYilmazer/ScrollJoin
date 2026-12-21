@@ -80,4 +80,4 @@ do
 done
 ```
 
-Compare `reference.json` with the corresponding `paris4` report. The other names match the report prefixes. The [eight-scroll instructions](../README.md#reproduce-the-eight-scroll-controls) use separate data.
+Compare `reference.json` with the corresponding `paris4` report. The other names match the report prefixes. The [eight-scroll instructions](../ARCHIVE.md#reproduce-the-eight-scroll-controls) use separate data.

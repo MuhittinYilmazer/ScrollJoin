@@ -101,7 +101,7 @@ The [Progress Prize criteria](https://scrollprize.org/prizes#progress-prizes) fa
 
 ## Reproduce
 
-Use a fresh private directory for each acquisition. Check [the terms](https://dl.ash2txt.org/LICENSE.txt), [installation](../README.md#try-it-locally) and the [protocol](protocol.md). These commands need network access for acquisition. The scoring steps run locally. The upstream assets are mutable.
+Use a fresh private directory for each acquisition. Check [the terms](https://dl.ash2txt.org/LICENSE.txt), [installation](../ARCHIVE.md#try-it-locally) and the [protocol](protocol.md). These commands need network access for acquisition. The scoring steps run locally. The upstream assets are mutable.
 
 ```bash
 python -m scrolljoin.paris paris-pilot
